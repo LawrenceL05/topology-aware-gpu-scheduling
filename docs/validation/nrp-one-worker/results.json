@@ -1,0 +1,460 @@
+{
+  "inventory": [
+    {
+      "node_id": "980ff198c357a99997dd847a73fad3d0a15a005ee7a36975f90e66bb",
+      "node_name": "head",
+      "resource_key": "topology_node:head",
+      "configured_gpus": 1,
+      "devices": [
+        {
+          "index": 0,
+          "uuid": "GPU-4227859f-ebf5-c691-42c7-3ce1c25ce009",
+          "name": "NVIDIA GeForce GTX 1080 Ti",
+          "accelerator_type": "G",
+          "memory_gb": 11.811160064,
+          "pci_bus_id": "00000000:61:00.0"
+        }
+      ],
+      "connections": []
+    },
+    {
+      "node_id": "a7ee5e4ffd459be0dcceddb3179f44c93f45481c2993aec9422e7749",
+      "node_name": "worker",
+      "resource_key": "topology_node:worker",
+      "configured_gpus": 1,
+      "devices": [
+        {
+          "index": 0,
+          "uuid": "GPU-385ee9ca-0f7e-09ac-e6f6-138341f090e7",
+          "name": "NVIDIA GeForce RTX 2080 Ti",
+          "accelerator_type": "G",
+          "memory_gb": 11.811160064,
+          "pci_bus_id": "00000000:29:00.0"
+        }
+      ],
+      "connections": []
+    }
+  ],
+  "calibration": {
+    "GeForce GTX 1080 Ti": [
+      0.6932312529970659,
+      0.6932045719950111,
+      0.6932334680022905,
+      0.6932141510042129,
+      0.6932368179986952
+    ],
+    "GeForce RTX 2080 Ti": [
+      0.4718452899996919,
+      0.4735590600012074,
+      0.4714977919993544,
+      0.4727173250012129,
+      0.4717923709995375
+    ]
+  },
+  "profile": {
+    "GeForce GTX 1080 Ti": 0.6932312529970659,
+    "GeForce RTX 2080 Ti": 0.4718452899996919
+  },
+  "pairs": [
+    [
+      {
+        "policy": "gpu_count",
+        "model": "GeForce GTX 1080 Ti",
+        "node": "head",
+        "jct_seconds": 0.8240863440005342,
+        "node_id": "980ff198c357a99997dd847a73fad3d0a15a005ee7a36975f90e66bb",
+        "gpu_uuid": "GPU-4227859f-ebf5-c691-42c7-3ce1c25ce009",
+        "gpu_seconds": 0.6932386469998164
+      },
+      {
+        "policy": "combined",
+        "model": "GeForce RTX 2080 Ti",
+        "node": "worker",
+        "jct_seconds": 1.1731876509948052,
+        "node_id": "a7ee5e4ffd459be0dcceddb3179f44c93f45481c2993aec9422e7749",
+        "gpu_uuid": "GPU-385ee9ca-0f7e-09ac-e6f6-138341f090e7",
+        "gpu_seconds": 0.47316109200073697
+      }
+    ],
+    [
+      {
+        "policy": "combined",
+        "model": "GeForce RTX 2080 Ti",
+        "node": "worker",
+        "jct_seconds": 1.1011881209997227,
+        "node_id": "a7ee5e4ffd459be0dcceddb3179f44c93f45481c2993aec9422e7749",
+        "gpu_uuid": "GPU-385ee9ca-0f7e-09ac-e6f6-138341f090e7",
+        "gpu_seconds": 0.4717230109999946
+      },
+      {
+        "policy": "gpu_count",
+        "model": "GeForce GTX 1080 Ti",
+        "node": "head",
+        "jct_seconds": 0.8371529229989392,
+        "node_id": "980ff198c357a99997dd847a73fad3d0a15a005ee7a36975f90e66bb",
+        "gpu_uuid": "GPU-4227859f-ebf5-c691-42c7-3ce1c25ce009",
+        "gpu_seconds": 0.6932140790013364
+      }
+    ],
+    [
+      {
+        "policy": "gpu_count",
+        "model": "GeForce GTX 1080 Ti",
+        "node": "head",
+        "jct_seconds": 0.8255824459993164,
+        "node_id": "980ff198c357a99997dd847a73fad3d0a15a005ee7a36975f90e66bb",
+        "gpu_uuid": "GPU-4227859f-ebf5-c691-42c7-3ce1c25ce009",
+        "gpu_seconds": 0.6932070250040852
+      },
+      {
+        "policy": "combined",
+        "model": "GeForce RTX 2080 Ti",
+        "node": "worker",
+        "jct_seconds": 1.1420635780013981,
+        "node_id": "a7ee5e4ffd459be0dcceddb3179f44c93f45481c2993aec9422e7749",
+        "gpu_uuid": "GPU-385ee9ca-0f7e-09ac-e6f6-138341f090e7",
+        "gpu_seconds": 0.4729655850005656
+      }
+    ],
+    [
+      {
+        "policy": "combined",
+        "model": "GeForce RTX 2080 Ti",
+        "node": "worker",
+        "jct_seconds": 1.1238767709946842,
+        "node_id": "a7ee5e4ffd459be0dcceddb3179f44c93f45481c2993aec9422e7749",
+        "gpu_uuid": "GPU-385ee9ca-0f7e-09ac-e6f6-138341f090e7",
+        "gpu_seconds": 0.471753212999829
+      },
+      {
+        "policy": "gpu_count",
+        "model": "GeForce GTX 1080 Ti",
+        "node": "head",
+        "jct_seconds": 0.838579919996846,
+        "node_id": "980ff198c357a99997dd847a73fad3d0a15a005ee7a36975f90e66bb",
+        "gpu_uuid": "GPU-4227859f-ebf5-c691-42c7-3ce1c25ce009",
+        "gpu_seconds": 0.6932017389990506
+      }
+    ],
+    [
+      {
+        "policy": "gpu_count",
+        "model": "GeForce GTX 1080 Ti",
+        "node": "head",
+        "jct_seconds": 0.8219056620000629,
+        "node_id": "980ff198c357a99997dd847a73fad3d0a15a005ee7a36975f90e66bb",
+        "gpu_uuid": "GPU-4227859f-ebf5-c691-42c7-3ce1c25ce009",
+        "gpu_seconds": 0.6932161029981216
+      },
+      {
+        "policy": "combined",
+        "model": "GeForce RTX 2080 Ti",
+        "node": "worker",
+        "jct_seconds": 1.180284735004534,
+        "node_id": "a7ee5e4ffd459be0dcceddb3179f44c93f45481c2993aec9422e7749",
+        "gpu_uuid": "GPU-385ee9ca-0f7e-09ac-e6f6-138341f090e7",
+        "gpu_seconds": 0.4739715690011508
+      }
+    ],
+    [
+      {
+        "policy": "combined",
+        "model": "GeForce RTX 2080 Ti",
+        "node": "worker",
+        "jct_seconds": 1.093535198000609,
+        "node_id": "a7ee5e4ffd459be0dcceddb3179f44c93f45481c2993aec9422e7749",
+        "gpu_uuid": "GPU-385ee9ca-0f7e-09ac-e6f6-138341f090e7",
+        "gpu_seconds": 0.47189763099959237
+      },
+      {
+        "policy": "gpu_count",
+        "model": "GeForce GTX 1080 Ti",
+        "node": "head",
+        "jct_seconds": 0.8233759330032626,
+        "node_id": "980ff198c357a99997dd847a73fad3d0a15a005ee7a36975f90e66bb",
+        "gpu_uuid": "GPU-4227859f-ebf5-c691-42c7-3ce1c25ce009",
+        "gpu_seconds": 0.693219130000216
+      }
+    ],
+    [
+      {
+        "policy": "gpu_count",
+        "model": "GeForce GTX 1080 Ti",
+        "node": "head",
+        "jct_seconds": 0.8454729919976671,
+        "node_id": "980ff198c357a99997dd847a73fad3d0a15a005ee7a36975f90e66bb",
+        "gpu_uuid": "GPU-4227859f-ebf5-c691-42c7-3ce1c25ce009",
+        "gpu_seconds": 0.6932382369996049
+      },
+      {
+        "policy": "combined",
+        "model": "GeForce RTX 2080 Ti",
+        "node": "worker",
+        "jct_seconds": 1.1175367219984764,
+        "node_id": "a7ee5e4ffd459be0dcceddb3179f44c93f45481c2993aec9422e7749",
+        "gpu_uuid": "GPU-385ee9ca-0f7e-09ac-e6f6-138341f090e7",
+        "gpu_seconds": 0.473315523000565
+      }
+    ],
+    [
+      {
+        "policy": "combined",
+        "model": "GeForce RTX 2080 Ti",
+        "node": "worker",
+        "jct_seconds": 1.1573444489986286,
+        "node_id": "a7ee5e4ffd459be0dcceddb3179f44c93f45481c2993aec9422e7749",
+        "gpu_uuid": "GPU-385ee9ca-0f7e-09ac-e6f6-138341f090e7",
+        "gpu_seconds": 0.47222717000113335
+      },
+      {
+        "policy": "gpu_count",
+        "model": "GeForce GTX 1080 Ti",
+        "node": "head",
+        "jct_seconds": 0.8272295530041447,
+        "node_id": "980ff198c357a99997dd847a73fad3d0a15a005ee7a36975f90e66bb",
+        "gpu_uuid": "GPU-4227859f-ebf5-c691-42c7-3ce1c25ce009",
+        "gpu_seconds": 0.6932390549991396
+      }
+    ],
+    [
+      {
+        "policy": "gpu_count",
+        "model": "GeForce GTX 1080 Ti",
+        "node": "head",
+        "jct_seconds": 0.8326071409974247,
+        "node_id": "980ff198c357a99997dd847a73fad3d0a15a005ee7a36975f90e66bb",
+        "gpu_uuid": "GPU-4227859f-ebf5-c691-42c7-3ce1c25ce009",
+        "gpu_seconds": 0.6932255909996456
+      },
+      {
+        "policy": "combined",
+        "model": "GeForce RTX 2080 Ti",
+        "node": "worker",
+        "jct_seconds": 1.0342715090009733,
+        "node_id": "a7ee5e4ffd459be0dcceddb3179f44c93f45481c2993aec9422e7749",
+        "gpu_uuid": "GPU-385ee9ca-0f7e-09ac-e6f6-138341f090e7",
+        "gpu_seconds": 0.47305208499892615
+      }
+    ],
+    [
+      {
+        "policy": "combined",
+        "model": "GeForce RTX 2080 Ti",
+        "node": "worker",
+        "jct_seconds": 1.1232104469963815,
+        "node_id": "a7ee5e4ffd459be0dcceddb3179f44c93f45481c2993aec9422e7749",
+        "gpu_uuid": "GPU-385ee9ca-0f7e-09ac-e6f6-138341f090e7",
+        "gpu_seconds": 0.4719966310003656
+      },
+      {
+        "policy": "gpu_count",
+        "model": "GeForce GTX 1080 Ti",
+        "node": "head",
+        "jct_seconds": 0.8281319660018198,
+        "node_id": "980ff198c357a99997dd847a73fad3d0a15a005ee7a36975f90e66bb",
+        "gpu_uuid": "GPU-4227859f-ebf5-c691-42c7-3ce1c25ce009",
+        "gpu_seconds": 0.6932459870004095
+      }
+    ],
+    [
+      {
+        "policy": "gpu_count",
+        "model": "GeForce GTX 1080 Ti",
+        "node": "head",
+        "jct_seconds": 0.8422695839981316,
+        "node_id": "980ff198c357a99997dd847a73fad3d0a15a005ee7a36975f90e66bb",
+        "gpu_uuid": "GPU-4227859f-ebf5-c691-42c7-3ce1c25ce009",
+        "gpu_seconds": 0.6932538259934518
+      },
+      {
+        "policy": "combined",
+        "model": "GeForce RTX 2080 Ti",
+        "node": "worker",
+        "jct_seconds": 1.1519958240023698,
+        "node_id": "a7ee5e4ffd459be0dcceddb3179f44c93f45481c2993aec9422e7749",
+        "gpu_uuid": "GPU-385ee9ca-0f7e-09ac-e6f6-138341f090e7",
+        "gpu_seconds": 0.4737197300000844
+      }
+    ],
+    [
+      {
+        "policy": "combined",
+        "model": "GeForce RTX 2080 Ti",
+        "node": "worker",
+        "jct_seconds": 1.0446872789980262,
+        "node_id": "a7ee5e4ffd459be0dcceddb3179f44c93f45481c2993aec9422e7749",
+        "gpu_uuid": "GPU-385ee9ca-0f7e-09ac-e6f6-138341f090e7",
+        "gpu_seconds": 0.47228442000050563
+      },
+      {
+        "policy": "gpu_count",
+        "model": "GeForce GTX 1080 Ti",
+        "node": "head",
+        "jct_seconds": 0.8304494420008268,
+        "node_id": "980ff198c357a99997dd847a73fad3d0a15a005ee7a36975f90e66bb",
+        "gpu_uuid": "GPU-4227859f-ebf5-c691-42c7-3ce1c25ce009",
+        "gpu_seconds": 0.6932382369996049
+      }
+    ],
+    [
+      {
+        "policy": "gpu_count",
+        "model": "GeForce GTX 1080 Ti",
+        "node": "head",
+        "jct_seconds": 0.8413484830016387,
+        "node_id": "980ff198c357a99997dd847a73fad3d0a15a005ee7a36975f90e66bb",
+        "gpu_uuid": "GPU-4227859f-ebf5-c691-42c7-3ce1c25ce009",
+        "gpu_seconds": 0.6932256690051872
+      },
+      {
+        "policy": "combined",
+        "model": "GeForce RTX 2080 Ti",
+        "node": "worker",
+        "jct_seconds": 1.1192677430008189,
+        "node_id": "a7ee5e4ffd459be0dcceddb3179f44c93f45481c2993aec9422e7749",
+        "gpu_uuid": "GPU-385ee9ca-0f7e-09ac-e6f6-138341f090e7",
+        "gpu_seconds": 0.4738518000012846
+      }
+    ],
+    [
+      {
+        "policy": "combined",
+        "model": "GeForce RTX 2080 Ti",
+        "node": "worker",
+        "jct_seconds": 1.1030458450040896,
+        "node_id": "a7ee5e4ffd459be0dcceddb3179f44c93f45481c2993aec9422e7749",
+        "gpu_uuid": "GPU-385ee9ca-0f7e-09ac-e6f6-138341f090e7",
+        "gpu_seconds": 0.47175237299961736
+      },
+      {
+        "policy": "gpu_count",
+        "model": "GeForce GTX 1080 Ti",
+        "node": "head",
+        "jct_seconds": 0.8302868219980155,
+        "node_id": "980ff198c357a99997dd847a73fad3d0a15a005ee7a36975f90e66bb",
+        "gpu_uuid": "GPU-4227859f-ebf5-c691-42c7-3ce1c25ce009",
+        "gpu_seconds": 0.6932490899998811
+      }
+    ],
+    [
+      {
+        "policy": "gpu_count",
+        "model": "GeForce GTX 1080 Ti",
+        "node": "head",
+        "jct_seconds": 0.827906714999699,
+        "node_id": "980ff198c357a99997dd847a73fad3d0a15a005ee7a36975f90e66bb",
+        "gpu_uuid": "GPU-4227859f-ebf5-c691-42c7-3ce1c25ce009",
+        "gpu_seconds": 0.6931971640005941
+      },
+      {
+        "policy": "combined",
+        "model": "GeForce RTX 2080 Ti",
+        "node": "worker",
+        "jct_seconds": 1.1478455460019177,
+        "node_id": "a7ee5e4ffd459be0dcceddb3179f44c93f45481c2993aec9422e7749",
+        "gpu_uuid": "GPU-385ee9ca-0f7e-09ac-e6f6-138341f090e7",
+        "gpu_seconds": 0.47337340299964126
+      }
+    ],
+    [
+      {
+        "policy": "combined",
+        "model": "GeForce RTX 2080 Ti",
+        "node": "worker",
+        "jct_seconds": 1.2061061439962941,
+        "node_id": "a7ee5e4ffd459be0dcceddb3179f44c93f45481c2993aec9422e7749",
+        "gpu_uuid": "GPU-385ee9ca-0f7e-09ac-e6f6-138341f090e7",
+        "gpu_seconds": 0.47158894399944984
+      },
+      {
+        "policy": "gpu_count",
+        "model": "GeForce GTX 1080 Ti",
+        "node": "head",
+        "jct_seconds": 0.8276803100015968,
+        "node_id": "980ff198c357a99997dd847a73fad3d0a15a005ee7a36975f90e66bb",
+        "gpu_uuid": "GPU-4227859f-ebf5-c691-42c7-3ce1c25ce009",
+        "gpu_seconds": 0.6932406289997743
+      }
+    ],
+    [
+      {
+        "policy": "gpu_count",
+        "model": "GeForce GTX 1080 Ti",
+        "node": "head",
+        "jct_seconds": 0.8322229299956234,
+        "node_id": "980ff198c357a99997dd847a73fad3d0a15a005ee7a36975f90e66bb",
+        "gpu_uuid": "GPU-4227859f-ebf5-c691-42c7-3ce1c25ce009",
+        "gpu_seconds": 0.6932167659979314
+      },
+      {
+        "policy": "combined",
+        "model": "GeForce RTX 2080 Ti",
+        "node": "worker",
+        "jct_seconds": 1.1116779170042719,
+        "node_id": "a7ee5e4ffd459be0dcceddb3179f44c93f45481c2993aec9422e7749",
+        "gpu_uuid": "GPU-385ee9ca-0f7e-09ac-e6f6-138341f090e7",
+        "gpu_seconds": 0.4736148719985067
+      }
+    ],
+    [
+      {
+        "policy": "combined",
+        "model": "GeForce RTX 2080 Ti",
+        "node": "worker",
+        "jct_seconds": 1.1151301179997972,
+        "node_id": "a7ee5e4ffd459be0dcceddb3179f44c93f45481c2993aec9422e7749",
+        "gpu_uuid": "GPU-385ee9ca-0f7e-09ac-e6f6-138341f090e7",
+        "gpu_seconds": 0.4717621629988571
+      },
+      {
+        "policy": "gpu_count",
+        "model": "GeForce GTX 1080 Ti",
+        "node": "head",
+        "jct_seconds": 0.8441297030003625,
+        "node_id": "980ff198c357a99997dd847a73fad3d0a15a005ee7a36975f90e66bb",
+        "gpu_uuid": "GPU-4227859f-ebf5-c691-42c7-3ce1c25ce009",
+        "gpu_seconds": 0.6932728190004127
+      }
+    ],
+    [
+      {
+        "policy": "gpu_count",
+        "model": "GeForce GTX 1080 Ti",
+        "node": "head",
+        "jct_seconds": 0.8272194320015842,
+        "node_id": "980ff198c357a99997dd847a73fad3d0a15a005ee7a36975f90e66bb",
+        "gpu_uuid": "GPU-4227859f-ebf5-c691-42c7-3ce1c25ce009",
+        "gpu_seconds": 0.6932209020014852
+      },
+      {
+        "policy": "combined",
+        "model": "GeForce RTX 2080 Ti",
+        "node": "worker",
+        "jct_seconds": 1.0557545619958546,
+        "node_id": "a7ee5e4ffd459be0dcceddb3179f44c93f45481c2993aec9422e7749",
+        "gpu_uuid": "GPU-385ee9ca-0f7e-09ac-e6f6-138341f090e7",
+        "gpu_seconds": 0.47321562400065886
+      }
+    ],
+    [
+      {
+        "policy": "combined",
+        "model": "GeForce RTX 2080 Ti",
+        "node": "worker",
+        "jct_seconds": 1.0994983839991619,
+        "node_id": "a7ee5e4ffd459be0dcceddb3179f44c93f45481c2993aec9422e7749",
+        "gpu_uuid": "GPU-385ee9ca-0f7e-09ac-e6f6-138341f090e7",
+        "gpu_seconds": 0.4716386349991808
+      },
+      {
+        "policy": "gpu_count",
+        "model": "GeForce GTX 1080 Ti",
+        "node": "head",
+        "jct_seconds": 0.8327986210060772,
+        "node_id": "980ff198c357a99997dd847a73fad3d0a15a005ee7a36975f90e66bb",
+        "gpu_uuid": "GPU-4227859f-ebf5-c691-42c7-3ce1c25ce009",
+        "gpu_seconds": 0.6932786729958025
+      }
+    ]
+  ]
+}
