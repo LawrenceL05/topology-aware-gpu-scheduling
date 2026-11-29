@@ -105,6 +105,7 @@ def _planning_inputs(nodes, workload, bandwidth_gbps, accelerator_type, link_cos
             {
                 "name": node.name,
                 "gpu_model": node.gpu_model,
+                **({"accelerator_type": node.accelerator_type} if node.accelerator_type else {}),
                 "available_gpus": node.available_gpus,
                 "memory_gb_per_gpu": node.memory_gb_per_gpu,
             }

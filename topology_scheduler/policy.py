@@ -28,6 +28,7 @@ class Node:
     gpu_model: str
     available_gpus: int
     memory_gb_per_gpu: float
+    accelerator_type: str | None = None
 
     def __post_init__(self):
         if not self.name or not self.gpu_model:
@@ -121,14 +122,21 @@ def choose_placement(
         raise ValueError("accelerator_type policy requires accelerator_type")
 
     needs_compute = selected_policy in (PolicyName.WORKLOAD_COMPUTE, PolicyName.COMBINED)
+    # Exact NVML model profiles take precedence over explicit family profiles.
+    estimates = {}
+    for node in nodes:
+        for key in (node.gpu_model, node.accelerator_type):
+            if key is not None and key in workload.compute_seconds_by_gpu:
+                estimates[node.name] = workload.compute_seconds_by_gpu[key]
+                break
     eligible = sorted(
         (
             node for node in nodes
             if node.available_gpus > 0
             and node.memory_gb_per_gpu >= workload.memory_gb_per_worker
-            and (not needs_compute or node.gpu_model in workload.compute_seconds_by_gpu)
+            and (not needs_compute or node.name in estimates)
             and (selected_policy is not PolicyName.ACCELERATOR_TYPE
-                 or node.gpu_model == accelerator_type)
+                 or accelerator_type in (node.gpu_model, node.accelerator_type))
         ),
         key=lambda node: node.name,
     )
@@ -145,12 +153,12 @@ def choose_placement(
         workers = tuple(eligible[index] for index in indices)
         estimate: float | None = None
         if selected_policy is PolicyName.WORKLOAD_COMPUTE:
-            estimate = max(workload.compute_seconds_by_gpu[node.gpu_model] for node in workers)
+            estimate = max(estimates[node.name] for node in workers)
         elif selected_policy is PolicyName.TOPOLOGY_ONLY:
             estimate = _communication_cost(workers, workload, bandwidth_gbps)
         elif selected_policy is PolicyName.COMBINED:
             estimate = (
-                max(workload.compute_seconds_by_gpu[node.gpu_model] for node in workers)
+                max(estimates[node.name] for node in workers)
                 + _communication_cost(workers, workload, bandwidth_gbps)
             )
         if estimate is not None and not isfinite(estimate):

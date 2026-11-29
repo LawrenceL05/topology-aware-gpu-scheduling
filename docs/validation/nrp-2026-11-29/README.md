@@ -21,6 +21,8 @@ Each direction used a one-second measurement window after a 0.25-second warm-up.
 
 Both GeForce cards mapped to the same planner accelerator type, `G`. The driver's per-type compute estimate therefore collapsed the two device measurements into one entry. These runs validate discovery, transport and placement execution. A comparison of scheduling speed or inference JCT requires workloads that distinguish the devices and repeated matched trials.
 
+The [one-worker follow-up](../nrp-one-worker/README.md) tests distinct model profiles in repeated matched trials.
+
 ## Reproduce the two-host check
 
 Use a dedicated two-node Ray 2.55.0 cluster with one NVIDIA GPU per node, working CUDA drivers and distinct physical hosts. Give each node a unique custom resource of capacity one: `topology_node:head` and `topology_node:worker`. The driver runs short TCP probes in both directions during the test window.

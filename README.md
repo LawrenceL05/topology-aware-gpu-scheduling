@@ -70,6 +70,7 @@ GPU relationship graph and its current enforcement boundary. The
 **[single-GPU validation report](docs/one-gpu-validation.md)** records the first
 physical-GPU inventory, Ray assignment, oversubscription rejection, and direct
 CUDA smoke test. The [NRP validation report](docs/validation/nrp-2026-11-29/README.md) adds two-GPU PCIe discovery, distributed CUDA execution and bidirectional TCP measurements on physical hosts.
+The [one-worker follow-up](docs/validation/nrp-one-worker/README.md) compares model-specific placement and measured job completion time.
 
 ## Evaluation
 
