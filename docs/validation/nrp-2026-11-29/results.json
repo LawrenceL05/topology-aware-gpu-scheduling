@@ -1,0 +1,82 @@
+{
+  "tested_commit": "3036a73b17a16342a426bf4dcf00abffa5a61a09",
+  "ray_version": "2.55.0",
+  "nodes": {
+    "head": {
+      "name": "NVIDIA GeForce RTX 3090",
+      "accelerator_type": "G",
+      "memory_gb": 25.769803776
+    },
+    "worker": {
+      "name": "NVIDIA GeForce GTX 1080 Ti",
+      "accelerator_type": "G",
+      "memory_gb": 11.811160064
+    }
+  },
+  "links": [
+    {
+      "source": "head",
+      "destination": "worker",
+      "status": "succeeded",
+      "throughput_bytes_per_second": 1101213984.0,
+      "rtt_seconds": 0.004440586002601776
+    },
+    {
+      "source": "worker",
+      "destination": "head",
+      "status": "succeeded",
+      "throughput_bytes_per_second": 399891754.0,
+      "rtt_seconds": 0.004363950498373015
+    }
+  ],
+  "placements": [
+    {
+      "workers": 1,
+      "policy": "gpu_count",
+      "targets": [
+        "head"
+      ],
+      "wall_seconds": 0.2629725700026029,
+      "observed_nodes": [
+        "head"
+      ]
+    },
+    {
+      "workers": 1,
+      "policy": "combined",
+      "targets": [
+        "head"
+      ],
+      "wall_seconds": 0.2263944549995358,
+      "observed_nodes": [
+        "head"
+      ]
+    },
+    {
+      "workers": 2,
+      "policy": "gpu_count",
+      "targets": [
+        "head",
+        "worker"
+      ],
+      "wall_seconds": 0.23338943000271684,
+      "observed_nodes": [
+        "head",
+        "worker"
+      ]
+    },
+    {
+      "workers": 2,
+      "policy": "combined",
+      "targets": [
+        "head",
+        "worker"
+      ],
+      "wall_seconds": 0.22033824100071797,
+      "observed_nodes": [
+        "head",
+        "worker"
+      ]
+    }
+  ]
+}
