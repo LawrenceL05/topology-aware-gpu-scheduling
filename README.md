@@ -69,7 +69,7 @@ The **[V1.2 topology guide](docs/v1.2-topology-discovery.md)** explains the new
 GPU relationship graph and its current enforcement boundary. The
 **[single-GPU validation report](docs/one-gpu-validation.md)** records the first
 physical-GPU inventory, Ray assignment, oversubscription rejection, and direct
-CUDA smoke test.
+CUDA smoke test. The [NRP validation report](docs/validation/nrp-2026-11-29/README.md) adds two-GPU PCIe discovery, distributed CUDA execution and bidirectional TCP measurements on physical hosts.
 
 ## Evaluation
 
@@ -90,7 +90,7 @@ This repository includes an initial Python placement policy, automatic
 intra-node GPU topology discovery, a network interface inventory, opt-in
 inter-node TCP link measurement, a Ray execution adapter, and a KAI Scheduler
 lifecycle adapter. It is an experimental foundation: real GPU benchmarks,
-real-workload traces, GPU-to-NIC affinity, and physical multi-node link validation
+real-workload traces and GPU-to-NIC affinity
 are not yet included. The
 [Dynamo lifecycle adapter](docs/dynamo-lifecycle.md) has CPU/fake-engine coverage;
 real Dynamo/CUDA inference remains unverified.
