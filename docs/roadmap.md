@@ -20,32 +20,24 @@ explain the evidence needed to close each milestone.
 
 | Title | GitHub description |
 | --- | --- |
-| Topology Discovery | Discover NICs, GPU/NUMA/NIC affinity, and measured inter-node costs. Complete when scoped issues #14-#17 meet their acceptance criteria, with tested models, documented limits, and linked validation evidence. |
-| Dynamo Integration | Implement and validate Ray-managed independent Dynamo/vLLM replicas. Complete when #2 and #3 satisfy the pinned contract, lifecycle/failure tests pass, and an actual Linux GPU run report is linked. |
+| Topology Discovery | Primary research milestone. Measure the client-to-replica paths the router can choose and test whether using path cost changes placements, queue delay, and completion time on matched requests. |
+| Dynamo Integration | Secondary integration milestone. Validate the pinned Ray-managed Dynamo/vLLM lifecycle under #3. Use a two-replica Dynamo run for claims about routing through Dynamo. Direct vLLM routing experiments can proceed independently. |
 | Evaluation | Establish deterministic baselines and reproducible, matched policy comparisons. Complete when #5 and scoped benchmark issues have reviewed conformance tests, measurement definitions, and reproducible results with failures and uncertainty. |
 | Next Release | Prepare an explicitly selected set of merged changes for release. Complete when selected blockers, CI, documentation, changelog provenance, version review, and validation/limitation evidence pass the release readiness review. |
 
 ### Topology Discovery
 
-Build on [V1.2 intra-node discovery](v1.2-topology-discovery.md). Sequence work as
-[NIC inventory #14](https://github.com/LawrenceL05/topology-aware-gpu-scheduling/issues/14),
-then [GPU/NUMA/NIC mapping #15](https://github.com/LawrenceL05/topology-aware-gpu-scheduling/issues/15),
-then [typed affinity graph #16](https://github.com/LawrenceL05/topology-aware-gpu-scheduling/issues/16),
-then [inter-node measurements #17](https://github.com/LawrenceL05/topology-aware-gpu-scheduling/issues/17).
-Issue #16 consumes both #14 and #15; #17 uses all three to identify and interpret
-measurement endpoints. Test design may proceed earlier using explicit fixtures.
+The router can choose which warm replica receives each request. For the paper, measure the path from the client to each replica and test whether that information improves routing. The [client-locality experiment](validation/nrp-client-locality/README.md) provides measurements from two client locations.
 
-Exit criteria:
+- Use [#17](https://github.com/LawrenceL05/topology-aware-gpu-scheduling/issues/17) for directional link measurements. Record endpoints, units, measurement conditions and missing observations.
+- Complete the [paired routing experiment #58](https://github.com/LawrenceL05/topology-aware-gpu-scheduling/issues/58). Toggle the path-cost term while holding hardware, arrivals, service estimates and queue policy fixed. Report changes in placement, queue delay and completion time, with raw traces and variation across repetitions.
+- Evaluate the [163 ms queue-delay rule](validation/nrp-load/README.md) separately. Its live comparison remains pending.
 
-- Each scoped issue meets its own acceptance criteria and links merged code,
-  deterministic tests, runnable examples, and documentation.
-- Data retains stable identities, units, provenance, partial/unknown states,
-  and the difference between advertised speed and measured throughput.
-- Measurement evidence and the real multi-node validation procedure required by
-  #17 are linked. Any hardware validation not performed stays explicitly
-  unverified; observed affinity does not imply GPU/NIC binding by a backend.
+Close the milestone after reviewing the scoped measurements and paired routing results. Revisit GPU/NUMA mapping (#15), GPU-to-NIC affinity (#16) and device identity enforcement (#35) when an experiment can choose a physical device or NIC. These issues remain open as follow-up work.
 
 ### Dynamo Integration
+
+This secondary milestone supports claims about serving through Dynamo. The [A40 smoke test](validation/nrp-qwen/README.md) demonstrated one live replica. A claim about routing through Dynamo requires a paired run with two Dynamo-managed replicas and verified assignments. Direct vLLM routing experiments can proceed independently.
 
 The [pinned V1 contract](dynamo-v1-contract.md), established in
 [issue #1](https://github.com/LawrenceL05/topology-aware-gpu-scheduling/issues/1),
@@ -167,7 +159,7 @@ upstream permissions completes this one-time setup:
    including closed milestones, and reuse matching titles rather than creating
    duplicates. Create missing milestones using the definitions above, leave due
    dates unset, and link this roadmap from each description for detailed exits.
-2. Apply the initial issue assignment map. Then review all currently open issues
+2. Use the current milestone definitions for assignments. The initial assignment map records historical scope. Then review all currently open issues
    for newer work; assign a milestone or record an explicit exception as above.
 3. Verify the live milestone descriptions and membership, and link that result
    from #18. Keep #18 open until this repository setup and its other acceptance
