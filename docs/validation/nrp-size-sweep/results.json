@@ -1,0 +1,2932 @@
+{
+  "records": [
+    {
+      "phase": "warmup",
+      "block": 0,
+      "fills": 512,
+      "node": "head",
+      "jct_s": 0.5993192419991829,
+      "choices": {},
+      "reservation_s": 0.0033180160098709166,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.31604073400376365,
+      "gpu_s": 0.1415003399597481
+    },
+    {
+      "phase": "warmup",
+      "block": 0,
+      "fills": 512,
+      "node": "worker",
+      "jct_s": 0.7897793829906732,
+      "choices": {},
+      "reservation_s": 0.10584290302358568,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.3884525230387226,
+      "gpu_s": 0.07825846399646252
+    },
+    {
+      "phase": "calibration",
+      "block": 0,
+      "fills": 512,
+      "node": "head",
+      "jct_s": 0.37581142596900463,
+      "choices": {},
+      "reservation_s": 0.002921729988884181,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.12630961398826912,
+      "gpu_s": 0.14127037301659584
+    },
+    {
+      "phase": "calibration",
+      "block": 0,
+      "fills": 512,
+      "node": "worker",
+      "jct_s": 0.7707895859493874,
+      "choices": {},
+      "reservation_s": 0.10539233696181327,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.3286336219171062,
+      "gpu_s": 0.07804276200477034
+    },
+    {
+      "phase": "calibration",
+      "block": 0,
+      "fills": 16384,
+      "node": "worker",
+      "jct_s": 3.176296856952831,
+      "choices": {},
+      "reservation_s": 0.10507734102429822,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.29656702699139714,
+      "gpu_s": 2.4888979700626805
+    },
+    {
+      "phase": "calibration",
+      "block": 0,
+      "fills": 16384,
+      "node": "head",
+      "jct_s": 4.8185399859794416,
+      "choices": {},
+      "reservation_s": 0.0027529619983397424,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.19785752397729084,
+      "gpu_s": 4.517140316020232
+    },
+    {
+      "phase": "calibration",
+      "block": 0,
+      "fills": 1024,
+      "node": "worker",
+      "jct_s": 0.8404514159774408,
+      "choices": {},
+      "reservation_s": 0.10525142803089693,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.28450468997471035,
+      "gpu_s": 0.1555350380949676
+    },
+    {
+      "phase": "calibration",
+      "block": 0,
+      "fills": 1024,
+      "node": "head",
+      "jct_s": 0.5024460009881295,
+      "choices": {},
+      "reservation_s": 0.0029642200097441673,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.12305354600539431,
+      "gpu_s": 0.28217925498029217
+    },
+    {
+      "phase": "calibration",
+      "block": 0,
+      "fills": 4096,
+      "node": "worker",
+      "jct_s": 1.272999204986263,
+      "choices": {},
+      "reservation_s": 0.10510230902582407,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.2898359530372545,
+      "gpu_s": 0.6219667439581826
+    },
+    {
+      "phase": "calibration",
+      "block": 0,
+      "fills": 4096,
+      "node": "head",
+      "jct_s": 1.3682298579951748,
+      "choices": {},
+      "reservation_s": 0.002714852977078408,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.12178764096461236,
+      "gpu_s": 1.1297425840166397
+    },
+    {
+      "phase": "calibration",
+      "block": 0,
+      "fills": 2048,
+      "node": "head",
+      "jct_s": 0.8423242599819787,
+      "choices": {},
+      "reservation_s": 0.002452185028232634,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.12348450400168076,
+      "gpu_s": 0.5648212229716592
+    },
+    {
+      "phase": "calibration",
+      "block": 0,
+      "fills": 2048,
+      "node": "worker",
+      "jct_s": 1.0425583709729835,
+      "choices": {},
+      "reservation_s": 0.10530509799718857,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.33788163599092513,
+      "gpu_s": 0.31102203798945993
+    },
+    {
+      "phase": "calibration",
+      "block": 0,
+      "fills": 8192,
+      "node": "head",
+      "jct_s": 2.4917479759897105,
+      "choices": {},
+      "reservation_s": 0.0029681000160053372,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.12628150498494506,
+      "gpu_s": 2.258967965026386
+    },
+    {
+      "phase": "calibration",
+      "block": 0,
+      "fills": 8192,
+      "node": "worker",
+      "jct_s": 1.9296106990077533,
+      "choices": {},
+      "reservation_s": 0.10530808800831437,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.3119379570707679,
+      "gpu_s": 1.2440067919669673
+    },
+    {
+      "phase": "calibration",
+      "block": 1,
+      "fills": 8192,
+      "node": "worker",
+      "jct_s": 1.8775571620208211,
+      "choices": {},
+      "reservation_s": 0.10490453301463276,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.3142642970196903,
+      "gpu_s": 1.2440159380203113
+    },
+    {
+      "phase": "calibration",
+      "block": 1,
+      "fills": 8192,
+      "node": "head",
+      "jct_s": 3.9267577480059117,
+      "choices": {},
+      "reservation_s": 0.0025265939766541123,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.3295354680158198,
+      "gpu_s": 2.2599551329622045
+    },
+    {
+      "phase": "calibration",
+      "block": 1,
+      "fills": 1024,
+      "node": "head",
+      "jct_s": 0.6656823990051635,
+      "choices": {},
+      "reservation_s": 0.0027249230188317597,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.22723095800029114,
+      "gpu_s": 0.2824347879504785
+    },
+    {
+      "phase": "calibration",
+      "block": 1,
+      "fills": 1024,
+      "node": "worker",
+      "jct_s": 0.8045037370175123,
+      "choices": {},
+      "reservation_s": 0.10617767000803724,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.29635748907458037,
+      "gpu_s": 0.15564181993249804
+    },
+    {
+      "phase": "calibration",
+      "block": 1,
+      "fills": 512,
+      "node": "worker",
+      "jct_s": 0.7360453680157661,
+      "choices": {},
+      "reservation_s": 0.10483770299470052,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.30303274805191904,
+      "gpu_s": 0.07775814400520176
+    },
+    {
+      "phase": "calibration",
+      "block": 1,
+      "fills": 512,
+      "node": "head",
+      "jct_s": 0.4209249920095317,
+      "choices": {},
+      "reservation_s": 0.0029386599780991673,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.17871455498971045,
+      "gpu_s": 0.14106405898928642
+    },
+    {
+      "phase": "calibration",
+      "block": 1,
+      "fills": 2048,
+      "node": "worker",
+      "jct_s": 1.0048367290291935,
+      "choices": {},
+      "reservation_s": 0.10537834401475266,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.30237740196753293,
+      "gpu_s": 0.31118541199248284
+    },
+    {
+      "phase": "calibration",
+      "block": 1,
+      "fills": 2048,
+      "node": "head",
+      "jct_s": 0.7966009660158306,
+      "choices": {},
+      "reservation_s": 0.003115908009931445,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.12601934402482584,
+      "gpu_s": 0.5644101459765807
+    },
+    {
+      "phase": "calibration",
+      "block": 1,
+      "fills": 16384,
+      "node": "head",
+      "jct_s": 4.744988400023431,
+      "choices": {},
+      "reservation_s": 0.0025157739873975515,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.12326780200237408,
+      "gpu_s": 4.519055865996052
+    },
+    {
+      "phase": "calibration",
+      "block": 1,
+      "fills": 16384,
+      "node": "worker",
+      "jct_s": 3.1420717319706455,
+      "choices": {},
+      "reservation_s": 0.10640268301358446,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.2869841039646417,
+      "gpu_s": 2.489132878021337
+    },
+    {
+      "phase": "calibration",
+      "block": 1,
+      "fills": 4096,
+      "node": "head",
+      "jct_s": 1.3668526859837584,
+      "choices": {},
+      "reservation_s": 0.0029872989980503917,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.12662772799376398,
+      "gpu_s": 1.1296135259908624
+    },
+    {
+      "phase": "calibration",
+      "block": 1,
+      "fills": 4096,
+      "node": "worker",
+      "jct_s": 1.275406388042029,
+      "choices": {},
+      "reservation_s": 0.10609797696815804,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.30207375704776496,
+      "gpu_s": 0.6220594489714131
+    },
+    {
+      "phase": "calibration",
+      "block": 2,
+      "fills": 8192,
+      "node": "head",
+      "jct_s": 2.4896997110336088,
+      "choices": {},
+      "reservation_s": 0.002665913023520261,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.1316829560091719,
+      "gpu_s": 2.2588125259499066
+    },
+    {
+      "phase": "calibration",
+      "block": 2,
+      "fills": 8192,
+      "node": "worker",
+      "jct_s": 1.964435264992062,
+      "choices": {},
+      "reservation_s": 0.10525550600141287,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.33013930602464825,
+      "gpu_s": 1.2439880950842053
+    },
+    {
+      "phase": "calibration",
+      "block": 2,
+      "fills": 2048,
+      "node": "head",
+      "jct_s": 0.8425413169898093,
+      "choices": {},
+      "reservation_s": 0.0028574609896168113,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.1721158130094409,
+      "gpu_s": 0.5650882109766826
+    },
+    {
+      "phase": "calibration",
+      "block": 2,
+      "fills": 2048,
+      "node": "worker",
+      "jct_s": 1.0669600059627555,
+      "choices": {},
+      "reservation_s": 0.10558552196016535,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.3609667679993436,
+      "gpu_s": 0.3110449379310012
+    },
+    {
+      "phase": "calibration",
+      "block": 2,
+      "fills": 512,
+      "node": "head",
+      "jct_s": 0.39393525797640905,
+      "choices": {},
+      "reservation_s": 0.002677862998098135,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.1364845060161315,
+      "gpu_s": 0.14104522997513413
+    },
+    {
+      "phase": "calibration",
+      "block": 2,
+      "fills": 512,
+      "node": "worker",
+      "jct_s": 0.8046470939880237,
+      "choices": {},
+      "reservation_s": 0.10656709200702608,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.38915116200223565,
+      "gpu_s": 0.07780730701051652
+    },
+    {
+      "phase": "calibration",
+      "block": 2,
+      "fills": 1024,
+      "node": "worker",
+      "jct_s": 0.7860819739871658,
+      "choices": {},
+      "reservation_s": 0.10502669698325917,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.2868700979743153,
+      "gpu_s": 0.1555547370808199
+    },
+    {
+      "phase": "calibration",
+      "block": 2,
+      "fills": 1024,
+      "node": "head",
+      "jct_s": 0.5185160259716213,
+      "choices": {},
+      "reservation_s": 0.002979970013257116,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.13334264798322693,
+      "gpu_s": 0.2825544649967924
+    },
+    {
+      "phase": "calibration",
+      "block": 2,
+      "fills": 4096,
+      "node": "worker",
+      "jct_s": 1.2585786189883947,
+      "choices": {},
+      "reservation_s": 0.10543859301833436,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.30705284501891583,
+      "gpu_s": 0.6219719019718468
+    },
+    {
+      "phase": "calibration",
+      "block": 2,
+      "fills": 4096,
+      "node": "head",
+      "jct_s": 2.687532350013498,
+      "choices": {},
+      "reservation_s": 0.0041344380006194115,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.2627603530418128,
+      "gpu_s": 1.1301767729455605
+    },
+    {
+      "phase": "calibration",
+      "block": 2,
+      "fills": 16384,
+      "node": "worker",
+      "jct_s": 3.1707604230032302,
+      "choices": {},
+      "reservation_s": 0.10524881398305297,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.2824517600238323,
+      "gpu_s": 2.4879297179868445
+    },
+    {
+      "phase": "calibration",
+      "block": 2,
+      "fills": 16384,
+      "node": "head",
+      "jct_s": 4.754829529963899,
+      "choices": {},
+      "reservation_s": 0.0028222909895703197,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.13430794299347326,
+      "gpu_s": 4.518729613977484
+    },
+    {
+      "phase": "calibration",
+      "block": 3,
+      "fills": 16384,
+      "node": "head",
+      "jct_s": 4.7803067690110765,
+      "choices": {},
+      "reservation_s": 0.0025336850085295737,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.14796478202333674,
+      "gpu_s": 4.518967524985783
+    },
+    {
+      "phase": "calibration",
+      "block": 3,
+      "fills": 16384,
+      "node": "worker",
+      "jct_s": 3.1662977450178005,
+      "choices": {},
+      "reservation_s": 0.10551836300874129,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.29262165795080364,
+      "gpu_s": 2.4878033170243725
+    },
+    {
+      "phase": "calibration",
+      "block": 3,
+      "fills": 2048,
+      "node": "worker",
+      "jct_s": 0.9405117389978841,
+      "choices": {},
+      "reservation_s": 0.10511132801184431,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.30252122797537595,
+      "gpu_s": 0.3110057800076902
+    },
+    {
+      "phase": "calibration",
+      "block": 3,
+      "fills": 2048,
+      "node": "head",
+      "jct_s": 0.7978226949926466,
+      "choices": {},
+      "reservation_s": 0.0027747610001824796,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.13220764201832935,
+      "gpu_s": 0.5647447509691119
+    },
+    {
+      "phase": "calibration",
+      "block": 3,
+      "fills": 4096,
+      "node": "head",
+      "jct_s": 1.358537818014156,
+      "choices": {},
+      "reservation_s": 0.002621002960950136,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.11813459504628554,
+      "gpu_s": 1.1295659149764106
+    },
+    {
+      "phase": "calibration",
+      "block": 3,
+      "fills": 4096,
+      "node": "worker",
+      "jct_s": 1.261602979968302,
+      "choices": {},
+      "reservation_s": 0.10535478498786688,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.30774769408162683,
+      "gpu_s": 0.6219207829562947
+    },
+    {
+      "phase": "calibration",
+      "block": 3,
+      "fills": 512,
+      "node": "worker",
+      "jct_s": 0.8141412989934906,
+      "choices": {},
+      "reservation_s": 0.1051553760189563,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.3576591860037297,
+      "gpu_s": 0.07775443408172578
+    },
+    {
+      "phase": "calibration",
+      "block": 3,
+      "fills": 512,
+      "node": "head",
+      "jct_s": 0.446674519975204,
+      "choices": {},
+      "reservation_s": 0.002732741995714605,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.12863868701970205,
+      "gpu_s": 0.14126455696532503
+    },
+    {
+      "phase": "calibration",
+      "block": 3,
+      "fills": 8192,
+      "node": "worker",
+      "jct_s": 1.947226407006383,
+      "choices": {},
+      "reservation_s": 0.10566101100994274,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.2847401750041172,
+      "gpu_s": 1.2443492020247504
+    },
+    {
+      "phase": "calibration",
+      "block": 3,
+      "fills": 8192,
+      "node": "head",
+      "jct_s": 2.5210037420038134,
+      "choices": {},
+      "reservation_s": 0.002852910023648292,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.1174871189869009,
+      "gpu_s": 2.2591545180184767
+    },
+    {
+      "phase": "calibration",
+      "block": 3,
+      "fills": 1024,
+      "node": "head",
+      "jct_s": 0.5980048690107651,
+      "choices": {},
+      "reservation_s": 0.0027050329954363406,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.1538993869908154,
+      "gpu_s": 0.2828011499950662
+    },
+    {
+      "phase": "calibration",
+      "block": 3,
+      "fills": 1024,
+      "node": "worker",
+      "jct_s": 0.8248971739667468,
+      "choices": {},
+      "reservation_s": 0.10549437196459621,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.30826004303526133,
+      "gpu_s": 0.15550337790045887
+    },
+    {
+      "phase": "calibration",
+      "block": 4,
+      "fills": 8192,
+      "node": "head",
+      "jct_s": 2.5512228409643285,
+      "choices": {},
+      "reservation_s": 0.002864209993276745,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.12922684999648482,
+      "gpu_s": 2.258659119019285
+    },
+    {
+      "phase": "calibration",
+      "block": 4,
+      "fills": 8192,
+      "node": "worker",
+      "jct_s": 1.9775564419687726,
+      "choices": {},
+      "reservation_s": 0.10607176698977128,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.34964498702902347,
+      "gpu_s": 1.2444593620020896
+    },
+    {
+      "phase": "calibration",
+      "block": 4,
+      "fills": 2048,
+      "node": "head",
+      "jct_s": 0.9104728949605487,
+      "choices": {},
+      "reservation_s": 0.003585313039366156,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.23696330102393404,
+      "gpu_s": 0.5645664409967139
+    },
+    {
+      "phase": "calibration",
+      "block": 4,
+      "fills": 2048,
+      "node": "worker",
+      "jct_s": 1.0142185110016726,
+      "choices": {},
+      "reservation_s": 0.10569947597105056,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.30653703794814646,
+      "gpu_s": 0.31101210496854037
+    },
+    {
+      "phase": "calibration",
+      "block": 4,
+      "fills": 16384,
+      "node": "worker",
+      "jct_s": 3.2270496580167674,
+      "choices": {},
+      "reservation_s": 0.10499262402299792,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.3537223970051855,
+      "gpu_s": 2.487679507001303
+    },
+    {
+      "phase": "calibration",
+      "block": 4,
+      "fills": 16384,
+      "node": "head",
+      "jct_s": 4.750751897983719,
+      "choices": {},
+      "reservation_s": 0.002764811972156167,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.12506881699664518,
+      "gpu_s": 4.520057015994098
+    },
+    {
+      "phase": "calibration",
+      "block": 4,
+      "fills": 512,
+      "node": "head",
+      "jct_s": 0.4230415459605865,
+      "choices": {},
+      "reservation_s": 0.0032051370362751186,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.18368823395576328,
+      "gpu_s": 0.14110529102617875
+    },
+    {
+      "phase": "calibration",
+      "block": 4,
+      "fills": 512,
+      "node": "worker",
+      "jct_s": 0.7766218899632804,
+      "choices": {},
+      "reservation_s": 0.10543820704333484,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.2958866279805079,
+      "gpu_s": 0.07776934397406876
+    },
+    {
+      "phase": "calibration",
+      "block": 4,
+      "fills": 1024,
+      "node": "worker",
+      "jct_s": 0.787816486961674,
+      "choices": {},
+      "reservation_s": 0.10499475302640349,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.30736779200378805,
+      "gpu_s": 0.1560858670854941
+    },
+    {
+      "phase": "calibration",
+      "block": 4,
+      "fills": 1024,
+      "node": "head",
+      "jct_s": 0.511861577979289,
+      "choices": {},
+      "reservation_s": 0.0032113270135596395,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.130850077024661,
+      "gpu_s": 0.2823351940023713
+    },
+    {
+      "phase": "calibration",
+      "block": 4,
+      "fills": 4096,
+      "node": "worker",
+      "jct_s": 1.2441261759959161,
+      "choices": {},
+      "reservation_s": 0.1049827630049549,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.2956126610515639,
+      "gpu_s": 0.6219903760356829
+    },
+    {
+      "phase": "calibration",
+      "block": 4,
+      "fills": 4096,
+      "node": "head",
+      "jct_s": 1.3694858030066825,
+      "choices": {},
+      "reservation_s": 0.0028458309825509787,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.13318623299710453,
+      "gpu_s": 1.1296298740198836
+    },
+    {
+      "phase": "calibration",
+      "block": 5,
+      "fills": 8192,
+      "node": "worker",
+      "jct_s": 1.931269024964422,
+      "choices": {},
+      "reservation_s": 0.10597571404650807,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.28502378694247454,
+      "gpu_s": 1.2440662400331348
+    },
+    {
+      "phase": "calibration",
+      "block": 5,
+      "fills": 8192,
+      "node": "head",
+      "jct_s": 2.5050959639484063,
+      "choices": {},
+      "reservation_s": 0.003567124018445611,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.1438954149489291,
+      "gpu_s": 2.2603768430417404
+    },
+    {
+      "phase": "calibration",
+      "block": 5,
+      "fills": 4096,
+      "node": "head",
+      "jct_s": 1.4104781650239602,
+      "choices": {},
+      "reservation_s": 0.0026512129697948694,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.17905263503780589,
+      "gpu_s": 1.1300672689685598
+    },
+    {
+      "phase": "calibration",
+      "block": 5,
+      "fills": 4096,
+      "node": "worker",
+      "jct_s": 1.4101955280057155,
+      "choices": {},
+      "reservation_s": 0.10539888002676889,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.4237793069332838,
+      "gpu_s": 0.6218326860107481
+    },
+    {
+      "phase": "calibration",
+      "block": 5,
+      "fills": 2048,
+      "node": "worker",
+      "jct_s": 0.9938371130265296,
+      "choices": {},
+      "reservation_s": 0.10488875501323491,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.32546735799405724,
+      "gpu_s": 0.31092976802028716
+    },
+    {
+      "phase": "calibration",
+      "block": 5,
+      "fills": 2048,
+      "node": "head",
+      "jct_s": 0.8866899290005676,
+      "choices": {},
+      "reservation_s": 0.003141056979075074,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.1585594239877537,
+      "gpu_s": 0.564560591999907
+    },
+    {
+      "phase": "calibration",
+      "block": 5,
+      "fills": 1024,
+      "node": "head",
+      "jct_s": 0.5077425250201486,
+      "choices": {},
+      "reservation_s": 0.0026112630148418248,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.12007877900032327,
+      "gpu_s": 0.2822933860006742
+    },
+    {
+      "phase": "calibration",
+      "block": 5,
+      "fills": 1024,
+      "node": "worker",
+      "jct_s": 0.9856572150019929,
+      "choices": {},
+      "reservation_s": 0.10525286104530096,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.4113713239785284,
+      "gpu_s": 0.15551823703572154
+    },
+    {
+      "phase": "calibration",
+      "block": 5,
+      "fills": 512,
+      "node": "worker",
+      "jct_s": 0.7780489039723761,
+      "choices": {},
+      "reservation_s": 0.10521770099876449,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.30020613002125174,
+      "gpu_s": 0.07776850997470319
+    },
+    {
+      "phase": "calibration",
+      "block": 5,
+      "fills": 512,
+      "node": "head",
+      "jct_s": 0.42146955901989713,
+      "choices": {},
+      "reservation_s": 0.003164178051520139,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.16266000200994313,
+      "gpu_s": 0.14135350100696087
+    },
+    {
+      "phase": "calibration",
+      "block": 5,
+      "fills": 16384,
+      "node": "head",
+      "jct_s": 4.8518302330048755,
+      "choices": {},
+      "reservation_s": 0.0024081749725155532,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.2272330800187774,
+      "gpu_s": 4.518893587985076
+    },
+    {
+      "phase": "calibration",
+      "block": 5,
+      "fills": 16384,
+      "node": "worker",
+      "jct_s": 3.1344197369762696,
+      "choices": {},
+      "reservation_s": 0.10544820700306445,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.298739550053142,
+      "gpu_s": 2.487798860995099
+    },
+    {
+      "phase": "evaluation",
+      "block": 0,
+      "fills": 4096,
+      "node": "worker",
+      "jct_s": 1.3438631080207415,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.10549494699807838,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.29972212202847004,
+      "gpu_s": 0.6219395520165563
+    },
+    {
+      "phase": "evaluation",
+      "block": 0,
+      "fills": 4096,
+      "node": "head",
+      "jct_s": 1.3745009929989465,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.00295016000745818,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.14089236297877505,
+      "gpu_s": 1.1305746180005372
+    },
+    {
+      "phase": "evaluation",
+      "block": 0,
+      "fills": 512,
+      "node": "head",
+      "jct_s": 0.3683467369992286,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.002636622986756265,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.12256133102346212,
+      "gpu_s": 0.14115447999211028
+    },
+    {
+      "phase": "evaluation",
+      "block": 0,
+      "fills": 512,
+      "node": "worker",
+      "jct_s": 0.779564912954811,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.10542215703753754,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.36797624302562326,
+      "gpu_s": 0.0777609619544819
+    },
+    {
+      "phase": "evaluation",
+      "block": 0,
+      "fills": 2048,
+      "node": "head",
+      "jct_s": 0.8440943789901212,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.0029372499557211995,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.1262681829975918,
+      "gpu_s": 0.5647164690308273
+    },
+    {
+      "phase": "evaluation",
+      "block": 0,
+      "fills": 2048,
+      "node": "worker",
+      "jct_s": 1.0681108069838956,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.10539992700796574,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.3562509820330888,
+      "gpu_s": 0.31112449697684497
+    },
+    {
+      "phase": "evaluation",
+      "block": 0,
+      "fills": 8192,
+      "node": "head",
+      "jct_s": 2.581425431999378,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.0026277629658579826,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.21861228498164564,
+      "gpu_s": 2.2591020920081064
+    },
+    {
+      "phase": "evaluation",
+      "block": 0,
+      "fills": 8192,
+      "node": "worker",
+      "jct_s": 1.9419488569837995,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.10550156695535406,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.3316643909784034,
+      "gpu_s": 1.2450398679357022
+    },
+    {
+      "phase": "evaluation",
+      "block": 0,
+      "fills": 16384,
+      "node": "worker",
+      "jct_s": 3.1780434240354225,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.10550644597969949,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.359922138042748,
+      "gpu_s": 2.48745513393078
+    },
+    {
+      "phase": "evaluation",
+      "block": 0,
+      "fills": 16384,
+      "node": "head",
+      "jct_s": 4.804877707036212,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.002597382990643382,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.1546243129996583,
+      "gpu_s": 4.518086182011757
+    },
+    {
+      "phase": "evaluation",
+      "block": 0,
+      "fills": 1024,
+      "node": "worker",
+      "jct_s": 1.0993869290105067,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.10533678799401969,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.5218650050228462,
+      "gpu_s": 0.15551770001184195
+    },
+    {
+      "phase": "evaluation",
+      "block": 0,
+      "fills": 1024,
+      "node": "head",
+      "jct_s": 1.803644447994884,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.002895149984396994,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.29119465994881466,
+      "gpu_s": 0.2820760830072686
+    },
+    {
+      "phase": "evaluation",
+      "block": 1,
+      "fills": 2048,
+      "node": "worker",
+      "jct_s": 1.0608493460458703,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.10602446098346263,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.39010267495177686,
+      "gpu_s": 0.31097760901320726
+    },
+    {
+      "phase": "evaluation",
+      "block": 1,
+      "fills": 2048,
+      "node": "head",
+      "jct_s": 0.8848507630173117,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.0027481820434331894,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.21428164903772995,
+      "gpu_s": 0.5644857140141539
+    },
+    {
+      "phase": "evaluation",
+      "block": 1,
+      "fills": 4096,
+      "node": "head",
+      "jct_s": 1.3947432960267179,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.002529694000259042,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.15838126401649788,
+      "gpu_s": 1.1300097049679607
+    },
+    {
+      "phase": "evaluation",
+      "block": 1,
+      "fills": 4096,
+      "node": "worker",
+      "jct_s": 1.4200813510105945,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.10937965603079647,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.3830864919582382,
+      "gpu_s": 0.6218990930356085
+    },
+    {
+      "phase": "evaluation",
+      "block": 1,
+      "fills": 8192,
+      "node": "worker",
+      "jct_s": 1.9246207480318844,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.10487759200623259,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.28731053206138313,
+      "gpu_s": 1.243687933892943
+    },
+    {
+      "phase": "evaluation",
+      "block": 1,
+      "fills": 8192,
+      "node": "head",
+      "jct_s": 2.498759586014785,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.0028294610092416406,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.13368346594506875,
+      "gpu_s": 2.259804472036194
+    },
+    {
+      "phase": "evaluation",
+      "block": 1,
+      "fills": 1024,
+      "node": "head",
+      "jct_s": 0.5034221149981022,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.002503843978047371,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.11391078896122053,
+      "gpu_s": 0.2822627979912795
+    },
+    {
+      "phase": "evaluation",
+      "block": 1,
+      "fills": 1024,
+      "node": "worker",
+      "jct_s": 0.817213200032711,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.10497418098384514,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.2856513380538672,
+      "gpu_s": 0.15554584003984928
+    },
+    {
+      "phase": "evaluation",
+      "block": 1,
+      "fills": 512,
+      "node": "worker",
+      "jct_s": 0.8328559040091932,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.10487863200251013,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.4099733609473333,
+      "gpu_s": 0.07776881195604801
+    },
+    {
+      "phase": "evaluation",
+      "block": 1,
+      "fills": 512,
+      "node": "head",
+      "jct_s": 0.37892682902747765,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.0029193999944254756,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.12922913901275024,
+      "gpu_s": 0.14133143500657752
+    },
+    {
+      "phase": "evaluation",
+      "block": 1,
+      "fills": 16384,
+      "node": "head",
+      "jct_s": 4.752749634033535,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.0025272939819842577,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.12988066399702802,
+      "gpu_s": 4.51723190699704
+    },
+    {
+      "phase": "evaluation",
+      "block": 1,
+      "fills": 16384,
+      "node": "worker",
+      "jct_s": 3.1542959950165823,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.10545921401353553,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.27714706293772906,
+      "gpu_s": 2.487534641986713
+    },
+    {
+      "phase": "evaluation",
+      "block": 2,
+      "fills": 1024,
+      "node": "worker",
+      "jct_s": 0.789678517030552,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.10502576798899099,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.2984406140167266,
+      "gpu_s": 0.1555189359933138
+    },
+    {
+      "phase": "evaluation",
+      "block": 2,
+      "fills": 1024,
+      "node": "head",
+      "jct_s": 1.9054768650094047,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.002821780974045396,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.3713414049707353,
+      "gpu_s": 0.2820371160050854
+    },
+    {
+      "phase": "evaluation",
+      "block": 2,
+      "fills": 8192,
+      "node": "head",
+      "jct_s": 2.5300890619982965,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.0026854429743252695,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.16710420901654288,
+      "gpu_s": 2.2590562240220606
+    },
+    {
+      "phase": "evaluation",
+      "block": 2,
+      "fills": 8192,
+      "node": "worker",
+      "jct_s": 2.231894933967851,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.10514989699004218,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.5612681079655886,
+      "gpu_s": 1.2438527690246701
+    },
+    {
+      "phase": "evaluation",
+      "block": 2,
+      "fills": 16384,
+      "node": "worker",
+      "jct_s": 3.2151982999639586,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.10625638603232801,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.33556605491321534,
+      "gpu_s": 2.4880078160203993
+    },
+    {
+      "phase": "evaluation",
+      "block": 2,
+      "fills": 16384,
+      "node": "head",
+      "jct_s": 4.778246585978195,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.002772661973722279,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.1578863820177503,
+      "gpu_s": 4.5184956140001304
+    },
+    {
+      "phase": "evaluation",
+      "block": 2,
+      "fills": 4096,
+      "node": "worker",
+      "jct_s": 1.3937869489891455,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.10503492696443573,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.3580209950450808,
+      "gpu_s": 0.6232111030258238
+    },
+    {
+      "phase": "evaluation",
+      "block": 2,
+      "fills": 4096,
+      "node": "head",
+      "jct_s": 1.3532807169831358,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.0032214770326390862,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.11843686900101602,
+      "gpu_s": 1.1291080380324274
+    },
+    {
+      "phase": "evaluation",
+      "block": 2,
+      "fills": 2048,
+      "node": "head",
+      "jct_s": 0.7891672629630193,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.002364185987971723,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.12668769399169832,
+      "gpu_s": 0.5651710119564086
+    },
+    {
+      "phase": "evaluation",
+      "block": 2,
+      "fills": 2048,
+      "node": "worker",
+      "jct_s": 0.967853287991602,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.10645131301134825,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.288725693942979,
+      "gpu_s": 0.31097753008361906
+    },
+    {
+      "phase": "evaluation",
+      "block": 2,
+      "fills": 512,
+      "node": "head",
+      "jct_s": 0.42433263995917514,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.002943689003586769,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.1752941709710285,
+      "gpu_s": 0.14095100504346192
+    },
+    {
+      "phase": "evaluation",
+      "block": 2,
+      "fills": 512,
+      "node": "worker",
+      "jct_s": 0.7389111050288193,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.10529827303253114,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.28561434091534466,
+      "gpu_s": 0.0777635860722512
+    },
+    {
+      "phase": "evaluation",
+      "block": 3,
+      "fills": 4096,
+      "node": "head",
+      "jct_s": 1.3882856729906052,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.0029770899564027786,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.13097484898753464,
+      "gpu_s": 1.1303629940375686
+    },
+    {
+      "phase": "evaluation",
+      "block": 3,
+      "fills": 4096,
+      "node": "worker",
+      "jct_s": 1.291811317030806,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.10502514598192647,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.31409627897664905,
+      "gpu_s": 0.6219285919796675
+    },
+    {
+      "phase": "evaluation",
+      "block": 3,
+      "fills": 512,
+      "node": "worker",
+      "jct_s": 0.735110267996788,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.1053740419447422,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.30215775698889047,
+      "gpu_s": 0.07777574297506362
+    },
+    {
+      "phase": "evaluation",
+      "block": 3,
+      "fills": 512,
+      "node": "head",
+      "jct_s": 0.3809389160014689,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.0027625809889286757,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.13268732896540314,
+      "gpu_s": 0.1413892200216651
+    },
+    {
+      "phase": "evaluation",
+      "block": 3,
+      "fills": 1024,
+      "node": "head",
+      "jct_s": 0.5034892500261776,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.0024191649863496423,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.12274649296887219,
+      "gpu_s": 0.2822548150434159
+    },
+    {
+      "phase": "evaluation",
+      "block": 3,
+      "fills": 1024,
+      "node": "worker",
+      "jct_s": 0.8094508009962738,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.10530795197701082,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.305891043972224,
+      "gpu_s": 0.15553789504338056
+    },
+    {
+      "phase": "evaluation",
+      "block": 3,
+      "fills": 2048,
+      "node": "worker",
+      "jct_s": 0.9396821350092068,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.10488736699335277,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.29149982996750623,
+      "gpu_s": 0.31098167004529387
+    },
+    {
+      "phase": "evaluation",
+      "block": 3,
+      "fills": 2048,
+      "node": "head",
+      "jct_s": 0.7819935819716193,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.00281313102459535,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.11883082299027592,
+      "gpu_s": 0.5646190069965087
+    },
+    {
+      "phase": "evaluation",
+      "block": 3,
+      "fills": 16384,
+      "node": "head",
+      "jct_s": 4.738354928034823,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.00240618601674214,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.11444394703721628,
+      "gpu_s": 4.519086054991931
+    },
+    {
+      "phase": "evaluation",
+      "block": 3,
+      "fills": 16384,
+      "node": "worker",
+      "jct_s": 3.1521585099981166,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.10811920295236632,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.2823851481080055,
+      "gpu_s": 2.4877358899684623
+    },
+    {
+      "phase": "evaluation",
+      "block": 3,
+      "fills": 8192,
+      "node": "worker",
+      "jct_s": 1.8613814450218342,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.10487463598838076,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.28760111704468727,
+      "gpu_s": 1.243786173989065
+    },
+    {
+      "phase": "evaluation",
+      "block": 3,
+      "fills": 8192,
+      "node": "head",
+      "jct_s": 2.559127947955858,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.0030394780333153903,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.15626796399010345,
+      "gpu_s": 2.2598748930031434
+    },
+    {
+      "phase": "evaluation",
+      "block": 4,
+      "fills": 1024,
+      "node": "worker",
+      "jct_s": 0.8516739790211432,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.10497279395349324,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.28606445994228125,
+      "gpu_s": 0.15554966707713902
+    },
+    {
+      "phase": "evaluation",
+      "block": 4,
+      "fills": 1024,
+      "node": "head",
+      "jct_s": 0.5129486639634706,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.0029233500245027244,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.12317719601560384,
+      "gpu_s": 0.2829119630041532
+    },
+    {
+      "phase": "evaluation",
+      "block": 4,
+      "fills": 2048,
+      "node": "head",
+      "jct_s": 0.8280643339967355,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.00247638497967273,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.1303834620048292,
+      "gpu_s": 0.5649386949953623
+    },
+    {
+      "phase": "evaluation",
+      "block": 4,
+      "fills": 2048,
+      "node": "worker",
+      "jct_s": 1.03107840399025,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.10533257998758927,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.30583648500032723,
+      "gpu_s": 0.3109907079488039
+    },
+    {
+      "phase": "evaluation",
+      "block": 4,
+      "fills": 4096,
+      "node": "worker",
+      "jct_s": 1.312207835027948,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.10617763199843466,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.30241907900199294,
+      "gpu_s": 0.6218886940041557
+    },
+    {
+      "phase": "evaluation",
+      "block": 4,
+      "fills": 4096,
+      "node": "head",
+      "jct_s": 1.370281943003647,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.00274133199127391,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.1401518899947405,
+      "gpu_s": 1.1299087710212916
+    },
+    {
+      "phase": "evaluation",
+      "block": 4,
+      "fills": 8192,
+      "node": "head",
+      "jct_s": 3.14227871701587,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.6490755350096151,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.12346528295893222,
+      "gpu_s": 2.2599536950001493
+    },
+    {
+      "phase": "evaluation",
+      "block": 4,
+      "fills": 8192,
+      "node": "worker",
+      "jct_s": 1.9093810000340454,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.10569211601978168,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.3059554509818554,
+      "gpu_s": 1.243837952031754
+    },
+    {
+      "phase": "evaluation",
+      "block": 4,
+      "fills": 512,
+      "node": "head",
+      "jct_s": 0.377369505004026,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.0028762799920514226,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.12402354599907994,
+      "gpu_s": 0.1410257009556517
+    },
+    {
+      "phase": "evaluation",
+      "block": 4,
+      "fills": 512,
+      "node": "worker",
+      "jct_s": 0.7770565579994582,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.10622287099249661,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.299210352008231,
+      "gpu_s": 0.07778235396835953
+    },
+    {
+      "phase": "evaluation",
+      "block": 4,
+      "fills": 16384,
+      "node": "worker",
+      "jct_s": 3.1100326540181413,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.10561944701476023,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.29773547500371933,
+      "gpu_s": 2.487677583936602
+    },
+    {
+      "phase": "evaluation",
+      "block": 4,
+      "fills": 16384,
+      "node": "head",
+      "jct_s": 4.846225928980857,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.0028652900364249945,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.2205649670213461,
+      "gpu_s": 4.516665632021613
+    },
+    {
+      "phase": "evaluation",
+      "block": 5,
+      "fills": 1024,
+      "node": "head",
+      "jct_s": 0.5789081089897081,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.0025234530330635607,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.17173323896713555,
+      "gpu_s": 0.2822555940365419
+    },
+    {
+      "phase": "evaluation",
+      "block": 5,
+      "fills": 1024,
+      "node": "worker",
+      "jct_s": 1.0005689070094377,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.10577807301888242,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.43238135299179703,
+      "gpu_s": 0.1555004350375384
+    },
+    {
+      "phase": "evaluation",
+      "block": 5,
+      "fills": 8192,
+      "node": "worker",
+      "jct_s": 1.929642325034365,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.10488132300088182,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.283665562979877,
+      "gpu_s": 1.244299337035045
+    },
+    {
+      "phase": "evaluation",
+      "block": 5,
+      "fills": 8192,
+      "node": "head",
+      "jct_s": 2.4909436209709384,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.0031409679795615375,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.12703912297729403,
+      "gpu_s": 2.2591334150056355
+    },
+    {
+      "phase": "evaluation",
+      "block": 5,
+      "fills": 2048,
+      "node": "worker",
+      "jct_s": 1.0798871980514377,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.1053342170198448,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.3744017060380429,
+      "gpu_s": 0.31172380002681166
+    },
+    {
+      "phase": "evaluation",
+      "block": 5,
+      "fills": 2048,
+      "node": "head",
+      "jct_s": 0.8188938049715944,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.0037529109977185726,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.12844281800789759,
+      "gpu_s": 0.564419784990605
+    },
+    {
+      "phase": "evaluation",
+      "block": 5,
+      "fills": 4096,
+      "node": "head",
+      "jct_s": 1.3545790169737302,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.0029004800016991794,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.11631009296979755,
+      "gpu_s": 1.1294347430230118
+    },
+    {
+      "phase": "evaluation",
+      "block": 5,
+      "fills": 4096,
+      "node": "worker",
+      "jct_s": 1.2288866809685715,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.10526797798229381,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.27988392498809844,
+      "gpu_s": 0.6218693139962852
+    },
+    {
+      "phase": "evaluation",
+      "block": 5,
+      "fills": 512,
+      "node": "worker",
+      "jct_s": 0.7425921859685332,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.10482915298780426,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.26641838799696416,
+      "gpu_s": 0.07775616098660976
+    },
+    {
+      "phase": "evaluation",
+      "block": 5,
+      "fills": 512,
+      "node": "head",
+      "jct_s": 0.3846201300038956,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.0027475619572214782,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.13431357697118074,
+      "gpu_s": 0.14141465304419398
+    },
+    {
+      "phase": "evaluation",
+      "block": 5,
+      "fills": 16384,
+      "node": "head",
+      "jct_s": 4.753048516984563,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.0028749200282618403,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.13247606594813988,
+      "gpu_s": 4.519490509002935
+    },
+    {
+      "phase": "evaluation",
+      "block": 5,
+      "fills": 16384,
+      "node": "worker",
+      "jct_s": 3.101972321048379,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.10541013797046617,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.2856503550428897,
+      "gpu_s": 2.487956336932257
+    },
+    {
+      "phase": "evaluation",
+      "block": 6,
+      "fills": 1024,
+      "node": "worker",
+      "jct_s": 0.845672499970533,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.10511263000080362,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.35596036701463163,
+      "gpu_s": 0.15551952295936644
+    },
+    {
+      "phase": "evaluation",
+      "block": 6,
+      "fills": 1024,
+      "node": "head",
+      "jct_s": 0.5490953249973245,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.0026740229805000126,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.15719815203920007,
+      "gpu_s": 0.282386047008913
+    },
+    {
+      "phase": "evaluation",
+      "block": 6,
+      "fills": 4096,
+      "node": "worker",
+      "jct_s": 1.2969227519934066,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.1067216350347735,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.33184634998906404,
+      "gpu_s": 0.6219669010024518
+    },
+    {
+      "phase": "evaluation",
+      "block": 6,
+      "fills": 4096,
+      "node": "head",
+      "jct_s": 1.3750330340117216,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.003911438980139792,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.1389735009870492,
+      "gpu_s": 1.129253577964846
+    },
+    {
+      "phase": "evaluation",
+      "block": 6,
+      "fills": 8192,
+      "node": "head",
+      "jct_s": 2.591775249049533,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.0027205920196138322,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.22328540799207985,
+      "gpu_s": 2.259587756008841
+    },
+    {
+      "phase": "evaluation",
+      "block": 6,
+      "fills": 8192,
+      "node": "worker",
+      "jct_s": 1.8876319649862126,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.10608135297661647,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.27660485706292093,
+      "gpu_s": 1.244269122951664
+    },
+    {
+      "phase": "evaluation",
+      "block": 6,
+      "fills": 512,
+      "node": "head",
+      "jct_s": 0.3867051010020077,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.002740011957939714,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.13556779798818752,
+      "gpu_s": 0.1415203470387496
+    },
+    {
+      "phase": "evaluation",
+      "block": 6,
+      "fills": 512,
+      "node": "worker",
+      "jct_s": 0.7507005069637671,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.10509138304041699,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.2794081789907068,
+      "gpu_s": 0.07779910496901721
+    },
+    {
+      "phase": "evaluation",
+      "block": 6,
+      "fills": 16384,
+      "node": "worker",
+      "jct_s": 3.1812624909798615,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.10529481101548299,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.3350584330037236,
+      "gpu_s": 2.487675737007521
+    },
+    {
+      "phase": "evaluation",
+      "block": 6,
+      "fills": 16384,
+      "node": "head",
+      "jct_s": 4.815930270997342,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.003276786010246724,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.16469209600472823,
+      "gpu_s": 4.518723847984802
+    },
+    {
+      "phase": "evaluation",
+      "block": 6,
+      "fills": 2048,
+      "node": "head",
+      "jct_s": 0.820454588974826,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.003138807020150125,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.13709395000478253,
+      "gpu_s": 0.565057625004556
+    },
+    {
+      "phase": "evaluation",
+      "block": 6,
+      "fills": 2048,
+      "node": "worker",
+      "jct_s": 0.9567062680143863,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.10602353099966422,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.30305955302901566,
+      "gpu_s": 0.31101430393755436
+    },
+    {
+      "phase": "evaluation",
+      "block": 7,
+      "fills": 16384,
+      "node": "head",
+      "jct_s": 4.75278745603282,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.002802070986945182,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.13011668098624796,
+      "gpu_s": 4.518767329980619
+    },
+    {
+      "phase": "evaluation",
+      "block": 7,
+      "fills": 16384,
+      "node": "worker",
+      "jct_s": 3.114129271998536,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.10536691901506856,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.2774659360293299,
+      "gpu_s": 2.4876464740373194
+    },
+    {
+      "phase": "evaluation",
+      "block": 7,
+      "fills": 2048,
+      "node": "worker",
+      "jct_s": 0.9500866910093464,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.10514273098669946,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.285047147073783,
+      "gpu_s": 0.3110056209843606
+    },
+    {
+      "phase": "evaluation",
+      "block": 7,
+      "fills": 2048,
+      "node": "head",
+      "jct_s": 0.8049780820147134,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.002967588952742517,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.1360555809806101,
+      "gpu_s": 0.564944117970299
+    },
+    {
+      "phase": "evaluation",
+      "block": 7,
+      "fills": 8192,
+      "node": "worker",
+      "jct_s": 1.9349394279997796,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.10513992997584864,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.2808689340017736,
+      "gpu_s": 1.2438533080276102
+    },
+    {
+      "phase": "evaluation",
+      "block": 7,
+      "fills": 8192,
+      "node": "head",
+      "jct_s": 2.510610025958158,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.002971558948047459,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.13588025199715048,
+      "gpu_s": 2.260962568980176
+    },
+    {
+      "phase": "evaluation",
+      "block": 7,
+      "fills": 4096,
+      "node": "head",
+      "jct_s": 1.4276831259485334,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.0026484320405870676,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.13139180198777467,
+      "gpu_s": 1.1291951129678637
+    },
+    {
+      "phase": "evaluation",
+      "block": 7,
+      "fills": 4096,
+      "node": "worker",
+      "jct_s": 1.2346718860208057,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.10548127198126167,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.28144027502276003,
+      "gpu_s": 0.623553105047904
+    },
+    {
+      "phase": "evaluation",
+      "block": 7,
+      "fills": 1024,
+      "node": "head",
+      "jct_s": 0.6732254900271073,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.0029016099870204926,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.12408647895790637,
+      "gpu_s": 0.28257159801432863
+    },
+    {
+      "phase": "evaluation",
+      "block": 7,
+      "fills": 1024,
+      "node": "worker",
+      "jct_s": 0.7938697389909066,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.10583033598959446,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.30879361007828265,
+      "gpu_s": 0.15549788996577263
+    },
+    {
+      "phase": "evaluation",
+      "block": 7,
+      "fills": 512,
+      "node": "worker",
+      "jct_s": 0.698882790049538,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.10543336998671293,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.2985001599881798,
+      "gpu_s": 0.0777971320785582
+    },
+    {
+      "phase": "evaluation",
+      "block": 7,
+      "fills": 512,
+      "node": "head",
+      "jct_s": 0.46670427202479914,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.002762171032372862,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.13748627598397434,
+      "gpu_s": 0.14165613299701363
+    },
+    {
+      "phase": "evaluation",
+      "block": 8,
+      "fills": 512,
+      "node": "head",
+      "jct_s": 0.36684828298166394,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.0032837060280144215,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.12272451899480075,
+      "gpu_s": 0.14113415800966322
+    },
+    {
+      "phase": "evaluation",
+      "block": 8,
+      "fills": 512,
+      "node": "worker",
+      "jct_s": 0.7669813599786721,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.10511928296182305,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.2977203739574179,
+      "gpu_s": 0.07775990897789598
+    },
+    {
+      "phase": "evaluation",
+      "block": 8,
+      "fills": 16384,
+      "node": "worker",
+      "jct_s": 3.128093410981819,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.11146174801979214,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.29891112993936986,
+      "gpu_s": 2.487549148965627
+    },
+    {
+      "phase": "evaluation",
+      "block": 8,
+      "fills": 16384,
+      "node": "head",
+      "jct_s": 4.7549475289997645,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.0027726810076273978,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.12600433599436656,
+      "gpu_s": 4.5182202869909815
+    },
+    {
+      "phase": "evaluation",
+      "block": 8,
+      "fills": 8192,
+      "node": "head",
+      "jct_s": 2.5892972759902477,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.0026768220122903585,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.2259098159847781,
+      "gpu_s": 2.2592488329974003
+    },
+    {
+      "phase": "evaluation",
+      "block": 8,
+      "fills": 8192,
+      "node": "worker",
+      "jct_s": 2.0113651899737306,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.10897317598573864,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.3920078939991072,
+      "gpu_s": 1.2437883330276236
+    },
+    {
+      "phase": "evaluation",
+      "block": 8,
+      "fills": 1024,
+      "node": "worker",
+      "jct_s": 0.9937635340029374,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.10983981698518619,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.38042228599078953,
+      "gpu_s": 0.15551806602161378
+    },
+    {
+      "phase": "evaluation",
+      "block": 8,
+      "fills": 1024,
+      "node": "head",
+      "jct_s": 0.5065163720282726,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.0028228809824213386,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.11883671401301399,
+      "gpu_s": 0.2822859839652665
+    },
+    {
+      "phase": "evaluation",
+      "block": 8,
+      "fills": 2048,
+      "node": "head",
+      "jct_s": 0.8054786630091257,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.0026214630343019962,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.13532761303940788,
+      "gpu_s": 0.5649497149861418
+    },
+    {
+      "phase": "evaluation",
+      "block": 8,
+      "fills": 2048,
+      "node": "worker",
+      "jct_s": 1.0495437450008467,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.10582843999145553,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.3900955260032788,
+      "gpu_s": 0.31097360607236624
+    },
+    {
+      "phase": "evaluation",
+      "block": 8,
+      "fills": 4096,
+      "node": "worker",
+      "jct_s": 1.3967217380413786,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.1051615159958601,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.3644675640389323,
+      "gpu_s": 0.6223368189530447
+    },
+    {
+      "phase": "evaluation",
+      "block": 8,
+      "fills": 4096,
+      "node": "head",
+      "jct_s": 1.3624892959487624,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.003111707977950573,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.13392167299753055,
+      "gpu_s": 1.1295870479661971
+    },
+    {
+      "phase": "evaluation",
+      "block": 9,
+      "fills": 16384,
+      "node": "head",
+      "jct_s": 4.758295295003336,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.002484573982656002,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.1329980529844761,
+      "gpu_s": 4.5187965870136395
+    },
+    {
+      "phase": "evaluation",
+      "block": 9,
+      "fills": 16384,
+      "node": "worker",
+      "jct_s": 3.171695252007339,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.10824024799512699,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.27786176197696477,
+      "gpu_s": 2.4879518350353464
+    },
+    {
+      "phase": "evaluation",
+      "block": 9,
+      "fills": 8192,
+      "node": "worker",
+      "jct_s": 1.8711000919574872,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.10505709401331842,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.2992628189967945,
+      "gpu_s": 1.2438738270429894
+    },
+    {
+      "phase": "evaluation",
+      "block": 9,
+      "fills": 8192,
+      "node": "head",
+      "jct_s": 2.483833650010638,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.0028699410031549633,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.12458404095377773,
+      "gpu_s": 2.2601227440172806
+    },
+    {
+      "phase": "evaluation",
+      "block": 9,
+      "fills": 4096,
+      "node": "head",
+      "jct_s": 1.4384490140364505,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.002516323991585523,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.2120061179739423,
+      "gpu_s": 1.12946299999021
+    },
+    {
+      "phase": "evaluation",
+      "block": 9,
+      "fills": 4096,
+      "node": "worker",
+      "jct_s": 1.2725150999613106,
+      "choices": {
+        "current": "worker",
+        "adjusted": "worker"
+      },
+      "reservation_s": 0.10559960798127577,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.3147002400364727,
+      "gpu_s": 0.6219365099677816
+    },
+    {
+      "phase": "evaluation",
+      "block": 9,
+      "fills": 2048,
+      "node": "worker",
+      "jct_s": 0.9956465910072438,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.10496185399824753,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.3161581390304491,
+      "gpu_s": 0.3109934499952942
+    },
+    {
+      "phase": "evaluation",
+      "block": 9,
+      "fills": 2048,
+      "node": "head",
+      "jct_s": 0.873393185029272,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.0028471709811128676,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.18233317398699,
+      "gpu_s": 0.5647929979604669
+    },
+    {
+      "phase": "evaluation",
+      "block": 9,
+      "fills": 1024,
+      "node": "head",
+      "jct_s": 0.561380642990116,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.0034362250007689,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.17816399701405317,
+      "gpu_s": 0.2823848389671184
+    },
+    {
+      "phase": "evaluation",
+      "block": 9,
+      "fills": 1024,
+      "node": "worker",
+      "jct_s": 0.8126262639998458,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.10532109998166561,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.30763382895383984,
+      "gpu_s": 0.15550645301118493
+    },
+    {
+      "phase": "evaluation",
+      "block": 9,
+      "fills": 512,
+      "node": "worker",
+      "jct_s": 0.872518723946996,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.10493115504505113,
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "gpu_uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+      "setup_s": 0.46827555098570883,
+      "gpu_s": 0.07776598003692925
+    },
+    {
+      "phase": "evaluation",
+      "block": 9,
+      "fills": 512,
+      "node": "head",
+      "jct_s": 0.3951999410055578,
+      "choices": {
+        "current": "worker",
+        "adjusted": "head"
+      },
+      "reservation_s": 0.0028498899773694575,
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "gpu_uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+      "setup_s": 0.11547632497968152,
+      "gpu_s": 0.1412384290015325
+    }
+  ],
+  "fits": {
+    "head": [
+      0.00027579007812050804,
+      0.2571146360132843
+    ],
+    "worker": [
+      0.00015186517927645582,
+      0.6852601424616296
+    ]
+  },
+  "inventory": [
+    {
+      "node_id": "5368be5ff79cb8e81c31a13a60856a8f33e59606684b5e0abac7335e",
+      "node_name": "head",
+      "resource_key": "topology_node:head",
+      "configured_gpus": 1,
+      "devices": [
+        {
+          "index": 0,
+          "uuid": "GPU-1497145c-10a9-bdb5-ef63-f90033845c71",
+          "name": "NVIDIA A10",
+          "accelerator_type": "A10",
+          "memory_gb": 24.146608128,
+          "pci_bus_id": "00000000:25:00.0"
+        }
+      ],
+      "connections": []
+    },
+    {
+      "node_id": "586f1ff3c827a3cead46023c08c559bb3352c7be9a18c390a6a2729b",
+      "node_name": "worker",
+      "resource_key": "topology_node:worker",
+      "configured_gpus": 1,
+      "devices": [
+        {
+          "index": 0,
+          "uuid": "GPU-eba6bd2a-eade-5e82-e8a9-b80497f010eb",
+          "name": "Tesla V100-SXM2-32GB",
+          "accelerator_type": "V100",
+          "memory_gb": 34.359738368,
+          "pci_bus_id": "00000000:89:00.0"
+        }
+      ],
+      "connections": []
+    }
+  ]
+}

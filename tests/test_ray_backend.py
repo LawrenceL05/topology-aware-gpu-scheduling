@@ -47,9 +47,12 @@ class BackendTests(unittest.TestCase):
                     self.assertEqual(strategy.placement_group_bundle_index, 0)
                     self.assertFalse(strategy.placement_group_capture_child_tasks)
                     self.assertEqual([c.kwargs["timeout"] for c in get.call_args_list], [7, 9])
-                    cancel.assert_called_once_with(
-                        remote.return_value.options.return_value.remote.return_value, force=True,
-                    )
+                    if isinstance(outcome, Exception):
+                        cancel.assert_called_once_with(
+                            remote.return_value.options.return_value.remote.return_value, force=True,
+                        )
+                    else:
+                        cancel.assert_not_called()
                     remove.assert_called_once_with(create.return_value)
 
     def test_timeout_removes_reservation(self):

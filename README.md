@@ -162,3 +162,5 @@ fact. Inter-node bandwidth is supplied as well, unless a controlled
 intra-node graph. Each GPU node must advertise exactly one
 `topology_node:<name>` custom resource. The current Ray adapter reserves a node
 but cannot select a particular physical GPU pair from this graph.
+
+The [NRP size sweep](docs/validation/nrp-size-sweep/README.md) measures the one-worker placement crossover.
