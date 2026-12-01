@@ -1,0 +1,1593 @@
+{
+  "client": "peer",
+  "path_s": {
+    "a10": 0.04303970898035914,
+    "peer": 0
+  },
+  "runs": [
+    {
+      "block": 0,
+      "enabled": false,
+      "rows": [
+        {
+          "index": 0,
+          "offset_s": 0.0,
+          "shape": [
+            32,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 0.00023912801407277584,
+          "jct_s": 2.412993786041625,
+          "error": null
+        },
+        {
+          "index": 1,
+          "offset_s": 0.45,
+          "shape": [
+            128,
+            128
+          ],
+          "node": "a10",
+          "queue_s": 0.00033821299439296126,
+          "jct_s": 3.0578551510116085,
+          "error": null
+        },
+        {
+          "index": 2,
+          "offset_s": 0.9,
+          "shape": [
+            32,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 1.5130118260276504,
+          "jct_s": 1.8116600119974464,
+          "error": null
+        },
+        {
+          "index": 3,
+          "offset_s": 1.35,
+          "shape": [
+            512,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 1.36167330207536,
+          "jct_s": 3.735207711055409,
+          "error": null
+        },
+        {
+          "index": 4,
+          "offset_s": 1.8,
+          "shape": [
+            128,
+            128
+          ],
+          "node": "a10",
+          "queue_s": 1.7078718910343014,
+          "jct_s": 4.600602011021692,
+          "error": null
+        },
+        {
+          "index": 5,
+          "offset_s": 2.25,
+          "shape": [
+            2048,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 2.835222211026121,
+          "jct_s": 5.241838317015208,
+          "error": null
+        },
+        {
+          "index": 6,
+          "offset_s": 2.7,
+          "shape": [
+            512,
+            16
+          ],
+          "node": "a10",
+          "queue_s": 3.70061690104194,
+          "jct_s": 4.1096898870309815,
+          "error": null
+        },
+        {
+          "index": 7,
+          "offset_s": 3.15,
+          "shape": [
+            32,
+            128
+          ],
+          "node": "a10",
+          "queue_s": 3.659705477009993,
+          "jct_s": 6.510853193001822,
+          "error": null
+        },
+        {
+          "index": 8,
+          "offset_s": 3.6,
+          "shape": [
+            128,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 3.8918574370327406,
+          "jct_s": 4.1946602270472795,
+          "error": null
+        },
+        {
+          "index": 9,
+          "offset_s": 4.05,
+          "shape": [
+            128,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 3.7446769370581023,
+          "jct_s": 4.044195157010108,
+          "error": null
+        },
+        {
+          "index": 10,
+          "offset_s": 4.5,
+          "shape": [
+            32,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 3.594208797032479,
+          "jct_s": 3.891097053012345,
+          "error": null
+        },
+        {
+          "index": 11,
+          "offset_s": 4.95,
+          "shape": [
+            2048,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 3.441113453009166,
+          "jct_s": 3.755397761997301,
+          "error": null
+        },
+        {
+          "index": 12,
+          "offset_s": 5.4,
+          "shape": [
+            512,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 3.3054135420243256,
+          "jct_s": 3.60929406498326,
+          "error": null
+        },
+        {
+          "index": 13,
+          "offset_s": 5.8500000000000005,
+          "shape": [
+            2048,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 3.1593082050676458,
+          "jct_s": 3.4752905440400355,
+          "error": null
+        },
+        {
+          "index": 14,
+          "offset_s": 6.3,
+          "shape": [
+            2048,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 3.0253050140454434,
+          "jct_s": 5.426905147032812,
+          "error": null
+        },
+        {
+          "index": 15,
+          "offset_s": 6.75,
+          "shape": [
+            512,
+            128
+          ],
+          "node": "a10",
+          "queue_s": 2.910868222010322,
+          "jct_s": 5.835405589023139,
+          "error": null
+        }
+      ]
+    },
+    {
+      "block": 0,
+      "enabled": true,
+      "rows": [
+        {
+          "index": 0,
+          "offset_s": 0.0,
+          "shape": [
+            32,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 0.0001899690250866115,
+          "jct_s": 2.3784475690335967,
+          "error": null
+        },
+        {
+          "index": 1,
+          "offset_s": 0.45,
+          "shape": [
+            128,
+            128
+          ],
+          "node": "a10",
+          "queue_s": 0.002445078978780657,
+          "jct_s": 2.908311286009848,
+          "error": null
+        },
+        {
+          "index": 2,
+          "offset_s": 0.9,
+          "shape": [
+            32,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 1.4784622290171683,
+          "jct_s": 1.7747048279852606,
+          "error": null
+        },
+        {
+          "index": 3,
+          "offset_s": 1.35,
+          "shape": [
+            512,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 1.3247194880386814,
+          "jct_s": 3.7100204250309616,
+          "error": null
+        },
+        {
+          "index": 4,
+          "offset_s": 1.8,
+          "shape": [
+            128,
+            128
+          ],
+          "node": "a10",
+          "queue_s": 1.5583254850353114,
+          "jct_s": 4.474156191048678,
+          "error": null
+        },
+        {
+          "index": 5,
+          "offset_s": 2.25,
+          "shape": [
+            2048,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 2.8101432740222663,
+          "jct_s": 5.223072821041569,
+          "error": null
+        },
+        {
+          "index": 6,
+          "offset_s": 2.7,
+          "shape": [
+            512,
+            16
+          ],
+          "node": "a10",
+          "queue_s": 3.574170181003865,
+          "jct_s": 3.985129254986532,
+          "error": null
+        },
+        {
+          "index": 7,
+          "offset_s": 3.15,
+          "shape": [
+            32,
+            128
+          ],
+          "node": "a10",
+          "queue_s": 3.5351439340156503,
+          "jct_s": 6.406232554989401,
+          "error": null
+        },
+        {
+          "index": 8,
+          "offset_s": 3.6,
+          "shape": [
+            128,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 3.8730861310614273,
+          "jct_s": 4.176641244033817,
+          "error": null
+        },
+        {
+          "index": 9,
+          "offset_s": 4.05,
+          "shape": [
+            128,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 3.7266555550158955,
+          "jct_s": 4.029166755033657,
+          "error": null
+        },
+        {
+          "index": 10,
+          "offset_s": 4.5,
+          "shape": [
+            32,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 3.5791810950031504,
+          "jct_s": 3.8765383370337076,
+          "error": null
+        },
+        {
+          "index": 11,
+          "offset_s": 4.95,
+          "shape": [
+            2048,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 3.4265527370152995,
+          "jct_s": 3.7414418309926987,
+          "error": null
+        },
+        {
+          "index": 12,
+          "offset_s": 5.4,
+          "shape": [
+            512,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 3.2914567809784785,
+          "jct_s": 3.5899280359735712,
+          "error": null
+        },
+        {
+          "index": 13,
+          "offset_s": 5.8500000000000005,
+          "shape": [
+            2048,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 3.139942346024327,
+          "jct_s": 3.4534546690410934,
+          "error": null
+        },
+        {
+          "index": 14,
+          "offset_s": 6.3,
+          "shape": [
+            2048,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 3.003469519026112,
+          "jct_s": 5.488746031012852,
+          "error": null
+        },
+        {
+          "index": 15,
+          "offset_s": 6.75,
+          "shape": [
+            512,
+            128
+          ],
+          "node": "a10",
+          "queue_s": 2.8062483349931426,
+          "jct_s": 5.706129088008311,
+          "error": null
+        }
+      ]
+    },
+    {
+      "block": 1,
+      "enabled": true,
+      "rows": [
+        {
+          "index": 0,
+          "offset_s": 0.0,
+          "shape": [
+            512,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 0.0002099280245602131,
+          "jct_s": 2.38395908504026,
+          "error": null
+        },
+        {
+          "index": 1,
+          "offset_s": 0.45,
+          "shape": [
+            128,
+            128
+          ],
+          "node": "a10",
+          "queue_s": 0.0002652520197443664,
+          "jct_s": 2.996515372011345,
+          "error": null
+        },
+        {
+          "index": 2,
+          "offset_s": 0.9,
+          "shape": [
+            128,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 1.4839732149848714,
+          "jct_s": 1.785608061007224,
+          "error": null
+        },
+        {
+          "index": 3,
+          "offset_s": 1.35,
+          "shape": [
+            128,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 1.3356232410296798,
+          "jct_s": 3.8343586320406757,
+          "error": null
+        },
+        {
+          "index": 4,
+          "offset_s": 1.8,
+          "shape": [
+            512,
+            128
+          ],
+          "node": "a10",
+          "queue_s": 1.646530852012802,
+          "jct_s": 4.542990732006729,
+          "error": null
+        },
+        {
+          "index": 5,
+          "offset_s": 2.25,
+          "shape": [
+            32,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 2.9343727719970047,
+          "jct_s": 3.233384863997344,
+          "error": null
+        },
+        {
+          "index": 6,
+          "offset_s": 2.7,
+          "shape": [
+            2048,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 2.7834004840115085,
+          "jct_s": 3.103551013977267,
+          "error": null
+        },
+        {
+          "index": 7,
+          "offset_s": 3.15,
+          "shape": [
+            512,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 2.6535659639630467,
+          "jct_s": 2.9579287730157375,
+          "error": null
+        },
+        {
+          "index": 8,
+          "offset_s": 3.6,
+          "shape": [
+            32,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 2.5079425630392507,
+          "jct_s": 4.893672897014767,
+          "error": null
+        },
+        {
+          "index": 9,
+          "offset_s": 4.05,
+          "shape": [
+            32,
+            16
+          ],
+          "node": "a10",
+          "queue_s": 2.2930052620358765,
+          "jct_s": 2.6978582460433245,
+          "error": null
+        },
+        {
+          "index": 10,
+          "offset_s": 4.5,
+          "shape": [
+            128,
+            16
+          ],
+          "node": "a10",
+          "queue_s": 2.2478718860074878,
+          "jct_s": 2.674573404015973,
+          "error": null
+        },
+        {
+          "index": 11,
+          "offset_s": 4.95,
+          "shape": [
+            32,
+            128
+          ],
+          "node": "a10",
+          "queue_s": 2.2245883040013723,
+          "jct_s": 5.06962405401282,
+          "error": null
+        },
+        {
+          "index": 12,
+          "offset_s": 5.4,
+          "shape": [
+            2048,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 3.093686547013931,
+          "jct_s": 5.528695243992843,
+          "error": null
+        },
+        {
+          "index": 13,
+          "offset_s": 5.8500000000000005,
+          "shape": [
+            512,
+            16
+          ],
+          "node": "a10",
+          "queue_s": 4.169638024060987,
+          "jct_s": 4.599506022059359,
+          "error": null
+        },
+        {
+          "index": 14,
+          "offset_s": 6.3,
+          "shape": [
+            2048,
+            128
+          ],
+          "node": "a10",
+          "queue_s": 4.149520722043235,
+          "jct_s": 7.05227319401456,
+          "error": null
+        },
+        {
+          "index": 15,
+          "offset_s": 6.75,
+          "shape": [
+            2048,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 4.178709344007075,
+          "jct_s": 4.4930331610376015,
+          "error": null
+        }
+      ]
+    },
+    {
+      "block": 1,
+      "enabled": false,
+      "rows": [
+        {
+          "index": 0,
+          "offset_s": 0.0,
+          "shape": [
+            512,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 0.00020879798103123903,
+          "jct_s": 2.404292228980921,
+          "error": null
+        },
+        {
+          "index": 1,
+          "offset_s": 0.45,
+          "shape": [
+            128,
+            128
+          ],
+          "node": "a10",
+          "queue_s": 0.0011973759974353015,
+          "jct_s": 3.0011583229643293,
+          "error": null
+        },
+        {
+          "index": 2,
+          "offset_s": 0.9,
+          "shape": [
+            128,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 1.5043062579934485,
+          "jct_s": 1.810138528002426,
+          "error": null
+        },
+        {
+          "index": 3,
+          "offset_s": 1.35,
+          "shape": [
+            128,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 1.3601517080096528,
+          "jct_s": 3.7848304470535368,
+          "error": null
+        },
+        {
+          "index": 4,
+          "offset_s": 1.8,
+          "shape": [
+            512,
+            128
+          ],
+          "node": "a10",
+          "queue_s": 1.6511727719916962,
+          "jct_s": 4.710088978987187,
+          "error": null
+        },
+        {
+          "index": 5,
+          "offset_s": 2.25,
+          "shape": [
+            32,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 2.8848462469759397,
+          "jct_s": 3.183652609004639,
+          "error": null
+        },
+        {
+          "index": 6,
+          "offset_s": 2.7,
+          "shape": [
+            2048,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 2.733667488966603,
+          "jct_s": 3.050137529964559,
+          "error": null
+        },
+        {
+          "index": 7,
+          "offset_s": 3.15,
+          "shape": [
+            512,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 2.6001537799602374,
+          "jct_s": 2.9057708489708602,
+          "error": null
+        },
+        {
+          "index": 8,
+          "offset_s": 3.6,
+          "shape": [
+            32,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 2.4557857990148477,
+          "jct_s": 4.849121066043153,
+          "error": null
+        },
+        {
+          "index": 9,
+          "offset_s": 4.05,
+          "shape": [
+            32,
+            16
+          ],
+          "node": "a10",
+          "queue_s": 2.460103309014812,
+          "jct_s": 2.856596219993662,
+          "error": null
+        },
+        {
+          "index": 10,
+          "offset_s": 4.5,
+          "shape": [
+            128,
+            16
+          ],
+          "node": "a10",
+          "queue_s": 2.40661258000182,
+          "jct_s": 2.8143271100125276,
+          "error": null
+        },
+        {
+          "index": 11,
+          "offset_s": 4.95,
+          "shape": [
+            32,
+            128
+          ],
+          "node": "a10",
+          "queue_s": 2.3643413499812596,
+          "jct_s": 5.283068211982027,
+          "error": null
+        },
+        {
+          "index": 12,
+          "offset_s": 5.4,
+          "shape": [
+            2048,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 3.049136104993522,
+          "jct_s": 5.466699109994806,
+          "error": null
+        },
+        {
+          "index": 13,
+          "offset_s": 5.8500000000000005,
+          "shape": [
+            512,
+            16
+          ],
+          "node": "a10",
+          "queue_s": 4.383082701009698,
+          "jct_s": 4.818129212013446,
+          "error": null
+        },
+        {
+          "index": 14,
+          "offset_s": 6.3,
+          "shape": [
+            2048,
+            128
+          ],
+          "node": "a10",
+          "queue_s": 4.368143461004365,
+          "jct_s": 7.338009383005556,
+          "error": null
+        },
+        {
+          "index": 15,
+          "offset_s": 6.75,
+          "shape": [
+            2048,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 4.116713489987887,
+          "jct_s": 4.434794431028422,
+          "error": null
+        }
+      ]
+    },
+    {
+      "block": 2,
+      "enabled": false,
+      "rows": [
+        {
+          "index": 0,
+          "offset_s": 0.0,
+          "shape": [
+            2048,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 0.0002007790026254952,
+          "jct_s": 0.3207714749732986,
+          "error": null
+        },
+        {
+          "index": 1,
+          "offset_s": 0.45,
+          "shape": [
+            128,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 0.0001395359868183732,
+          "jct_s": 0.3047748009557836,
+          "error": null
+        },
+        {
+          "index": 2,
+          "offset_s": 0.9,
+          "shape": [
+            512,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 0.00012530299136415124,
+          "jct_s": 2.3986436869599856,
+          "error": null
+        },
+        {
+          "index": 3,
+          "offset_s": 1.35,
+          "shape": [
+            32,
+            128
+          ],
+          "node": "a10",
+          "queue_s": 0.0030973510001786053,
+          "jct_s": 2.849008227000013,
+          "error": null
+        },
+        {
+          "index": 4,
+          "offset_s": 1.8,
+          "shape": [
+            32,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 1.4986576560186222,
+          "jct_s": 1.7988440900226124,
+          "error": null
+        },
+        {
+          "index": 5,
+          "offset_s": 2.25,
+          "shape": [
+            2048,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 1.3488599699921906,
+          "jct_s": 1.6715249919798225,
+          "error": null
+        },
+        {
+          "index": 6,
+          "offset_s": 2.7,
+          "shape": [
+            2048,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 1.2215413819649257,
+          "jct_s": 3.647410325007513,
+          "error": null
+        },
+        {
+          "index": 7,
+          "offset_s": 3.15,
+          "shape": [
+            128,
+            16
+          ],
+          "node": "a10",
+          "queue_s": 1.0490225369576365,
+          "jct_s": 1.4527113029616885,
+          "error": null
+        },
+        {
+          "index": 8,
+          "offset_s": 3.6,
+          "shape": [
+            128,
+            128
+          ],
+          "node": "a10",
+          "queue_s": 1.0027260429924354,
+          "jct_s": 3.9087688410072587,
+          "error": null
+        },
+        {
+          "index": 9,
+          "offset_s": 4.05,
+          "shape": [
+            2048,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 2.297425615019165,
+          "jct_s": 4.713310279010329,
+          "error": null
+        },
+        {
+          "index": 10,
+          "offset_s": 4.5,
+          "shape": [
+            512,
+            16
+          ],
+          "node": "a10",
+          "queue_s": 3.008794320980087,
+          "jct_s": 3.406629148987122,
+          "error": null
+        },
+        {
+          "index": 11,
+          "offset_s": 4.95,
+          "shape": [
+            128,
+            128
+          ],
+          "node": "a10",
+          "queue_s": 2.9566436689929105,
+          "jct_s": 6.012808343977667,
+          "error": null
+        },
+        {
+          "index": 12,
+          "offset_s": 5.4,
+          "shape": [
+            32,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 3.3633239989867434,
+          "jct_s": 3.6605020679417066,
+          "error": null
+        },
+        {
+          "index": 13,
+          "offset_s": 5.8500000000000005,
+          "shape": [
+            512,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 3.2105191480368376,
+          "jct_s": 5.600388619990554,
+          "error": null
+        },
+        {
+          "index": 14,
+          "offset_s": 6.3,
+          "shape": [
+            512,
+            16
+          ],
+          "node": "a10",
+          "queue_s": 4.662823783990461,
+          "jct_s": 5.091385073028505,
+          "error": null
+        },
+        {
+          "index": 15,
+          "offset_s": 6.75,
+          "shape": [
+            32,
+            128
+          ],
+          "node": "a10",
+          "queue_s": 4.641399713000283,
+          "jct_s": 7.487355643999763,
+          "error": null
+        }
+      ]
+    },
+    {
+      "block": 2,
+      "enabled": true,
+      "rows": [
+        {
+          "index": 0,
+          "offset_s": 0.0,
+          "shape": [
+            2048,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 0.0001927489647641778,
+          "jct_s": 0.3145175320096314,
+          "error": null
+        },
+        {
+          "index": 1,
+          "offset_s": 0.45,
+          "shape": [
+            128,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 0.00011084595462307334,
+          "jct_s": 0.29784758196910843,
+          "error": null
+        },
+        {
+          "index": 2,
+          "offset_s": 0.9,
+          "shape": [
+            512,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 0.00012757297372445464,
+          "jct_s": 2.3788000639760867,
+          "error": null
+        },
+        {
+          "index": 3,
+          "offset_s": 1.35,
+          "shape": [
+            32,
+            128
+          ],
+          "node": "a10",
+          "queue_s": 0.0007423459901474416,
+          "jct_s": 3.1081589160021394,
+          "error": null
+        },
+        {
+          "index": 4,
+          "offset_s": 1.8,
+          "shape": [
+            32,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 1.4788147439830936,
+          "jct_s": 1.7768137769890018,
+          "error": null
+        },
+        {
+          "index": 5,
+          "offset_s": 2.25,
+          "shape": [
+            2048,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 1.326828668010421,
+          "jct_s": 1.6476973399985582,
+          "error": null
+        },
+        {
+          "index": 6,
+          "offset_s": 2.7,
+          "shape": [
+            2048,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 1.1977114899782464,
+          "jct_s": 3.598981571965851,
+          "error": null
+        },
+        {
+          "index": 7,
+          "offset_s": 3.15,
+          "shape": [
+            128,
+            16
+          ],
+          "node": "a10",
+          "queue_s": 1.3081734159495682,
+          "jct_s": 1.7102112479624338,
+          "error": null
+        },
+        {
+          "index": 8,
+          "offset_s": 3.6,
+          "shape": [
+            128,
+            128
+          ],
+          "node": "a10",
+          "queue_s": 1.2602358880103566,
+          "jct_s": 4.142539545020554,
+          "error": null
+        },
+        {
+          "index": 9,
+          "offset_s": 4.05,
+          "shape": [
+            2048,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 2.2489947010180913,
+          "jct_s": 4.699743498000316,
+          "error": null
+        },
+        {
+          "index": 10,
+          "offset_s": 4.5,
+          "shape": [
+            512,
+            16
+          ],
+          "node": "a10",
+          "queue_s": 3.2425546050071716,
+          "jct_s": 3.638255596975796,
+          "error": null
+        },
+        {
+          "index": 11,
+          "offset_s": 4.95,
+          "shape": [
+            128,
+            128
+          ],
+          "node": "a10",
+          "queue_s": 3.188269836944528,
+          "jct_s": 6.057484449993353,
+          "error": null
+        },
+        {
+          "index": 12,
+          "offset_s": 5.4,
+          "shape": [
+            32,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 3.3497570079634897,
+          "jct_s": 3.6492173729347996,
+          "error": null
+        },
+        {
+          "index": 13,
+          "offset_s": 5.8500000000000005,
+          "shape": [
+            512,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 3.199241503025405,
+          "jct_s": 5.605113226978574,
+          "error": null
+        },
+        {
+          "index": 14,
+          "offset_s": 6.3,
+          "shape": [
+            512,
+            16
+          ],
+          "node": "a10",
+          "queue_s": 4.70750181999756,
+          "jct_s": 5.1181686840136535,
+          "error": null
+        },
+        {
+          "index": 15,
+          "offset_s": 6.75,
+          "shape": [
+            32,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 4.705126196960919,
+          "jct_s": 7.0809374380041845,
+          "error": null
+        }
+      ]
+    },
+    {
+      "block": 3,
+      "enabled": true,
+      "rows": [
+        {
+          "index": 0,
+          "offset_s": 0.0,
+          "shape": [
+            2048,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 0.00015871901996433735,
+          "jct_s": 2.4151938590221107,
+          "error": null
+        },
+        {
+          "index": 1,
+          "offset_s": 0.45,
+          "shape": [
+            128,
+            128
+          ],
+          "node": "a10",
+          "queue_s": 0.0002521909773349762,
+          "jct_s": 4.566735571017489,
+          "error": null
+        },
+        {
+          "index": 2,
+          "offset_s": 0.9,
+          "shape": [
+            32,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 1.515208888973575,
+          "jct_s": 1.8254459609743208,
+          "error": null
+        },
+        {
+          "index": 3,
+          "offset_s": 1.35,
+          "shape": [
+            32,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 1.3754585510469042,
+          "jct_s": 1.6860996310133487,
+          "error": null
+        },
+        {
+          "index": 4,
+          "offset_s": 1.8,
+          "shape": [
+            32,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 1.2361136310501024,
+          "jct_s": 3.646263840026222,
+          "error": null
+        },
+        {
+          "index": 5,
+          "offset_s": 2.25,
+          "shape": [
+            512,
+            16
+          ],
+          "node": "a10",
+          "queue_s": 2.76674918201752,
+          "jct_s": 3.1783617510227486,
+          "error": null
+        },
+        {
+          "index": 6,
+          "offset_s": 2.7,
+          "shape": [
+            128,
+            16
+          ],
+          "node": "a10",
+          "queue_s": 2.7283754299860448,
+          "jct_s": 3.155149076017551,
+          "error": null
+        },
+        {
+          "index": 7,
+          "offset_s": 3.15,
+          "shape": [
+            128,
+            128
+          ],
+          "node": "a10",
+          "queue_s": 2.7051824759691954,
+          "jct_s": 5.635512276960071,
+          "error": null
+        },
+        {
+          "index": 8,
+          "offset_s": 3.6,
+          "shape": [
+            512,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 1.846275960037019,
+          "jct_s": 2.1528308850247413,
+          "error": null
+        },
+        {
+          "index": 9,
+          "offset_s": 4.05,
+          "shape": [
+            512,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 1.70284610503586,
+          "jct_s": 4.108900049992371,
+          "error": null
+        },
+        {
+          "index": 10,
+          "offset_s": 4.5,
+          "shape": [
+            2048,
+            16
+          ],
+          "node": "a10",
+          "queue_s": 4.285526877036318,
+          "jct_s": 4.700108486984391,
+          "error": null
+        },
+        {
+          "index": 11,
+          "offset_s": 4.95,
+          "shape": [
+            32,
+            128
+          ],
+          "node": "a10",
+          "queue_s": 4.250157336995471,
+          "jct_s": 7.175515708979219,
+          "error": null
+        },
+        {
+          "index": 12,
+          "offset_s": 5.4,
+          "shape": [
+            128,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 2.758912360004615,
+          "jct_s": 3.0612661709892564,
+          "error": null
+        },
+        {
+          "index": 13,
+          "offset_s": 5.8500000000000005,
+          "shape": [
+            512,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 2.611280791054014,
+          "jct_s": 5.049814356025308,
+          "error": null
+        },
+        {
+          "index": 14,
+          "offset_s": 6.3,
+          "shape": [
+            2048,
+            16
+          ],
+          "node": "a10",
+          "queue_s": 5.825532089045737,
+          "jct_s": 6.264721329032909,
+          "error": null
+        },
+        {
+          "index": 15,
+          "offset_s": 6.75,
+          "shape": [
+            2048,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 4.14983074599877,
+          "jct_s": 6.5905524989939295,
+          "error": null
+        }
+      ]
+    },
+    {
+      "block": 3,
+      "enabled": false,
+      "rows": [
+        {
+          "index": 0,
+          "offset_s": 0.0,
+          "shape": [
+            2048,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 0.00019056897144764662,
+          "jct_s": 2.4141980159911327,
+          "error": null
+        },
+        {
+          "index": 1,
+          "offset_s": 0.45,
+          "shape": [
+            128,
+            128
+          ],
+          "node": "a10",
+          "queue_s": 0.0007822379702702165,
+          "jct_s": 2.9362791889579967,
+          "error": null
+        },
+        {
+          "index": 2,
+          "offset_s": 0.9,
+          "shape": [
+            32,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 1.514212965965271,
+          "jct_s": 1.8141928819823079,
+          "error": null
+        },
+        {
+          "index": 3,
+          "offset_s": 1.35,
+          "shape": [
+            32,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 1.364208472019527,
+          "jct_s": 1.664076977991499,
+          "error": null
+        },
+        {
+          "index": 4,
+          "offset_s": 1.8,
+          "shape": [
+            32,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 1.2140917379874736,
+          "jct_s": 3.5995329809957184,
+          "error": null
+        },
+        {
+          "index": 5,
+          "offset_s": 2.25,
+          "shape": [
+            512,
+            16
+          ],
+          "node": "a10",
+          "queue_s": 1.13629536901135,
+          "jct_s": 1.817698789993301,
+          "error": null
+        },
+        {
+          "index": 6,
+          "offset_s": 2.7,
+          "shape": [
+            128,
+            16
+          ],
+          "node": "a10",
+          "queue_s": 1.3677128499839455,
+          "jct_s": 1.7663325289613567,
+          "error": null
+        },
+        {
+          "index": 7,
+          "offset_s": 3.15,
+          "shape": [
+            128,
+            128
+          ],
+          "node": "a10",
+          "queue_s": 1.3163492089370266,
+          "jct_s": 4.207964889938012,
+          "error": null
+        },
+        {
+          "index": 8,
+          "offset_s": 3.6,
+          "shape": [
+            512,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 1.7995484010316432,
+          "jct_s": 2.103332863014657,
+          "error": null
+        },
+        {
+          "index": 9,
+          "offset_s": 4.05,
+          "shape": [
+            512,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 1.6533492829767056,
+          "jct_s": 4.120431474002544,
+          "error": null
+        },
+        {
+          "index": 10,
+          "offset_s": 4.5,
+          "shape": [
+            2048,
+            16
+          ],
+          "node": "a10",
+          "queue_s": 2.8579796599806286,
+          "jct_s": 3.255246057000477,
+          "error": null
+        },
+        {
+          "index": 11,
+          "offset_s": 4.95,
+          "shape": [
+            32,
+            128
+          ],
+          "node": "a10",
+          "queue_s": 2.805261866946239,
+          "jct_s": 5.710915862000547,
+          "error": null
+        },
+        {
+          "index": 12,
+          "offset_s": 5.4,
+          "shape": [
+            128,
+            16
+          ],
+          "node": "peer",
+          "queue_s": 2.7704458739608526,
+          "jct_s": 3.076836089952849,
+          "error": null
+        },
+        {
+          "index": 13,
+          "offset_s": 5.8500000000000005,
+          "shape": [
+            512,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 2.626849489985034,
+          "jct_s": 5.0339762000367045,
+          "error": null
+        },
+        {
+          "index": 14,
+          "offset_s": 6.3,
+          "shape": [
+            2048,
+            16
+          ],
+          "node": "a10",
+          "queue_s": 4.360932100971695,
+          "jct_s": 4.8029948429903015,
+          "error": null
+        },
+        {
+          "index": 15,
+          "offset_s": 6.75,
+          "shape": [
+            2048,
+            128
+          ],
+          "node": "peer",
+          "queue_s": 4.133990989997983,
+          "jct_s": 6.561661703977734,
+          "error": null
+        }
+      ]
+    }
+  ]
+}
