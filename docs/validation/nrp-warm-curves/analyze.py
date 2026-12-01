@@ -31,7 +31,7 @@ for ax, output in zip(axes, (16, 128)):
                   (r["input"], r["output"], r["block"]) == (size, output, block)} for block in range(10)]
         print(size, output, *(round(median(p[n] for p in pairs), 1) for n in names),
               "local wins", sum(p["local"] < p["remote"] for p in pairs))
-fig.suptitle("Warm Qwen3-0.6B inference from one client on NRP")
+fig.suptitle("Measured inference latency from the A40 client · Qwen3-0.6B")
 fig.text(.5, .015, "Median and interquartile range across 10 pairs per setting; panel scales differ.",
          ha="center")
 fig.tight_layout(rect=(0, .055, 1, .96))

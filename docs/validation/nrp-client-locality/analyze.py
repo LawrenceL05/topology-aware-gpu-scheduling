@@ -42,6 +42,7 @@ for gpu in ("a40", "a10"):
         samples = [(float(t), int(value)) for t, value in csv.reader(stream)]
     measured = [v for t,v in samples if first <= t <= last]
     print(gpu, "whole evaluation-window mean", round(mean(measured),1), "samples", len(measured))
-fig.suptitle("Concurrent matched requests to two warm Qwen3-0.6B replicas")
-fig.tight_layout()
+fig.suptitle("Measured latency by client location · Qwen3-0.6B")
+fig.text(.5, .012, "Lines show medians. Bands cover the middle 50% of ten paired trials per setting.", ha="center", fontsize=9)
+fig.tight_layout(rect=(0, .045, 1, .97))
 fig.savefig(folder / "locality.png",dpi=165)

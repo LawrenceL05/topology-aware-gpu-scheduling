@@ -20,7 +20,7 @@ for node, model in names.items():
 ax.set_xscale("log", base=2)
 ax.set_xticks(sizes, [f"{n:,}" for n in sizes])
 ax.set(xlabel="Number of 128 MiB fills", ylabel="Job completion time (seconds)",
-       title="One-worker completion time on NRP")
+       title="Measured Ray job completion time · one GPU worker")
 ax.legend()
 ax.grid(axis="y", alpha=0.3)
 fig.text(.5, .015, "Median and interquartile range across 10 fresh paired trials per size",

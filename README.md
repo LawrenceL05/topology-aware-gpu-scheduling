@@ -29,28 +29,26 @@ hardware, workload measurements, and communication cost before asking Ray to
 reserve the selected nodes.
 
 ```mermaid
-flowchart LR
-    W[Workload] --> B["Baseline<br/>request N GPUs"]
-    W --> P["Current planner"]
-    H["Discovered GPU<br/>model and memory"] --> P
-    G["V1.2 intra-node<br/>GPU graph"] --> F["Next: enforceable<br/>device-aware placement"]
-    T["Measured compute and<br/>network costs"] --> P
-    B --> R[Ray scheduling]
-    P --> C[Choose lowest-cost<br/>feasible nodes]
-    C --> R
-    R --> E[Compare normalized JCT<br/>on matched workloads]
-
-    classDef baseline fill:#fff3e0,stroke:#c77800,color:#222
-    classDef proposed fill:#e8f5e9,stroke:#28823b,color:#222
-    classDef shared fill:#e8eefb,stroke:#4263a5,color:#222
-    class B baseline
-    class P,H,T,C,G,F proposed
-    class W,R,E shared
+flowchart TD
+    subgraph Placement["Ray job placement"]
+        W["Job and GPU count"] --> B["GPU-count baseline"]
+        W --> P["Cost-based node planner"]
+        H["GPU inventory, workload profile and link costs"] --> P
+        B --> R["Reserve nodes and execute with Ray"]
+        P --> R
+        R --> J["Compare matched job completion times"]
+    end
+    subgraph Routing["Warm inference request routing"]
+        A["Recorded arrivals and request sizes"] --> RR["Round-robin"]
+        A --> EF["Earliest predicted finish"]
+        RR --> V["Measured on two NRP replicas"]
+        EF --> V
+        A --> Q["Queue-delay rule for short requests"]
+        Q --> S["Offline replay with calibrated service times"]
+    end
 ```
 
-*Conceptual design, not measured results. V1.2 records intra-node GPU
-relationships, while the current policy still uses supplied workload and
-inter-node network measurements. It does not predict production JCT.*
+The Ray experiment chooses the nodes for a job. The routing experiment chooses between two running vLLM replicas for each request. The GPU inventory also records intra-node connectivity. Physical GPU-pair selection remains future work.
 
 | | GPU-count baseline | Current policy |
 | --- | --- | --- |
@@ -74,6 +72,20 @@ The [one-worker follow-up](docs/validation/nrp-one-worker/README.md) compares mo
 
 ## Evaluation
 
+At 130% of estimated capacity, earliest finish reduced mean completion time from **1.736 s to 1.343 s** over 64 matched requests. The mean of the per-request completion-time ratios rose **9.23%**. Short requests accounted for 8.95 percentage points of that increase. Each ratio gives equal weight to one request, so a delay for a fast request can outweigh a larger time saving on a slow request.
+
+![Measured high-load completion-time ratios and modeled queue-delay trade-off](docs/validation/nrp-load/high-load.png)
+
+In the offline replay, the short-request rule reduced mean short queue delay from **665 ms to 606 ms**. Mean long-request completion time rose from **1.639 s to 1.643 s**. Three direct routing overrides changed 12 placements across the four traces. The live follow-up ended while both GPU pods were pending. Hardware validation of the rule remains open. [High-load traces and analysis](docs/validation/nrp-load/README.md)
+
+### Other measured NRP experiments
+
+| Experiment | Question | Figure |
+| --- | --- | --- |
+| [One-worker size sweep](docs/validation/nrp-size-sweep/README.md) | At what workload size does the faster remote GPU offset placement overhead? | [Completion time by workload size](docs/validation/nrp-size-sweep/completion-time.png) |
+| [Warm inference](docs/validation/nrp-warm-curves/README.md) | How does latency change with prompt and output length from one client? | [Latency curves](docs/validation/nrp-warm-curves/latency.png) |
+| [Client locality](docs/validation/nrp-client-locality/README.md) | How does moving the client affect latency for the same requests? | [Latency by client location](docs/validation/nrp-client-locality/locality.png) |
+
 The matched trace runner normalizes each successful job's observed JCT by the
 same job's successful `gpu_count` run. The [baseline guide](docs/baseline-policies.md)
 defines the timing boundary and failure handling. Real experiments must also
@@ -90,11 +102,7 @@ source; see the [link measurement guide](docs/link-measurement.md).
 This repository includes an initial Python placement policy, automatic
 intra-node GPU topology discovery, a network interface inventory, opt-in
 inter-node TCP link measurement, a Ray execution adapter, and a KAI Scheduler
-lifecycle adapter. It is an experimental foundation: real GPU benchmarks,
-real-workload traces and GPU-to-NIC affinity
-are not yet included. The
-[Dynamo lifecycle adapter](docs/dynamo-lifecycle.md) has CPU/fake-engine coverage;
-real Dynamo/CUDA inference remains unverified.
+lifecycle adapter. NRP experiments cover distributed CUDA execution, single-worker placement, and live Qwen3-0.6B inference. The [Dynamo smoke test](docs/validation/nrp-qwen/README.md) exercised one A40 replica. The warm routing experiments use two vLLM endpoints and client-side admission queues.
 
 See the **[changelog](CHANGELOG.md)** for version differences, improvements,
 and known limitations. See **[Contributing](CONTRIBUTING.md)** to report issues,
