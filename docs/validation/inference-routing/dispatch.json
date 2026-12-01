@@ -1,0 +1,34 @@
+{
+  "endpoint": "a",
+  "seconds": 0.24843010702170432,
+  "reply": {
+    "id": "cmpl-90533accb372bc69",
+    "object": "text_completion",
+    "created": 1796150172,
+    "model": "Qwen/Qwen3-0.6B",
+    "choices": [
+      {
+        "index": 0,
+        "text": "[BCDEFGHIJKLMNOPQRSTUVWXYZ\n",
+        "logprobs": null,
+        "finish_reason": "length",
+        "stop_reason": null,
+        "token_ids": null,
+        "prompt_logprobs": null,
+        "prompt_token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.26.0-afe6f8bd",
+    "usage": {
+      "prompt_tokens": 32,
+      "total_tokens": 40,
+      "completion_tokens": 8,
+      "prompt_tokens_details": null
+    },
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  }
+}

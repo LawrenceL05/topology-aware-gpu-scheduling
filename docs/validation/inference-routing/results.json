@@ -1,0 +1,1426 @@
+[
+  {
+    "phase": "warmup",
+    "block": 0,
+    "input": 512,
+    "batch": 1,
+    "output": 8,
+    "routes": {},
+    "times": {
+      "b": 0.5020921379909851,
+      "a": 0.2456833500182256
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "warmup",
+    "block": 0,
+    "input": 512,
+    "batch": 1,
+    "output": 64,
+    "routes": {},
+    "times": {
+      "b": 2.7747312279534526,
+      "a": 1.3331726820324548
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "warmup",
+    "block": 0,
+    "input": 512,
+    "batch": 4,
+    "output": 8,
+    "routes": {},
+    "times": {
+      "a": 0.2012398480437696,
+      "b": 0.8806547669810243
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "warmup",
+    "block": 0,
+    "input": 512,
+    "batch": 4,
+    "output": 64,
+    "routes": {},
+    "times": {
+      "a": 1.4492193490150385,
+      "b": 4.638794268947095
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "warmup",
+    "block": 0,
+    "input": 32,
+    "batch": 4,
+    "output": 8,
+    "routes": {},
+    "times": {
+      "a": 0.2151517320307903,
+      "b": 0.3057961279992014
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "warmup",
+    "block": 0,
+    "input": 32,
+    "batch": 4,
+    "output": 64,
+    "routes": {},
+    "times": {
+      "a": 1.8047517439699732,
+      "b": 2.3841246189549565
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "warmup",
+    "block": 0,
+    "input": 32,
+    "batch": 1,
+    "output": 8,
+    "routes": {},
+    "times": {
+      "b": 0.3599224340287037,
+      "a": 0.252655470976606
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "warmup",
+    "block": 0,
+    "input": 32,
+    "batch": 1,
+    "output": 64,
+    "routes": {},
+    "times": {
+      "b": 2.032036785967648,
+      "a": 1.408216014970094
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "fit",
+    "block": 0,
+    "input": 32,
+    "batch": 4,
+    "output": 8,
+    "routes": {},
+    "times": {
+      "a": 0.215685339004267,
+      "b": 0.2763237730250694
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "fit",
+    "block": 0,
+    "input": 32,
+    "batch": 4,
+    "output": 64,
+    "routes": {},
+    "times": {
+      "a": 1.7359058019937947,
+      "b": 2.1063574079889804
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "fit",
+    "block": 0,
+    "input": 512,
+    "batch": 1,
+    "output": 8,
+    "routes": {},
+    "times": {
+      "b": 0.9560900839860551,
+      "a": 0.19197797699598595
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "fit",
+    "block": 0,
+    "input": 512,
+    "batch": 1,
+    "output": 64,
+    "routes": {},
+    "times": {
+      "b": 2.502066268993076,
+      "a": 1.5325216819765046
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "fit",
+    "block": 0,
+    "input": 512,
+    "batch": 4,
+    "output": 8,
+    "routes": {},
+    "times": {
+      "a": 0.23529749200679362,
+      "b": 1.8349525359808467
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "fit",
+    "block": 0,
+    "input": 512,
+    "batch": 4,
+    "output": 64,
+    "routes": {},
+    "times": {
+      "a": 1.73253181099426,
+      "b": 2.1548243889701553
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "fit",
+    "block": 0,
+    "input": 32,
+    "batch": 1,
+    "output": 8,
+    "routes": {},
+    "times": {
+      "b": 0.23592682799790055,
+      "a": 0.2120674269972369
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "fit",
+    "block": 0,
+    "input": 32,
+    "batch": 1,
+    "output": 64,
+    "routes": {},
+    "times": {
+      "b": 2.143532663991209,
+      "a": 1.9150026110000908
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "fit",
+    "block": 1,
+    "input": 32,
+    "batch": 4,
+    "output": 8,
+    "routes": {},
+    "times": {
+      "b": 0.27676971798064187,
+      "a": 0.28644041501684114
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "fit",
+    "block": 1,
+    "input": 32,
+    "batch": 4,
+    "output": 64,
+    "routes": {},
+    "times": {
+      "b": 2.006866147974506,
+      "a": 1.4992321020108648
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "fit",
+    "block": 1,
+    "input": 512,
+    "batch": 1,
+    "output": 8,
+    "routes": {},
+    "times": {
+      "a": 0.2436644490226172,
+      "b": 0.822927801986225
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "fit",
+    "block": 1,
+    "input": 512,
+    "batch": 1,
+    "output": 64,
+    "routes": {},
+    "times": {
+      "a": 1.418712880986277,
+      "b": 3.107367062009871
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "fit",
+    "block": 1,
+    "input": 512,
+    "batch": 4,
+    "output": 8,
+    "routes": {},
+    "times": {
+      "b": 0.7560945770237595,
+      "a": 0.1943602110259235
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "fit",
+    "block": 1,
+    "input": 512,
+    "batch": 4,
+    "output": 64,
+    "routes": {},
+    "times": {
+      "b": 3.1744925549719483,
+      "a": 1.9150635810219683
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "fit",
+    "block": 1,
+    "input": 32,
+    "batch": 1,
+    "output": 8,
+    "routes": {},
+    "times": {
+      "a": 0.24161374400136992,
+      "b": 0.3794316429994069
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "fit",
+    "block": 1,
+    "input": 32,
+    "batch": 1,
+    "output": 64,
+    "routes": {},
+    "times": {
+      "a": 1.418062896002084,
+      "b": 2.6105147050111555
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "fit",
+    "block": 2,
+    "input": 32,
+    "batch": 1,
+    "output": 8,
+    "routes": {},
+    "times": {
+      "b": 0.19691092701395974,
+      "a": 0.2041659120004624
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "fit",
+    "block": 2,
+    "input": 32,
+    "batch": 1,
+    "output": 64,
+    "routes": {},
+    "times": {
+      "b": 1.4137019800255075,
+      "a": 1.9146091010188684
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "fit",
+    "block": 2,
+    "input": 512,
+    "batch": 1,
+    "output": 8,
+    "routes": {},
+    "times": {
+      "b": 0.8605975140235387,
+      "a": 0.1904964050045237
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "fit",
+    "block": 2,
+    "input": 512,
+    "batch": 1,
+    "output": 64,
+    "routes": {},
+    "times": {
+      "b": 2.996646925981622,
+      "a": 1.391713296994567
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "fit",
+    "block": 2,
+    "input": 512,
+    "batch": 4,
+    "output": 8,
+    "routes": {},
+    "times": {
+      "a": 0.24311187700368464,
+      "b": 0.7798590669990517
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "fit",
+    "block": 2,
+    "input": 512,
+    "batch": 4,
+    "output": 64,
+    "routes": {},
+    "times": {
+      "a": 1.6474753569927998,
+      "b": 2.2411851650103927
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "fit",
+    "block": 2,
+    "input": 32,
+    "batch": 4,
+    "output": 8,
+    "routes": {},
+    "times": {
+      "a": 0.19249633001163602,
+      "b": 0.3277192850364372
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "fit",
+    "block": 2,
+    "input": 32,
+    "batch": 4,
+    "output": 64,
+    "routes": {},
+    "times": {
+      "a": 1.561835088999942,
+      "b": 2.6029932840028778
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "fit",
+    "block": 3,
+    "input": 32,
+    "batch": 1,
+    "output": 8,
+    "routes": {},
+    "times": {
+      "a": 0.20111191598698497,
+      "b": 0.3115227590315044
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "fit",
+    "block": 3,
+    "input": 32,
+    "batch": 1,
+    "output": 64,
+    "routes": {},
+    "times": {
+      "a": 1.3448456980404444,
+      "b": 1.9442043359740637
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "fit",
+    "block": 3,
+    "input": 512,
+    "batch": 1,
+    "output": 8,
+    "routes": {},
+    "times": {
+      "a": 0.1997646460076794,
+      "b": 0.7373788920231164
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "fit",
+    "block": 3,
+    "input": 512,
+    "batch": 1,
+    "output": 64,
+    "routes": {},
+    "times": {
+      "a": 1.8713365190196782,
+      "b": 3.0757213120232336
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "fit",
+    "block": 3,
+    "input": 32,
+    "batch": 4,
+    "output": 8,
+    "routes": {},
+    "times": {
+      "b": 0.3378150700009428,
+      "a": 0.20694194099633023
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "fit",
+    "block": 3,
+    "input": 32,
+    "batch": 4,
+    "output": 64,
+    "routes": {},
+    "times": {
+      "b": 1.8968221060349606,
+      "a": 1.4719905820093118
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "fit",
+    "block": 3,
+    "input": 512,
+    "batch": 4,
+    "output": 8,
+    "routes": {},
+    "times": {
+      "b": 0.7185970010468736,
+      "a": 0.2517984200385399
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "fit",
+    "block": 3,
+    "input": 512,
+    "batch": 4,
+    "output": 64,
+    "routes": {},
+    "times": {
+      "b": 2.910230602021329,
+      "a": 1.4755632209707983
+    },
+    "errors": {},
+    "selected": null
+  },
+  {
+    "phase": "holdout",
+    "block": 0,
+    "input": 512,
+    "batch": 1,
+    "output": 8,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "b": 0.8168409559875727,
+      "a": 0.18556020304095
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 0,
+    "input": 512,
+    "batch": 1,
+    "output": 64,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "b": 2.770306731981691,
+      "a": 1.532929586013779
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 0,
+    "input": 32,
+    "batch": 4,
+    "output": 8,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "a": 0.20581868896260858,
+      "b": 0.31053278502076864
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 0,
+    "input": 32,
+    "batch": 4,
+    "output": 64,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "a": 1.7309224939672276,
+      "b": 2.698246587999165
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 0,
+    "input": 32,
+    "batch": 1,
+    "output": 8,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "b": 0.2716369779664092,
+      "a": 0.24982924305368215
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 0,
+    "input": 32,
+    "batch": 1,
+    "output": 64,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "b": 2.3108082530088723,
+      "a": 1.3883265179465525
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 0,
+    "input": 512,
+    "batch": 4,
+    "output": 8,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "a": 0.2048535140347667,
+      "b": 0.7920555559685454
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 0,
+    "input": 512,
+    "batch": 4,
+    "output": 64,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "a": 1.546211068984121,
+      "b": 2.8683263499988243
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 1,
+    "input": 32,
+    "batch": 1,
+    "output": 8,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "a": 0.20794435101561248,
+      "b": 0.25091348501155153
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 1,
+    "input": 32,
+    "batch": 1,
+    "output": 64,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "a": 1.2432655300362967,
+      "b": 2.3529947929782793
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 1,
+    "input": 32,
+    "batch": 4,
+    "output": 8,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "b": 0.330241282004863,
+      "a": 0.2153329749708064
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 1,
+    "input": 32,
+    "batch": 4,
+    "output": 64,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "b": 1.6924592289724387,
+      "a": 1.841489177022595
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 1,
+    "input": 512,
+    "batch": 4,
+    "output": 8,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "b": 0.6723854019655846,
+      "a": 0.18402084900299087
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 1,
+    "input": 512,
+    "batch": 4,
+    "output": 64,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "b": 3.11586665303912,
+      "a": 1.8789516279939562
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 1,
+    "input": 512,
+    "batch": 1,
+    "output": 8,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "a": 0.2588505299645476,
+      "b": 0.7236232520081103
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 1,
+    "input": 512,
+    "batch": 1,
+    "output": 64,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "a": 1.922371097956784,
+      "b": 2.248642563004978
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 2,
+    "input": 512,
+    "batch": 1,
+    "output": 8,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "b": 0.6733196150162257,
+      "a": 0.17796159494901076
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 2,
+    "input": 512,
+    "batch": 1,
+    "output": 64,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "b": 2.629536353982985,
+      "a": 1.578575115010608
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 2,
+    "input": 512,
+    "batch": 4,
+    "output": 8,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "a": 0.16721543500898406,
+      "b": 0.9082337659783661
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 2,
+    "input": 512,
+    "batch": 4,
+    "output": 64,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "a": 1.5963504200335592,
+      "b": 3.552853014029097
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 2,
+    "input": 32,
+    "batch": 1,
+    "output": 8,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "b": 0.21758161101024598,
+      "a": 0.27560212899697945
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 2,
+    "input": 32,
+    "batch": 1,
+    "output": 64,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "b": 2.161678071017377,
+      "a": 1.588072553044185
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 2,
+    "input": 32,
+    "batch": 4,
+    "output": 8,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "a": 0.23124147701309994,
+      "b": 0.37904155999422073
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 2,
+    "input": 32,
+    "batch": 4,
+    "output": 64,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "a": 1.6774334729998372,
+      "b": 1.9105673540034331
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 3,
+    "input": 32,
+    "batch": 1,
+    "output": 8,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "a": 0.2506999960169196,
+      "b": 0.27872536197537556
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 3,
+    "input": 32,
+    "batch": 1,
+    "output": 64,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "a": 1.6931750799994916,
+      "b": 2.012882669980172
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 3,
+    "input": 512,
+    "batch": 4,
+    "output": 8,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "b": 1.0882478500134312,
+      "a": 0.2228401590255089
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 3,
+    "input": 512,
+    "batch": 4,
+    "output": 64,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "b": 2.294952125987038,
+      "a": 1.6762762099970132
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 3,
+    "input": 512,
+    "batch": 1,
+    "output": 8,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "a": 0.1637759789591655,
+      "b": 0.9636242419946939
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 3,
+    "input": 512,
+    "batch": 1,
+    "output": 64,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "a": 1.4411891450290568,
+      "b": 2.5065609900048003
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 3,
+    "input": 32,
+    "batch": 4,
+    "output": 8,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "b": 0.26354127703234553,
+      "a": 0.2898984460043721
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 3,
+    "input": 32,
+    "batch": 4,
+    "output": 64,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "b": 2.425528450985439,
+      "a": 1.8389940789784305
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 4,
+    "input": 512,
+    "batch": 4,
+    "output": 8,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "a": 0.297792905010283,
+      "b": 0.7522799519938417
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 4,
+    "input": 512,
+    "batch": 4,
+    "output": 64,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "a": 1.6415653169970028,
+      "b": 2.850166843039915
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 4,
+    "input": 32,
+    "batch": 1,
+    "output": 8,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "b": 0.22517605999018997,
+      "a": 0.22632098098983988
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 4,
+    "input": 32,
+    "batch": 1,
+    "output": 64,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "b": 1.8103533879620954,
+      "a": 1.40973545901943
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 4,
+    "input": 32,
+    "batch": 4,
+    "output": 8,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "a": 0.20873288600705564,
+      "b": 0.33044353500008583
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 4,
+    "input": 32,
+    "batch": 4,
+    "output": 64,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "a": 1.5421838579932228,
+      "b": 1.9579483099514619
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 4,
+    "input": 512,
+    "batch": 1,
+    "output": 8,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "b": 0.7684660480008461,
+      "a": 0.16828876396175474
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 4,
+    "input": 512,
+    "batch": 1,
+    "output": 64,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "b": 2.7769742449745536,
+      "a": 1.6008903890033253
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 5,
+    "input": 32,
+    "batch": 1,
+    "output": 8,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "a": 0.2570457370020449,
+      "b": 0.2986351580475457
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 5,
+    "input": 32,
+    "batch": 1,
+    "output": 64,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "a": 2.077895635040477,
+      "b": 1.9266258610296063
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 5,
+    "input": 32,
+    "batch": 4,
+    "output": 8,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "b": 0.2812876119860448,
+      "a": 0.2034375360235572
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 5,
+    "input": 32,
+    "batch": 4,
+    "output": 64,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "b": 2.5392641900107265,
+      "a": 1.7935144680086523
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 5,
+    "input": 512,
+    "batch": 4,
+    "output": 8,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "b": 0.7554478489910252,
+      "a": 0.29226830700645223
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 5,
+    "input": 512,
+    "batch": 4,
+    "output": 64,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "b": 2.8815498930052854,
+      "a": 1.496771204052493
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 5,
+    "input": 512,
+    "batch": 1,
+    "output": 8,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "a": 0.16963656398002058,
+      "b": 0.7544565050047822
+    },
+    "errors": {},
+    "selected": "a"
+  },
+  {
+    "phase": "holdout",
+    "block": 5,
+    "input": 512,
+    "batch": 1,
+    "output": 64,
+    "routes": {
+      "gpu_count": "a",
+      "compute": "a",
+      "adjusted": "a"
+    },
+    "times": {
+      "a": 1.7520957319648005,
+      "b": 2.7251191579853185
+    },
+    "errors": {},
+    "selected": "a"
+  }
+]
