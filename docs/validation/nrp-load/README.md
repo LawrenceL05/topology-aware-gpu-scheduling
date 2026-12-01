@@ -40,3 +40,11 @@ For each matched request, subtract baseline queue delay from selected-policy que
 The 16 short requests with the fastest observed round-robin completions went from 0.386 to 0.665 seconds on average. Their mean paired JCT penalty was 67.1%, with queue delay contributing +72.6 percentage points. The other 16 short requests went from 2.096 to 1.172 seconds, offsetting part of that penalty. This retrospective split explains the weighting in these four traces. Baseline completion time is only known after execution and cannot serve as a live routing feature.
 
 Run the [decomposition script](decompose.py) with Python to reproduce the table and short-request breakdown from [the raw traces](results.json). It matches by repetition, request index, shape and scheduled arrival offset, checks for missing counterparts, duplicates and errors, and verifies the additive identity.
+
+## Short-request queue-delay replay
+
+![Measured completion-time ratios and offline queue-delay replay](high-load.png)
+
+The replay uses the four high-load arrival sequences and the original median service times. If the predicted wait for a short request exceeds 162.85 ms (about 163 ms), the rule chooses the replica with the shortest predicted wait. Both replicas can still be busy. Twenty of 32 short requests exceeded the threshold under each policy. The live follow-up stopped before either GPU pod was scheduled.
+
+Run `python docs/validation/nrp-load/replay_queue_limit.py` with Matplotlib installed to reproduce the figure from the saved traces.
