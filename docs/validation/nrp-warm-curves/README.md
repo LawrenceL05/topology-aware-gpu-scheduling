@@ -22,3 +22,5 @@ Across 80 matched pairs, the local A40 had lower end-to-end latency every time. 
 ![Median warm inference latency by input and output token count](latency.png)
 
 [Raw observations](results.json) · [Client](run.py) · [Analysis](analyze.py)
+
+The [client-locality follow-up](../nrp-client-locality/README.md) tests both client locations and records GPU utilization.
