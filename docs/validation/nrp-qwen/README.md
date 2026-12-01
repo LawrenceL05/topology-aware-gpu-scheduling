@@ -1,0 +1,7 @@
+# Real inference on NRP, November 30, 2026 (Pacific)
+
+The repository's Ray-managed Dynamo adapter started one independent vLLM replica on an NVIDIA A40 at CSU Bakersfield (driver 615.71.10). The model was Qwen3-0.6B at the revision in the [runtime contract](../../../deploy/dynamo-v1/contract.json). The pod used two CPUs, 10 GiB RAM, and the digest-pinned Dynamo base image with Ray 2.55.0 installed. The caller ran etcd 3.5.21, NATS 2.10.26 with JetStream and a Dynamo frontend in the same pod. The frontend and replica shared namespace nrp-qwen.
+
+After model download and frontend startup, adapter startup through its readiness completion took 113.56 seconds. Three sequential greedy requests to the loopback completions endpoint each produced 16 tokens, in 61.1, 60.0 and 60.0 milliseconds. The model continued the first two prompts with Paris and Au and answered the arithmetic prompt incorrectly. These are functional smoke-test timings. The adapter reported closed after the requests. Worker logs included EngineDeadError during teardown.
+
+The [driver](run.py) uses one planned GPU and the project adapter. Start the frontend and dependencies as described in the [lifecycle guide](../../../docs/dynamo-lifecycle.md) with namespace nrp-qwen, then run the driver from the repository root with the repository on PYTHONPATH. [Raw responses and timings](results.json) include every measured request. Multi-replica validation and scheduling comparisons remain open in #3 and #43.

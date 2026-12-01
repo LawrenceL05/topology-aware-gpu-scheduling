@@ -1,11 +1,12 @@
 """Execute one ordinary Ray task per selected GPU in an atomic reservation."""
 
 from collections import Counter
+from time import perf_counter
 from .policy import Plan, positive
 
 
 def run(plan: Plan, worker, *, reservation_timeout: float = 60,
-        execution_timeout: float = 300):
+        execution_timeout: float = 300, timings: dict | None = None):
     """Call worker(rank) on each selected node and return results in rank order.
 
     Caller initializes Ray and supplies a serializable function. Each worker
@@ -31,10 +32,13 @@ def run(plan: Plan, worker, *, reservation_timeout: float = 60,
         if any(resources.get(r, 0) < required for r in (key, "CPU", "GPU")):
             raise ValueError(f"Insufficient total resources on {key}")
     bundles = [{"CPU": 1, "GPU": 1, n.resource_key: 1} for n in plan.workers]
+    reservation_start = perf_counter()
     group = placement_group(bundles, strategy="PACK")
     refs = []
     try:
         ray.get(group.ready(), timeout=reservation_timeout)
+        if timings is not None:
+            timings["reservation_s"] = perf_counter() - reservation_start
         remote_worker = ray.remote(worker)
         for rank, node in enumerate(plan.workers):
             refs.append(remote_worker.options(
@@ -45,9 +49,9 @@ def run(plan: Plan, worker, *, reservation_timeout: float = 60,
                     placement_group_capture_child_tasks=False),
             ).remote(rank))
         return ray.get(refs, timeout=execution_timeout)
+    except BaseException:
+        for ref in refs:
+            ray.cancel(ref, force=True)
+        raise
     finally:
-        try:
-            for ref in refs:
-                ray.cancel(ref, force=True)
-        finally:
-            remove_placement_group(group)
+        remove_placement_group(group)
