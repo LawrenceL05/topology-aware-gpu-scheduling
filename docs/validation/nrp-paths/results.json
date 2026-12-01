@@ -1,0 +1,713 @@
+{
+  "model": "Qwen/Qwen3-0.6B",
+  "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "source": {
+    "pod": "paper-path-src",
+    "host": "k8s-haosu-03.sdsc.optiputer.net",
+    "gpu": "NVIDIA GeForce RTX 2080 Ti, GPU-42456d10-e944-5662-0c34-8f2b7b9522d8"
+  },
+  "rows": [
+    {
+      "block": -1,
+      "tokens": 32,
+      "path": "near",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 65536,
+      "jct_s": 0.7869731370010413,
+      "remote_phase_s": 0.46236099998350255
+    },
+    {
+      "block": -1,
+      "tokens": 32,
+      "path": "far",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 65536,
+      "jct_s": 0.1918719359964598,
+      "remote_phase_s": 0.1606313649972435
+    },
+    {
+      "block": -1,
+      "tokens": 256,
+      "path": "far",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 524288,
+      "jct_s": 0.350984068994876,
+      "remote_phase_s": 0.31757771800039336
+    },
+    {
+      "block": -1,
+      "tokens": 256,
+      "path": "near",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 524288,
+      "jct_s": 0.2889639569912106,
+      "remote_phase_s": 0.2572916309873108
+    },
+    {
+      "block": -1,
+      "tokens": 512,
+      "path": "far",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 1048576,
+      "jct_s": 0.3555370960093569,
+      "remote_phase_s": 0.31889931598561816
+    },
+    {
+      "block": -1,
+      "tokens": 512,
+      "path": "near",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 1048576,
+      "jct_s": 0.34171173398499377,
+      "remote_phase_s": 0.30270085600204766
+    },
+    {
+      "block": 0,
+      "tokens": 32,
+      "path": "near",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 65536,
+      "jct_s": 0.16410185501445085,
+      "remote_phase_s": 0.1330730530025903
+    },
+    {
+      "block": 0,
+      "tokens": 32,
+      "path": "far",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 65536,
+      "jct_s": 0.18894937299774028,
+      "remote_phase_s": 0.15820798400091007
+    },
+    {
+      "block": 0,
+      "tokens": 256,
+      "path": "far",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 524288,
+      "jct_s": 0.29993102498701774,
+      "remote_phase_s": 0.26830690799397416
+    },
+    {
+      "block": 0,
+      "tokens": 256,
+      "path": "near",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 524288,
+      "jct_s": 0.29008100600913167,
+      "remote_phase_s": 0.2586156080069486
+    },
+    {
+      "block": 0,
+      "tokens": 512,
+      "path": "near",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 1048576,
+      "jct_s": 0.3395143410016317,
+      "remote_phase_s": 0.3010527220030781
+    },
+    {
+      "block": 0,
+      "tokens": 512,
+      "path": "far",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 1048576,
+      "jct_s": 0.40160120598739013,
+      "remote_phase_s": 0.36326142100733705
+    },
+    {
+      "block": 1,
+      "tokens": 32,
+      "path": "far",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 65536,
+      "jct_s": 0.19617603399092332,
+      "remote_phase_s": 0.1575933359854389
+    },
+    {
+      "block": 1,
+      "tokens": 32,
+      "path": "near",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 65536,
+      "jct_s": 0.16130103502655402,
+      "remote_phase_s": 0.1283043940202333
+    },
+    {
+      "block": 1,
+      "tokens": 256,
+      "path": "far",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 524288,
+      "jct_s": 0.3305989429936744,
+      "remote_phase_s": 0.29873431098531
+    },
+    {
+      "block": 1,
+      "tokens": 256,
+      "path": "near",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 524288,
+      "jct_s": 0.2879346469999291,
+      "remote_phase_s": 0.2557906509900931
+    },
+    {
+      "block": 1,
+      "tokens": 512,
+      "path": "far",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 1048576,
+      "jct_s": 0.3539867020153906,
+      "remote_phase_s": 0.31540834601037204
+    },
+    {
+      "block": 1,
+      "tokens": 512,
+      "path": "near",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 1048576,
+      "jct_s": 0.3380420039757155,
+      "remote_phase_s": 0.2995395679899957
+    },
+    {
+      "block": 2,
+      "tokens": 32,
+      "path": "far",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 65536,
+      "jct_s": 0.18830041401088238,
+      "remote_phase_s": 0.1574559290020261
+    },
+    {
+      "block": 2,
+      "tokens": 32,
+      "path": "near",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 65536,
+      "jct_s": 0.16435639499104582,
+      "remote_phase_s": 0.1281610029982403
+    },
+    {
+      "block": 2,
+      "tokens": 256,
+      "path": "far",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 524288,
+      "jct_s": 0.33172968999133445,
+      "remote_phase_s": 0.30064119800226763
+    },
+    {
+      "block": 2,
+      "tokens": 256,
+      "path": "near",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 524288,
+      "jct_s": 0.29439500701846555,
+      "remote_phase_s": 0.26238207501592115
+    },
+    {
+      "block": 2,
+      "tokens": 512,
+      "path": "far",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 1048576,
+      "jct_s": 0.3955273950123228,
+      "remote_phase_s": 0.3571829950087704
+    },
+    {
+      "block": 2,
+      "tokens": 512,
+      "path": "near",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 1048576,
+      "jct_s": 0.33913068400579505,
+      "remote_phase_s": 0.3005960450100247
+    },
+    {
+      "block": 3,
+      "tokens": 32,
+      "path": "near",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 65536,
+      "jct_s": 0.1586589649959933,
+      "remote_phase_s": 0.12840879199211486
+    },
+    {
+      "block": 3,
+      "tokens": 32,
+      "path": "far",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 65536,
+      "jct_s": 0.18774081201991066,
+      "remote_phase_s": 0.15756224500364624
+    },
+    {
+      "block": 3,
+      "tokens": 256,
+      "path": "near",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 524288,
+      "jct_s": 0.2867060439893976,
+      "remote_phase_s": 0.2566560549894348
+    },
+    {
+      "block": 3,
+      "tokens": 256,
+      "path": "far",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 524288,
+      "jct_s": 0.30011977200047113,
+      "remote_phase_s": 0.2679759830061812
+    },
+    {
+      "block": 3,
+      "tokens": 512,
+      "path": "near",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 1048576,
+      "jct_s": 0.3403363329998683,
+      "remote_phase_s": 0.3018124279915355
+    },
+    {
+      "block": 3,
+      "tokens": 512,
+      "path": "far",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 1048576,
+      "jct_s": 0.3856002459942829,
+      "remote_phase_s": 0.34705060499254614
+    },
+    {
+      "block": 4,
+      "tokens": 32,
+      "path": "near",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 65536,
+      "jct_s": 0.15973226798814721,
+      "remote_phase_s": 0.12954726198222488
+    },
+    {
+      "block": 4,
+      "tokens": 32,
+      "path": "far",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 65536,
+      "jct_s": 0.1877773710002657,
+      "remote_phase_s": 0.15755514599732123
+    },
+    {
+      "block": 4,
+      "tokens": 256,
+      "path": "near",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 524288,
+      "jct_s": 0.2894523949944414,
+      "remote_phase_s": 0.25730723902233876
+    },
+    {
+      "block": 4,
+      "tokens": 256,
+      "path": "far",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 524288,
+      "jct_s": 0.3300410100200679,
+      "remote_phase_s": 0.2992494979989715
+    },
+    {
+      "block": 4,
+      "tokens": 512,
+      "path": "far",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 1048576,
+      "jct_s": 0.35423857101704925,
+      "remote_phase_s": 0.31584876199485734
+    },
+    {
+      "block": 4,
+      "tokens": 512,
+      "path": "near",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 1048576,
+      "jct_s": 0.338358173990855,
+      "remote_phase_s": 0.2997829389933031
+    },
+    {
+      "block": 5,
+      "tokens": 32,
+      "path": "near",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 65536,
+      "jct_s": 0.16244237101636827,
+      "remote_phase_s": 0.1295088260085322
+    },
+    {
+      "block": 5,
+      "tokens": 32,
+      "path": "far",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 65536,
+      "jct_s": 0.18919586300035007,
+      "remote_phase_s": 0.1581991629791446
+    },
+    {
+      "block": 5,
+      "tokens": 256,
+      "path": "near",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 524288,
+      "jct_s": 0.2903153079969343,
+      "remote_phase_s": 0.2595472599787172
+    },
+    {
+      "block": 5,
+      "tokens": 256,
+      "path": "far",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 524288,
+      "jct_s": 0.33097771200118586,
+      "remote_phase_s": 0.2998780870111659
+    },
+    {
+      "block": 5,
+      "tokens": 512,
+      "path": "far",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 1048576,
+      "jct_s": 0.40133033200982027,
+      "remote_phase_s": 0.3629785960074514
+    },
+    {
+      "block": 5,
+      "tokens": 512,
+      "path": "near",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 1048576,
+      "jct_s": 0.38466648099711165,
+      "remote_phase_s": 0.34609136899234727
+    },
+    {
+      "block": 6,
+      "tokens": 32,
+      "path": "far",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 65536,
+      "jct_s": 0.18854807200841606,
+      "remote_phase_s": 0.15776587100117467
+    },
+    {
+      "block": 6,
+      "tokens": 32,
+      "path": "near",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 65536,
+      "jct_s": 0.15904229099396616,
+      "remote_phase_s": 0.12885401997482404
+    },
+    {
+      "block": 6,
+      "tokens": 256,
+      "path": "far",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 524288,
+      "jct_s": 0.3326766999962274,
+      "remote_phase_s": 0.30009376601083204
+    },
+    {
+      "block": 6,
+      "tokens": 256,
+      "path": "near",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 524288,
+      "jct_s": 0.29091737599810585,
+      "remote_phase_s": 0.2597346190013923
+    },
+    {
+      "block": 6,
+      "tokens": 512,
+      "path": "far",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 1048576,
+      "jct_s": 0.3856892400071956,
+      "remote_phase_s": 0.3473173759994097
+    },
+    {
+      "block": 6,
+      "tokens": 512,
+      "path": "near",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 1048576,
+      "jct_s": 0.3397705359966494,
+      "remote_phase_s": 0.3012989849958103
+    },
+    {
+      "block": 7,
+      "tokens": 32,
+      "path": "near",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 65536,
+      "jct_s": 0.15968239499488845,
+      "remote_phase_s": 0.1293085890065413
+    },
+    {
+      "block": 7,
+      "tokens": 32,
+      "path": "far",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 65536,
+      "jct_s": 0.18869163800263777,
+      "remote_phase_s": 0.15793112499522977
+    },
+    {
+      "block": 7,
+      "tokens": 256,
+      "path": "near",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 524288,
+      "jct_s": 0.28769179500523023,
+      "remote_phase_s": 0.25714620799408294
+    },
+    {
+      "block": 7,
+      "tokens": 256,
+      "path": "far",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 524288,
+      "jct_s": 0.29938469402259216,
+      "remote_phase_s": 0.26820163801312447
+    },
+    {
+      "block": 7,
+      "tokens": 512,
+      "path": "far",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 1048576,
+      "jct_s": 0.38523625800735317,
+      "remote_phase_s": 0.3467351679864805
+    },
+    {
+      "block": 7,
+      "tokens": 512,
+      "path": "near",
+      "target": {
+        "pod": "paper-lal026-two",
+        "host": "oru.gp-argo.greatplains.net",
+        "gpu": "NVIDIA A100-PCIE-40GB, GPU-03b45f3b-772b-fe20-e5da-da19b8c2c4f3"
+      },
+      "activation_bytes": 1048576,
+      "jct_s": 0.33964217800530605,
+      "remote_phase_s": 0.30110140901524574
+    }
+  ]
+}
