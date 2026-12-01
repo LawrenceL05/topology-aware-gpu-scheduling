@@ -29,4 +29,27 @@ Both policies estimate each replica's service time from its local-client median 
 
 Positive values mean slower completion with the path term. All 15 changes occurred on 16-output-token requests. For 32, 128 and 2048 input tokens, mean completion time rose by 36.3, 28.4 and 51.2 ms respectively on the A10 client. Other shapes had identical placements. Both policies had zero modeled queue delay at these recorded arrival intervals. All expected paired observations were present.
 
-This offline comparison assumes the selected replica would retain its observed latency if it received only the routed traffic. The original client waited for each concurrent request pair before starting the next. A live comparison with independently scheduled arrivals, alternating policy order and fresh path measurements remains open under [issue #58](https://github.com/LawrenceL05/topology-aware-gpu-scheduling/issues/58).
+This offline comparison assumes the selected replica would retain its observed latency if it received only the routed traffic. The original client waited for each concurrent request pair before starting the next. The live comparison below uses independently scheduled arrivals, alternating policy order and fresh path measurements for [issue #58](https://github.com/LawrenceL05/topology-aware-gpu-scheduling/issues/58).
+
+## Live paired path-cost protocol
+
+Use two warm replicas of the pinned model, with the client running on each GPU host in turn. On each host run `python live_path_cost.py calibrate CLIENT PEER_URL /tmp/path58-CLIENT.json`, replacing CLIENT with a10 or peer. Copy both calibration files to both hosts before replay. Each client measures 12 fresh HTTP round trips to each replica. The probe reads the model-list response and uses the same new-connection behavior as inference. Local inference calibration covers each of the eight request shapes. Drop the first probe and the first inference observation for each setting.
+
+Both policies use the same median local inference cost per replica and shape. The enabled policy adds the client-to-destination HTTP probe median minus that destination's loopback probe median, floored at zero. This models incremental endpoint and network overhead for a small HTTP response. It does not measure one-way propagation or workload-specific transfer throughput.
+
+Run `python live_path_cost.py replay CLIENT PEER_URL live-CLIENT.json` on each client in turn. Four independently seeded blocks each contain 16 arrivals at fixed 450 ms intervals. Each policy receives the same request shapes, order and offsets within a block. Policy order alternates and both queues drain between traces. Time starts at scheduled arrival and ends after the full response. Run `python summarize_live.py live-a10.json live-peer.json` to verify matching, count failures and compare completion time and queue delay by request shape.
+
+
+
+### Live NRP result, December 1, 2026
+
+The A10 ran on hcc-nrp-shor-c6029.unl.edu (driver 595.91.07). The peer was an RTX 3090 on uicnrp-fiona2.evl.uic.edu (driver 615.71.09). The A40 used for the historical replay was unavailable. Both policies used the same two pods, vLLM 0.26.0 and the pinned Qwen3-0.6B revision above. Each replica had one CPU and 8 GiB of host memory. The A10 client ran first. All 256 timed requests completed. Each client contributed 64 matched pairs.
+
+| Client | Remote HTTP increment | Placements changed | Mean queue delay, off → on | Mean completion time, off → on |
+| --- | ---: | ---: | ---: | ---: |
+| A10 | 42.67 ms | 3/64 | 2.629 → 2.442 s | 4.282 → 4.010 s (−6.3%) |
+| RTX 3090 | 43.04 ms | 1/64 | 2.209 → 2.341 s | 3.713 → 3.856 s (+3.9%) |
+
+The four block mean completion-time changes were −611, −446, −12 and −17 ms for the A10 client and −49, −54, +31 and +645 ms for the RTX 3090 client. The RTX 3090 block with the largest slowdown had identical placements under both policies. An A10 block with identical placements also improved by 446 ms. Run-to-run variation can therefore exceed the mean policy difference. This allocation establishes that the path term can change routes. It gives inconclusive evidence for a repeatable latency benefit.
+
+The [A10 calibration](live-58/path58-a10.json) and [RTX calibration](live-58/path58-peer.json) include every raw probe and service sample in seconds. The [A10 traces](live-58/live-a10.json) and [RTX traces](live-58/live-peer.json) include the scheduled offsets, input and output sizes, selected replicas, queue delays, completion times and errors. Run `python summarize_live.py live-58/live-a10.json live-58/live-peer.json` from this directory for the per-shape and per-block results.
