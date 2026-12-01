@@ -108,6 +108,11 @@ published release. See [current status and validation](docs/current-status.md).
 
 ### Changed
 
+- Update the roadmap to reuse existing upstream milestones and replace
+  completed initial setup instructions with ongoing triage and release-readiness
+  guidance
+  ([PR #39](https://github.com/LawrenceL05/topology-aware-gpu-scheduling/pull/39)).
+
 - Complete the release workflow with current milestone gates, exact-commit CI
   and version checks, generated notes reconciled with the changelog, verified
   annotated tags, and recovery after interrupted publication. Propose 0.2.0
