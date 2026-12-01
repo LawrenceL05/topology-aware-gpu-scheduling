@@ -15,3 +15,18 @@ With the client on the A40, the A40 finished first in 80 of 80 pairs. With the c
 Average utilization over the whole measured interval was 14.2% on the A40 and 16.3% on the A10, below the NRP 40% target. Running one matched request concurrently per replica did not keep the devices busy enough. These results characterize low concurrency.
 
 ![Latency with client location reversed](locality.png)
+
+## Does a directional path estimate improve routing?
+
+Run `python docs/validation/nrp-client-locality/path_cost_replay.py --output pairs.csv` to reproduce the [80 held-out routing comparisons](path-cost-pairs.csv) from the two client traces above. Blocks 0–4 calibrate the router. Blocks 5–9 supply the arrivals and both observed endpoint durations. Each replay starts with empty queues and uses the original within-block arrival offsets.
+
+Both policies estimate each replica's service time from its local-client median for the request shape. The path-aware policy adds the median remote residual across calibration requests for that client and destination, floored at zero. This estimates incremental end-to-end overhead above local service, including host and HTTP effects. It is an indirect estimate of network cost. Each replay scores the selected replica with its held-out duration. Outcome timings include the path already.
+
+| Client | Remote increment | Changed routes | Mean change in completion time | Range of block means |
+| --- | ---: | ---: | ---: | ---: |
+| A10 | 93.8 ms | 15/40 | +14.5 ms | −8.7 to +26.5 ms |
+| A40 | 100.4 ms | 0/40 | 0 ms | 0 to 0 ms |
+
+Positive values mean slower completion with the path term. All 15 changes occurred on 16-output-token requests. For 32, 128 and 2048 input tokens, mean completion time rose by 36.3, 28.4 and 51.2 ms respectively on the A10 client. Other shapes had identical placements. Both policies had zero modeled queue delay at these recorded arrival intervals. All expected paired observations were present.
+
+This offline comparison assumes the selected replica would retain its observed latency if it received only the routed traffic. The original client waited for each concurrent request pair before starting the next. A live comparison with independently scheduled arrivals, alternating policy order and fresh path measurements remains open under [issue #58](https://github.com/LawrenceL05/topology-aware-gpu-scheduling/issues/58).
