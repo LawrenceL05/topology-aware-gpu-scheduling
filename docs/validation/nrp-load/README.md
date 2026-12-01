@@ -24,3 +24,19 @@ All 256 requests completed. a is the A10 and b the A100. Normalized JCT is a mea
 | 130% | Earliest finish | 2.691 | 1.471 / 2.516 | 0.729 | 1.092 | 16.4% / 8.1% |
 
 At the higher load, earliest finish drained the traces faster and reduced p95 latency. Its median latency and mean paired JCT ratio increased. The outcome depends on which objective the scheduler optimizes. GPU activity stayed low under this serial admission design; the observation does not establish GPU saturation or a general utilization improvement.
+
+## Why normalized JCT rose at high load
+
+At 130% offered load, earliest-finish reduced mean request completion time from 1.7361 to 1.3425 seconds. Yet the mean of the 64 individual completion-time ratios was 1.09232. Each ratio divides by that request's own round-robin completion time. A second of delay therefore contributes more to the metric for a request that completed quickly under round-robin.
+
+| Request shape (input/output tokens) | Pairs | Mean JCT, round-robin → earliest-finish (s) | Queue contribution within group | Post-dispatch contribution within group | Contribution to overall change |
+|---|---:|---:|---:|---:|---:|
+| 32/8 | 32 | 1.241 → 0.918 | +20.23 pp | −2.34 pp | +8.95 pp |
+| 512/32 | 32 | 2.231 → 1.767 | +5.56 pp | −4.99 pp | +0.29 pp |
+| All | 64 | 1.736 → 1.343 | +12.90 pp | −3.66 pp | +9.23 pp |
+
+For each matched request, subtract baseline queue delay from selected-policy queue delay and divide by baseline JCT. Repeat for post-dispatch time (JCT minus queue delay). The two terms sum to the fractional change in JCT for that request. Average each term within shape, then multiply by the shape's share of all requests to obtain its contribution to the overall result. Totals use unrounded values. Post-dispatch time includes transport and serving.
+
+The 16 short requests with the fastest observed round-robin completions went from 0.386 to 0.665 seconds on average. Their mean paired JCT penalty was 67.1%, with queue delay contributing +72.6 percentage points. The other 16 short requests went from 2.096 to 1.172 seconds, offsetting part of that penalty. This retrospective split explains the weighting in these four traces. Baseline completion time is only known after execution and cannot serve as a live routing feature.
+
+Run the [decomposition script](decompose.py) with Python to reproduce the table and short-request breakdown from [the raw traces](results.json). It matches by repetition, request index, shape and scheduled arrival offset, checks for missing counterparts, duplicates and errors, and verifies the additive identity.
