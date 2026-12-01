@@ -69,7 +69,8 @@ The **[V1.2 topology guide](docs/v1.2-topology-discovery.md)** explains the new
 GPU relationship graph and its current enforcement boundary. The
 **[single-GPU validation report](docs/one-gpu-validation.md)** records the first
 physical-GPU inventory, Ray assignment, oversubscription rejection, and direct
-CUDA smoke test.
+CUDA smoke test. The [NRP validation report](docs/validation/nrp-2026-11-29/README.md) adds two-GPU PCIe discovery, distributed CUDA execution and bidirectional TCP measurements on physical hosts.
+The [one-worker follow-up](docs/validation/nrp-one-worker/README.md) compares model-specific placement and measured job completion time.
 
 ## Evaluation
 
@@ -90,7 +91,7 @@ This repository includes an initial Python placement policy, automatic
 intra-node GPU topology discovery, a network interface inventory, opt-in
 inter-node TCP link measurement, a Ray execution adapter, and a KAI Scheduler
 lifecycle adapter. It is an experimental foundation: real GPU benchmarks,
-real-workload traces, GPU-to-NIC affinity, and physical multi-node link validation
+real-workload traces and GPU-to-NIC affinity
 are not yet included. The
 [Dynamo lifecycle adapter](docs/dynamo-lifecycle.md) has CPU/fake-engine coverage;
 real Dynamo/CUDA inference remains unverified.
@@ -161,3 +162,7 @@ fact. Inter-node bandwidth is supplied as well, unless a controlled
 intra-node graph. Each GPU node must advertise exactly one
 `topology_node:<name>` custom resource. The current Ray adapter reserves a node
 but cannot select a particular physical GPU pair from this graph.
+
+The [NRP size sweep](docs/validation/nrp-size-sweep/README.md) measures the one-worker placement crossover.
+
+The [NRP inference smoke test](docs/validation/nrp-qwen/README.md) serves Qwen3-0.6B through the Ray-managed Dynamo adapter on an A40.

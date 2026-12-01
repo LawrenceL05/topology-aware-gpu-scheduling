@@ -100,6 +100,21 @@ class InventoryTests(unittest.TestCase):
         self.assertEqual((node.name, node.gpu_model, node.available_gpus, node.memory_gb_per_gpu),
                          ("a", "H100", 1, 80))
 
+    def test_geforce_profile_keys_and_family_filter(self):
+        from topology_scheduler import Workload, choose_placement
+
+        devices = tuple(GPUDevice(i, str(i), "NVIDIA " + model, "G", 10, str(i))
+                        for i, model in enumerate(("GeForce GTX 1080 Ti", "GeForce RTX 3090")))
+        nodes = [RayNodeInventory(str(i), str(i), f"topology_node:{i}", 1, (dev,)).as_planner_node()
+                 for i, dev in enumerate(devices)]
+        self.assertEqual([n.gpu_model for n in nodes], ["GeForce GTX 1080 Ti", "GeForce RTX 3090"])
+        workload = Workload(1, 1, {"G": 10, nodes[1].gpu_model: 1})
+        self.assertEqual(choose_placement(nodes, workload, {}).workers, (nodes[1],))
+        family = choose_placement(nodes, workload, {}, policy="accelerator_type", accelerator_type="G")
+        self.assertEqual(family.workers, (nodes[0],))
+        with self.assertRaisesRegex(ValueError, "Mixed GPU models"):
+            RayNodeInventory("id", "a", "topology_node:a", 2, devices).as_planner_node()
+
     def test_rejects_mixed_gpu_models(self):
         a = GPUDevice(0, "0", "A", "A", 80, "0")
         b = GPUDevice(1, "1", "B", "B", 80, "1")

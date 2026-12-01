@@ -1,0 +1,2646 @@
+{
+  "model": "Qwen/Qwen3-0.6B",
+  "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "records": [
+    {
+      "block": -1,
+      "position": 0,
+      "node": "remote",
+      "input": 32,
+      "output": 16,
+      "seconds": 0.496276190970093,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 48,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "c6ce6f63ed3d5cd2fcb0cbdccadbbd7dff3383031be36ac18bc70ff13964955c"
+    },
+    {
+      "block": -1,
+      "position": 1,
+      "node": "local",
+      "input": 32,
+      "output": 16,
+      "seconds": 0.3231234479462728,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 48,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "c6ce6f63ed3d5cd2fcb0cbdccadbbd7dff3383031be36ac18bc70ff13964955c"
+    },
+    {
+      "block": -1,
+      "position": 0,
+      "node": "local",
+      "input": 2048,
+      "output": 16,
+      "seconds": 0.30410865700105205,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2064,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "e653c91078182fb586acc059bef169fa28548127b5e534123d5ab350ec34a052"
+    },
+    {
+      "block": -1,
+      "position": 1,
+      "node": "remote",
+      "input": 2048,
+      "output": 16,
+      "seconds": 0.48353506304556504,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2064,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "e653c91078182fb586acc059bef169fa28548127b5e534123d5ab350ec34a052"
+    },
+    {
+      "block": -1,
+      "position": 0,
+      "node": "local",
+      "input": 32,
+      "output": 128,
+      "seconds": 2.2189074820489623,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 160,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "05633e0baed8066971ac3af03add16488a1197f3bfc9fc37969efb9febe3655d"
+    },
+    {
+      "block": -1,
+      "position": 1,
+      "node": "remote",
+      "input": 32,
+      "output": 128,
+      "seconds": 2.984382499009371,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 160,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "38ffd028c070b0919ce25ec4b3318fd837eb9c5cc6f67aa2ed4304962d9bbaf5"
+    },
+    {
+      "block": -1,
+      "position": 0,
+      "node": "local",
+      "input": 128,
+      "output": 16,
+      "seconds": 0.2945066210231744,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 144,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "8d7a46713e34bf41617cb43a7db5e0b3c6bc54ee8048d0eb0ff20dca886e810c"
+    },
+    {
+      "block": -1,
+      "position": 1,
+      "node": "remote",
+      "input": 128,
+      "output": 16,
+      "seconds": 0.4663061120081693,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 144,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "8d7a46713e34bf41617cb43a7db5e0b3c6bc54ee8048d0eb0ff20dca886e810c"
+    },
+    {
+      "block": -1,
+      "position": 0,
+      "node": "remote",
+      "input": 128,
+      "output": 128,
+      "seconds": 2.8801453220075928,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 256,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "467479af0e231c25b576cfdb8f9c3bd0eefbf193244ef50cdd0a7cc8a8451b56"
+    },
+    {
+      "block": -1,
+      "position": 1,
+      "node": "local",
+      "input": 128,
+      "output": 128,
+      "seconds": 2.2480799950426444,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 256,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "9fff494bea836147bbf0a06ec7c3ba37c72053728937c6a608c6576a662302a3"
+    },
+    {
+      "block": -1,
+      "position": 0,
+      "node": "remote",
+      "input": 512,
+      "output": 16,
+      "seconds": 0.3968825680203736,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 528,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "9cbd745a314f66d88a0f41ff050474ac0c28220fbc3266b3d7beecca446c00b0"
+    },
+    {
+      "block": -1,
+      "position": 1,
+      "node": "local",
+      "input": 512,
+      "output": 16,
+      "seconds": 0.28623173804953694,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 528,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "9cbd745a314f66d88a0f41ff050474ac0c28220fbc3266b3d7beecca446c00b0"
+    },
+    {
+      "block": -1,
+      "position": 0,
+      "node": "remote",
+      "input": 2048,
+      "output": 128,
+      "seconds": 2.5678364019840956,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2176,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "3f394e5de98d7e30b6cbf38f9ed6ee0f62ec97b14b4c24355406a55e9041f12d"
+    },
+    {
+      "block": -1,
+      "position": 1,
+      "node": "local",
+      "input": 2048,
+      "output": 128,
+      "seconds": 2.2488369200145826,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2176,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "3f394e5de98d7e30b6cbf38f9ed6ee0f62ec97b14b4c24355406a55e9041f12d"
+    },
+    {
+      "block": -1,
+      "position": 0,
+      "node": "local",
+      "input": 512,
+      "output": 128,
+      "seconds": 2.2431127820163965,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 640,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "bf43089054a078deb336bdb8764df467ee299a3207fd670a308c531adc6b4601"
+    },
+    {
+      "block": -1,
+      "position": 1,
+      "node": "remote",
+      "input": 512,
+      "output": 128,
+      "seconds": 3.0151359610026702,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 640,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "bf43089054a078deb336bdb8764df467ee299a3207fd670a308c531adc6b4601"
+    },
+    {
+      "block": 0,
+      "position": 0,
+      "node": "remote",
+      "input": 32,
+      "output": 128,
+      "seconds": 3.025841810973361,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 160,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "50c3be526d2dfad6c9afb01bcb3618b6461d7396fea0b557fd414464fc4bea9e"
+    },
+    {
+      "block": 0,
+      "position": 1,
+      "node": "local",
+      "input": 32,
+      "output": 128,
+      "seconds": 2.231562787957955,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 160,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "0eca8b9812f29a3e0c29762433d11021fbeb70a7ac405e4091c6dbb6d3e7822e"
+    },
+    {
+      "block": 0,
+      "position": 0,
+      "node": "local",
+      "input": 512,
+      "output": 16,
+      "seconds": 0.2855486359912902,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 528,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "daf51894ad00c020c1b90824856a3ab590eb3c681bf8bc7b7dad823cbd9d99e7"
+    },
+    {
+      "block": 0,
+      "position": 1,
+      "node": "remote",
+      "input": 512,
+      "output": 16,
+      "seconds": 0.4708812219905667,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 528,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "daf51894ad00c020c1b90824856a3ab590eb3c681bf8bc7b7dad823cbd9d99e7"
+    },
+    {
+      "block": 0,
+      "position": 0,
+      "node": "remote",
+      "input": 512,
+      "output": 128,
+      "seconds": 3.007464569003787,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 640,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "60982f24ddad65e9da35e77e5485196c4a7aa57e3ac378065b234bf6cbbaa2e5"
+    },
+    {
+      "block": 0,
+      "position": 1,
+      "node": "local",
+      "input": 512,
+      "output": 128,
+      "seconds": 2.26117258699378,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 640,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "60982f24ddad65e9da35e77e5485196c4a7aa57e3ac378065b234bf6cbbaa2e5"
+    },
+    {
+      "block": 0,
+      "position": 0,
+      "node": "local",
+      "input": 128,
+      "output": 128,
+      "seconds": 2.267257972038351,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 256,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "df4191589304f6ba15da3fb35487e16f881f8dfba08e59089432b60fdd5b2f1c"
+    },
+    {
+      "block": 0,
+      "position": 1,
+      "node": "remote",
+      "input": 128,
+      "output": 128,
+      "seconds": 2.5133863930241205,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 256,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "df4191589304f6ba15da3fb35487e16f881f8dfba08e59089432b60fdd5b2f1c"
+    },
+    {
+      "block": 0,
+      "position": 0,
+      "node": "local",
+      "input": 2048,
+      "output": 128,
+      "seconds": 2.2634512840304524,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2176,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "59baa603f8ea2e0819b3957e09b7b645d3d909b0676cfdc298a81166f889cbd6"
+    },
+    {
+      "block": 0,
+      "position": 1,
+      "node": "remote",
+      "input": 2048,
+      "output": 128,
+      "seconds": 3.0644581699743867,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2176,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "59baa603f8ea2e0819b3957e09b7b645d3d909b0676cfdc298a81166f889cbd6"
+    },
+    {
+      "block": 0,
+      "position": 0,
+      "node": "local",
+      "input": 32,
+      "output": 16,
+      "seconds": 0.28092381299939007,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 48,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "820f0b3c5273aa06b130187c39cb86d308fa9fbc83f5f4e5501c6a108d040f6a"
+    },
+    {
+      "block": 0,
+      "position": 1,
+      "node": "remote",
+      "input": 32,
+      "output": 16,
+      "seconds": 0.4530249750241637,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 48,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "820f0b3c5273aa06b130187c39cb86d308fa9fbc83f5f4e5501c6a108d040f6a"
+    },
+    {
+      "block": 0,
+      "position": 0,
+      "node": "remote",
+      "input": 128,
+      "output": 16,
+      "seconds": 0.4569615019718185,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 144,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "492f8233e9e219287277a88015b4e7a79fe0eaee2523be365bf1c55a9844a184"
+    },
+    {
+      "block": 0,
+      "position": 1,
+      "node": "local",
+      "input": 128,
+      "output": 16,
+      "seconds": 0.28703260800102726,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 144,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "492f8233e9e219287277a88015b4e7a79fe0eaee2523be365bf1c55a9844a184"
+    },
+    {
+      "block": 0,
+      "position": 0,
+      "node": "remote",
+      "input": 2048,
+      "output": 16,
+      "seconds": 0.4643451299634762,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2064,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "87ae7468b9056a26b119668e1ebb9fa3fb9c2f3f6a5be03e30243ffe808bd94e"
+    },
+    {
+      "block": 0,
+      "position": 1,
+      "node": "local",
+      "input": 2048,
+      "output": 16,
+      "seconds": 0.28849066997645423,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2064,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "87ae7468b9056a26b119668e1ebb9fa3fb9c2f3f6a5be03e30243ffe808bd94e"
+    },
+    {
+      "block": 1,
+      "position": 0,
+      "node": "local",
+      "input": 512,
+      "output": 128,
+      "seconds": 2.2563346389797516,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 640,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "fa691dcf378a9e9dba9d83de43ded7fe0bd8968569dbd2ef7d5039bd59402d35"
+    },
+    {
+      "block": 1,
+      "position": 1,
+      "node": "remote",
+      "input": 512,
+      "output": 128,
+      "seconds": 3.00529496796662,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 640,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "fa691dcf378a9e9dba9d83de43ded7fe0bd8968569dbd2ef7d5039bd59402d35"
+    },
+    {
+      "block": 1,
+      "position": 0,
+      "node": "remote",
+      "input": 2048,
+      "output": 128,
+      "seconds": 2.884652875014581,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2176,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "333c758eed3dd496d293516ead2755a730b4cd8b6db00e054d4bb8472b7d9e7d"
+    },
+    {
+      "block": 1,
+      "position": 1,
+      "node": "local",
+      "input": 2048,
+      "output": 128,
+      "seconds": 2.258775094000157,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2176,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "333c758eed3dd496d293516ead2755a730b4cd8b6db00e054d4bb8472b7d9e7d"
+    },
+    {
+      "block": 1,
+      "position": 0,
+      "node": "remote",
+      "input": 128,
+      "output": 128,
+      "seconds": 2.51377986400621,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 256,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "6f6eb507172401d14424789d0f0a7834634d51ebd6d5d8c1aeaeed386f7983db"
+    },
+    {
+      "block": 1,
+      "position": 1,
+      "node": "local",
+      "input": 128,
+      "output": 128,
+      "seconds": 2.2487687810207717,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 256,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "6f6eb507172401d14424789d0f0a7834634d51ebd6d5d8c1aeaeed386f7983db"
+    },
+    {
+      "block": 1,
+      "position": 0,
+      "node": "remote",
+      "input": 32,
+      "output": 16,
+      "seconds": 0.42465767497196794,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 48,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "5edb66fc0837c8800638d72eae1c7187f686dc22a45d94f119d99138c86c115b"
+    },
+    {
+      "block": 1,
+      "position": 1,
+      "node": "local",
+      "input": 32,
+      "output": 16,
+      "seconds": 0.27824919699924067,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 48,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "5edb66fc0837c8800638d72eae1c7187f686dc22a45d94f119d99138c86c115b"
+    },
+    {
+      "block": 1,
+      "position": 0,
+      "node": "remote",
+      "input": 512,
+      "output": 16,
+      "seconds": 0.40668723703129217,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 528,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "7efbd89da560e4ca4094aff86bd2367afb1f1e58cd4a9a92fd1af0ab643dbf30"
+    },
+    {
+      "block": 1,
+      "position": 1,
+      "node": "local",
+      "input": 512,
+      "output": 16,
+      "seconds": 0.28255598299438134,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 528,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "7efbd89da560e4ca4094aff86bd2367afb1f1e58cd4a9a92fd1af0ab643dbf30"
+    },
+    {
+      "block": 1,
+      "position": 0,
+      "node": "local",
+      "input": 32,
+      "output": 128,
+      "seconds": 2.2225857909652404,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 160,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "5a94acf9e48f5daf5d718ea15f4515f7ee4d9f2ee27e7c274b85147afc6a803d"
+    },
+    {
+      "block": 1,
+      "position": 1,
+      "node": "remote",
+      "input": 32,
+      "output": 128,
+      "seconds": 2.9673202139674686,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 160,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "5a94acf9e48f5daf5d718ea15f4515f7ee4d9f2ee27e7c274b85147afc6a803d"
+    },
+    {
+      "block": 1,
+      "position": 0,
+      "node": "local",
+      "input": 2048,
+      "output": 16,
+      "seconds": 0.2870700599742122,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2064,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "aef5f858212494ac94d95ea4f40f4ae7c0c117ad8e1c1ef6100c30b26fc1e642"
+    },
+    {
+      "block": 1,
+      "position": 1,
+      "node": "remote",
+      "input": 2048,
+      "output": 16,
+      "seconds": 0.46934942598454654,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2064,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "aef5f858212494ac94d95ea4f40f4ae7c0c117ad8e1c1ef6100c30b26fc1e642"
+    },
+    {
+      "block": 1,
+      "position": 0,
+      "node": "local",
+      "input": 128,
+      "output": 16,
+      "seconds": 0.28457063500536606,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 144,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "6c070d740a96b1d2704ce6381c4dec5e5bec2fe69ce03c2481e2cc6f661536a4"
+    },
+    {
+      "block": 1,
+      "position": 1,
+      "node": "remote",
+      "input": 128,
+      "output": 16,
+      "seconds": 0.46190674701938406,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 144,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "6c070d740a96b1d2704ce6381c4dec5e5bec2fe69ce03c2481e2cc6f661536a4"
+    },
+    {
+      "block": 2,
+      "position": 0,
+      "node": "local",
+      "input": 128,
+      "output": 128,
+      "seconds": 2.2471352320280857,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 256,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "ff49d08c95dd5a0d176cb65127228ddcdbd7c42202d490dce187a67f901bf838"
+    },
+    {
+      "block": 2,
+      "position": 1,
+      "node": "remote",
+      "input": 128,
+      "output": 128,
+      "seconds": 2.9862671659793705,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 256,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "ff49d08c95dd5a0d176cb65127228ddcdbd7c42202d490dce187a67f901bf838"
+    },
+    {
+      "block": 2,
+      "position": 0,
+      "node": "remote",
+      "input": 512,
+      "output": 128,
+      "seconds": 2.799190638004802,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 640,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "44d7b5a886e3147f0c9654490d564986466bebd866726f86b8716dcd3921b0e1"
+    },
+    {
+      "block": 2,
+      "position": 1,
+      "node": "local",
+      "input": 512,
+      "output": 128,
+      "seconds": 2.2656764679704793,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 640,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "44d7b5a886e3147f0c9654490d564986466bebd866726f86b8716dcd3921b0e1"
+    },
+    {
+      "block": 2,
+      "position": 0,
+      "node": "remote",
+      "input": 128,
+      "output": 16,
+      "seconds": 0.4092331270221621,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 144,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "a6d8aa33f4893c8b2195c281b26ab9c946ee24b0c04d5ff224516d932a0a2b35"
+    },
+    {
+      "block": 2,
+      "position": 1,
+      "node": "local",
+      "input": 128,
+      "output": 16,
+      "seconds": 0.2866046330309473,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 144,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "a6d8aa33f4893c8b2195c281b26ab9c946ee24b0c04d5ff224516d932a0a2b35"
+    },
+    {
+      "block": 2,
+      "position": 0,
+      "node": "local",
+      "input": 512,
+      "output": 16,
+      "seconds": 0.28672162303701043,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 528,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "c6ce6f63ed3d5cd2fcb0cbdccadbbd7dff3383031be36ac18bc70ff13964955c"
+    },
+    {
+      "block": 2,
+      "position": 1,
+      "node": "remote",
+      "input": 512,
+      "output": 16,
+      "seconds": 0.41580506903119385,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 528,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "c6ce6f63ed3d5cd2fcb0cbdccadbbd7dff3383031be36ac18bc70ff13964955c"
+    },
+    {
+      "block": 2,
+      "position": 0,
+      "node": "local",
+      "input": 2048,
+      "output": 128,
+      "seconds": 2.251624816970434,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2176,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "5dc42719939e663856b7bc9593ee087d5ffee9c03a892378a2cfa2eedbd3a3aa"
+    },
+    {
+      "block": 2,
+      "position": 1,
+      "node": "remote",
+      "input": 2048,
+      "output": 128,
+      "seconds": 2.670811797026545,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2176,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "5dc42719939e663856b7bc9593ee087d5ffee9c03a892378a2cfa2eedbd3a3aa"
+    },
+    {
+      "block": 2,
+      "position": 0,
+      "node": "local",
+      "input": 32,
+      "output": 16,
+      "seconds": 0.28186606999952346,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 48,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "6d46b033319edfbe6c10f1732608513f4c1a5451663c2fe556252cb448a909a5"
+    },
+    {
+      "block": 2,
+      "position": 1,
+      "node": "remote",
+      "input": 32,
+      "output": 16,
+      "seconds": 0.40693319001002237,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 48,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "6d46b033319edfbe6c10f1732608513f4c1a5451663c2fe556252cb448a909a5"
+    },
+    {
+      "block": 2,
+      "position": 0,
+      "node": "remote",
+      "input": 32,
+      "output": 128,
+      "seconds": 2.958742922055535,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 160,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "0bc6afd5de681b3b4699df23f77db11b2970efc775b2808eb9830dc485c5f9ec"
+    },
+    {
+      "block": 2,
+      "position": 1,
+      "node": "local",
+      "input": 32,
+      "output": 128,
+      "seconds": 2.230907514982391,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 160,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "0bc6afd5de681b3b4699df23f77db11b2970efc775b2808eb9830dc485c5f9ec"
+    },
+    {
+      "block": 2,
+      "position": 0,
+      "node": "remote",
+      "input": 2048,
+      "output": 16,
+      "seconds": 0.45647898904280737,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2064,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "1bb5745af9bab80c8ff7776363e5b5a1a88d3a7eb963e83a23a28055e38d3d8c"
+    },
+    {
+      "block": 2,
+      "position": 1,
+      "node": "local",
+      "input": 2048,
+      "output": 16,
+      "seconds": 0.2858922469895333,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2064,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "1bb5745af9bab80c8ff7776363e5b5a1a88d3a7eb963e83a23a28055e38d3d8c"
+    },
+    {
+      "block": 3,
+      "position": 0,
+      "node": "local",
+      "input": 2048,
+      "output": 16,
+      "seconds": 0.2873135189875029,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2064,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "f72279af402550778f5a0273d65827a709544603c302a0c52bb3ad76238dc9de"
+    },
+    {
+      "block": 3,
+      "position": 1,
+      "node": "remote",
+      "input": 2048,
+      "output": 16,
+      "seconds": 0.48688427498564124,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2064,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "f72279af402550778f5a0273d65827a709544603c302a0c52bb3ad76238dc9de"
+    },
+    {
+      "block": 3,
+      "position": 0,
+      "node": "remote",
+      "input": 2048,
+      "output": 128,
+      "seconds": 3.0206500260392204,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2176,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "e073827d0dbff68c8f518add18a4e56a67be1a7650a1ffa49716614bdf3731e8"
+    },
+    {
+      "block": 3,
+      "position": 1,
+      "node": "local",
+      "input": 2048,
+      "output": 128,
+      "seconds": 2.2566870419541374,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2176,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "e073827d0dbff68c8f518add18a4e56a67be1a7650a1ffa49716614bdf3731e8"
+    },
+    {
+      "block": 3,
+      "position": 0,
+      "node": "remote",
+      "input": 32,
+      "output": 16,
+      "seconds": 0.45523577998392284,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 48,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "3c23f5984a8ecf7a0c859d98239576b5369f7ec5fef724f573d48a176c8d8953"
+    },
+    {
+      "block": 3,
+      "position": 1,
+      "node": "local",
+      "input": 32,
+      "output": 16,
+      "seconds": 0.27973869803827256,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 48,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "3c23f5984a8ecf7a0c859d98239576b5369f7ec5fef724f573d48a176c8d8953"
+    },
+    {
+      "block": 3,
+      "position": 0,
+      "node": "local",
+      "input": 32,
+      "output": 128,
+      "seconds": 2.224177766998764,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 160,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "f3b31d253bff01809de2f1bbf32c15f39b43b41b68d1cb7c6300629aa290c905"
+    },
+    {
+      "block": 3,
+      "position": 1,
+      "node": "remote",
+      "input": 32,
+      "output": 128,
+      "seconds": 2.482062080001924,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 160,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "f3b31d253bff01809de2f1bbf32c15f39b43b41b68d1cb7c6300629aa290c905"
+    },
+    {
+      "block": 3,
+      "position": 0,
+      "node": "remote",
+      "input": 128,
+      "output": 128,
+      "seconds": 2.5973370439605787,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 256,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "297cd5d5ffbcaaf47f8fa5525f962276c5740272de4ec68d64e6d67e481a035b"
+    },
+    {
+      "block": 3,
+      "position": 1,
+      "node": "local",
+      "input": 128,
+      "output": 128,
+      "seconds": 2.2510160540114157,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 256,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "297cd5d5ffbcaaf47f8fa5525f962276c5740272de4ec68d64e6d67e481a035b"
+    },
+    {
+      "block": 3,
+      "position": 0,
+      "node": "local",
+      "input": 512,
+      "output": 128,
+      "seconds": 2.2587748800287955,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 640,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "50c3be526d2dfad6c9afb01bcb3618b6461d7396fea0b557fd414464fc4bea9e"
+    },
+    {
+      "block": 3,
+      "position": 1,
+      "node": "remote",
+      "input": 512,
+      "output": 128,
+      "seconds": 3.0773259149864316,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 640,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "50c3be526d2dfad6c9afb01bcb3618b6461d7396fea0b557fd414464fc4bea9e"
+    },
+    {
+      "block": 3,
+      "position": 0,
+      "node": "remote",
+      "input": 512,
+      "output": 16,
+      "seconds": 0.48101710504852235,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 528,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "820f0b3c5273aa06b130187c39cb86d308fa9fbc83f5f4e5501c6a108d040f6a"
+    },
+    {
+      "block": 3,
+      "position": 1,
+      "node": "local",
+      "input": 512,
+      "output": 16,
+      "seconds": 0.28356350399553776,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 528,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "820f0b3c5273aa06b130187c39cb86d308fa9fbc83f5f4e5501c6a108d040f6a"
+    },
+    {
+      "block": 3,
+      "position": 0,
+      "node": "local",
+      "input": 128,
+      "output": 16,
+      "seconds": 0.28235985996434465,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 144,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "329aab6bcd23e8695e866b258c14b8b5eba63d1ed28ad4b97882385c9b995c8c"
+    },
+    {
+      "block": 3,
+      "position": 1,
+      "node": "remote",
+      "input": 128,
+      "output": 16,
+      "seconds": 0.48512633104110137,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 144,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "329aab6bcd23e8695e866b258c14b8b5eba63d1ed28ad4b97882385c9b995c8c"
+    },
+    {
+      "block": 4,
+      "position": 0,
+      "node": "remote",
+      "input": 128,
+      "output": 16,
+      "seconds": 0.4681012080400251,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 144,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "d9d13775e7f8771c35f6187b9948c964f1449919087f890094294b5c5c7fc869"
+    },
+    {
+      "block": 4,
+      "position": 1,
+      "node": "local",
+      "input": 128,
+      "output": 16,
+      "seconds": 0.28270271798828617,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 144,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "d9d13775e7f8771c35f6187b9948c964f1449919087f890094294b5c5c7fc869"
+    },
+    {
+      "block": 4,
+      "position": 0,
+      "node": "local",
+      "input": 128,
+      "output": 128,
+      "seconds": 2.2568847539951093,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 256,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "38e5548ac18023b323d1a689e6cafe1ee0f08de338b84fc1f0d5ed436080016f"
+    },
+    {
+      "block": 4,
+      "position": 1,
+      "node": "remote",
+      "input": 128,
+      "output": 128,
+      "seconds": 2.968674572999589,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 256,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "38e5548ac18023b323d1a689e6cafe1ee0f08de338b84fc1f0d5ed436080016f"
+    },
+    {
+      "block": 4,
+      "position": 0,
+      "node": "local",
+      "input": 512,
+      "output": 16,
+      "seconds": 0.2857133909710683,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 528,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "5edb66fc0837c8800638d72eae1c7187f686dc22a45d94f119d99138c86c115b"
+    },
+    {
+      "block": 4,
+      "position": 1,
+      "node": "remote",
+      "input": 512,
+      "output": 16,
+      "seconds": 0.3954911400214769,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 528,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "5edb66fc0837c8800638d72eae1c7187f686dc22a45d94f119d99138c86c115b"
+    },
+    {
+      "block": 4,
+      "position": 0,
+      "node": "local",
+      "input": 2048,
+      "output": 128,
+      "seconds": 2.249478925950825,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2176,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "bf43089054a078deb336bdb8764df467ee299a3207fd670a308c531adc6b4601"
+    },
+    {
+      "block": 4,
+      "position": 1,
+      "node": "remote",
+      "input": 2048,
+      "output": 128,
+      "seconds": 2.5358657939941622,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2176,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "bf43089054a078deb336bdb8764df467ee299a3207fd670a308c531adc6b4601"
+    },
+    {
+      "block": 4,
+      "position": 0,
+      "node": "local",
+      "input": 32,
+      "output": 16,
+      "seconds": 0.28074677800759673,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 48,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "ca472f1f03a6d3c5b7bc8957b5ea936ffb15613724cd5d6d65d9ac6d2eede27c"
+    },
+    {
+      "block": 4,
+      "position": 1,
+      "node": "remote",
+      "input": 32,
+      "output": 16,
+      "seconds": 0.39385610399767756,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 48,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "ca472f1f03a6d3c5b7bc8957b5ea936ffb15613724cd5d6d65d9ac6d2eede27c"
+    },
+    {
+      "block": 4,
+      "position": 0,
+      "node": "remote",
+      "input": 512,
+      "output": 128,
+      "seconds": 2.5382529300404713,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 640,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "5a94acf9e48f5daf5d718ea15f4515f7ee4d9f2ee27e7c274b85147afc6a803d"
+    },
+    {
+      "block": 4,
+      "position": 1,
+      "node": "local",
+      "input": 512,
+      "output": 128,
+      "seconds": 2.2544226809986867,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 640,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "5a94acf9e48f5daf5d718ea15f4515f7ee4d9f2ee27e7c274b85147afc6a803d"
+    },
+    {
+      "block": 4,
+      "position": 0,
+      "node": "remote",
+      "input": 2048,
+      "output": 16,
+      "seconds": 0.45902526401914656,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2064,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "9cbd745a314f66d88a0f41ff050474ac0c28220fbc3266b3d7beecca446c00b0"
+    },
+    {
+      "block": 4,
+      "position": 1,
+      "node": "local",
+      "input": 2048,
+      "output": 16,
+      "seconds": 0.28526820096885785,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2064,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "9cbd745a314f66d88a0f41ff050474ac0c28220fbc3266b3d7beecca446c00b0"
+    },
+    {
+      "block": 4,
+      "position": 0,
+      "node": "remote",
+      "input": 32,
+      "output": 128,
+      "seconds": 2.985636120021809,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 160,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "713f73ba5bb4a1d4f9b09a8ce14f705aa2f25698e7391953bd18f5a5c29b5198"
+    },
+    {
+      "block": 4,
+      "position": 1,
+      "node": "local",
+      "input": 32,
+      "output": 128,
+      "seconds": 2.218859943037387,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 160,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "713f73ba5bb4a1d4f9b09a8ce14f705aa2f25698e7391953bd18f5a5c29b5198"
+    },
+    {
+      "block": 5,
+      "position": 0,
+      "node": "local",
+      "input": 32,
+      "output": 128,
+      "seconds": 2.220810402010102,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 160,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "6f6eb507172401d14424789d0f0a7834634d51ebd6d5d8c1aeaeed386f7983db"
+    },
+    {
+      "block": 5,
+      "position": 1,
+      "node": "remote",
+      "input": 32,
+      "output": 128,
+      "seconds": 2.898825876007322,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 160,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "6f6eb507172401d14424789d0f0a7834634d51ebd6d5d8c1aeaeed386f7983db"
+    },
+    {
+      "block": 5,
+      "position": 0,
+      "node": "local",
+      "input": 512,
+      "output": 128,
+      "seconds": 2.2512887199991383,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 640,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "0bc6afd5de681b3b4699df23f77db11b2970efc775b2808eb9830dc485c5f9ec"
+    },
+    {
+      "block": 5,
+      "position": 1,
+      "node": "remote",
+      "input": 512,
+      "output": 128,
+      "seconds": 2.502742765005678,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 640,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "0bc6afd5de681b3b4699df23f77db11b2970efc775b2808eb9830dc485c5f9ec"
+    },
+    {
+      "block": 5,
+      "position": 0,
+      "node": "local",
+      "input": 2048,
+      "output": 16,
+      "seconds": 0.285213734023273,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2064,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "daf51894ad00c020c1b90824856a3ab590eb3c681bf8bc7b7dad823cbd9d99e7"
+    },
+    {
+      "block": 5,
+      "position": 1,
+      "node": "remote",
+      "input": 2048,
+      "output": 16,
+      "seconds": 0.4033895640168339,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2064,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "daf51894ad00c020c1b90824856a3ab590eb3c681bf8bc7b7dad823cbd9d99e7"
+    },
+    {
+      "block": 5,
+      "position": 0,
+      "node": "remote",
+      "input": 2048,
+      "output": 128,
+      "seconds": 2.497811411973089,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2176,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "60982f24ddad65e9da35e77e5485196c4a7aa57e3ac378065b234bf6cbbaa2e5"
+    },
+    {
+      "block": 5,
+      "position": 1,
+      "node": "local",
+      "input": 2048,
+      "output": 128,
+      "seconds": 2.2592355349916033,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2176,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "60982f24ddad65e9da35e77e5485196c4a7aa57e3ac378065b234bf6cbbaa2e5"
+    },
+    {
+      "block": 5,
+      "position": 0,
+      "node": "remote",
+      "input": 128,
+      "output": 128,
+      "seconds": 2.9338680710061453,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 256,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "ea128d3126d15cd3cc28b82da978652c6a22deaabf13b1da1fe3574ab8449c28"
+    },
+    {
+      "block": 5,
+      "position": 1,
+      "node": "local",
+      "input": 128,
+      "output": 128,
+      "seconds": 2.256776408001315,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 256,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "ea128d3126d15cd3cc28b82da978652c6a22deaabf13b1da1fe3574ab8449c28"
+    },
+    {
+      "block": 5,
+      "position": 0,
+      "node": "remote",
+      "input": 512,
+      "output": 16,
+      "seconds": 0.45369069499429315,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 528,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "6d46b033319edfbe6c10f1732608513f4c1a5451663c2fe556252cb448a909a5"
+    },
+    {
+      "block": 5,
+      "position": 1,
+      "node": "local",
+      "input": 512,
+      "output": 16,
+      "seconds": 0.28399347397498786,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 528,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "6d46b033319edfbe6c10f1732608513f4c1a5451663c2fe556252cb448a909a5"
+    },
+    {
+      "block": 5,
+      "position": 0,
+      "node": "local",
+      "input": 128,
+      "output": 16,
+      "seconds": 0.2834584760130383,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 144,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "af95e93af368ce9bc5ef24190d4055f293023d411f1ce940c58d096502e39bef"
+    },
+    {
+      "block": 5,
+      "position": 1,
+      "node": "remote",
+      "input": 128,
+      "output": 16,
+      "seconds": 0.45976489200256765,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 144,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "af95e93af368ce9bc5ef24190d4055f293023d411f1ce940c58d096502e39bef"
+    },
+    {
+      "block": 5,
+      "position": 0,
+      "node": "remote",
+      "input": 32,
+      "output": 16,
+      "seconds": 0.44090627803234383,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 48,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "6c070d740a96b1d2704ce6381c4dec5e5bec2fe69ce03c2481e2cc6f661536a4"
+    },
+    {
+      "block": 5,
+      "position": 1,
+      "node": "local",
+      "input": 32,
+      "output": 16,
+      "seconds": 0.2806685830000788,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 48,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "6c070d740a96b1d2704ce6381c4dec5e5bec2fe69ce03c2481e2cc6f661536a4"
+    },
+    {
+      "block": 6,
+      "position": 0,
+      "node": "remote",
+      "input": 32,
+      "output": 128,
+      "seconds": 2.945437040005345,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 160,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "ff49d08c95dd5a0d176cb65127228ddcdbd7c42202d490dce187a67f901bf838"
+    },
+    {
+      "block": 6,
+      "position": 1,
+      "node": "local",
+      "input": 32,
+      "output": 128,
+      "seconds": 2.230945651012007,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 160,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "ff49d08c95dd5a0d176cb65127228ddcdbd7c42202d490dce187a67f901bf838"
+    },
+    {
+      "block": 6,
+      "position": 0,
+      "node": "local",
+      "input": 2048,
+      "output": 128,
+      "seconds": 2.2531463360064663,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2176,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "fa691dcf378a9e9dba9d83de43ded7fe0bd8968569dbd2ef7d5039bd59402d35"
+    },
+    {
+      "block": 6,
+      "position": 1,
+      "node": "remote",
+      "input": 2048,
+      "output": 128,
+      "seconds": 2.526555549004115,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2176,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "fa691dcf378a9e9dba9d83de43ded7fe0bd8968569dbd2ef7d5039bd59402d35"
+    },
+    {
+      "block": 6,
+      "position": 0,
+      "node": "remote",
+      "input": 128,
+      "output": 16,
+      "seconds": 0.3961254270398058,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 144,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "88808e0e6350fa1eb0b550e6e073f3d3bf229e3036385a2ba9c0013e785170f1"
+    },
+    {
+      "block": 6,
+      "position": 1,
+      "node": "local",
+      "input": 128,
+      "output": 16,
+      "seconds": 0.2849275289918296,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 144,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "88808e0e6350fa1eb0b550e6e073f3d3bf229e3036385a2ba9c0013e785170f1"
+    },
+    {
+      "block": 6,
+      "position": 0,
+      "node": "local",
+      "input": 512,
+      "output": 16,
+      "seconds": 0.28735302499262616,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 528,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "3c23f5984a8ecf7a0c859d98239576b5369f7ec5fef724f573d48a176c8d8953"
+    },
+    {
+      "block": 6,
+      "position": 1,
+      "node": "remote",
+      "input": 512,
+      "output": 16,
+      "seconds": 0.3945634170086123,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 528,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "3c23f5984a8ecf7a0c859d98239576b5369f7ec5fef724f573d48a176c8d8953"
+    },
+    {
+      "block": 6,
+      "position": 0,
+      "node": "local",
+      "input": 32,
+      "output": 16,
+      "seconds": 0.2807110130088404,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 48,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "a6d8aa33f4893c8b2195c281b26ab9c946ee24b0c04d5ff224516d932a0a2b35"
+    },
+    {
+      "block": 6,
+      "position": 1,
+      "node": "remote",
+      "input": 32,
+      "output": 16,
+      "seconds": 0.38977095298469067,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 48,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "a6d8aa33f4893c8b2195c281b26ab9c946ee24b0c04d5ff224516d932a0a2b35"
+    },
+    {
+      "block": 6,
+      "position": 0,
+      "node": "local",
+      "input": 128,
+      "output": 128,
+      "seconds": 2.2585150660015643,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 256,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "e95371823c972a32713084013627db6ced3db85f2f60a539db6b45d750320f26"
+    },
+    {
+      "block": 6,
+      "position": 1,
+      "node": "remote",
+      "input": 128,
+      "output": 128,
+      "seconds": 2.768652248021681,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 256,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "e95371823c972a32713084013627db6ced3db85f2f60a539db6b45d750320f26"
+    },
+    {
+      "block": 6,
+      "position": 0,
+      "node": "remote",
+      "input": 2048,
+      "output": 16,
+      "seconds": 0.4577216519974172,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2064,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "7efbd89da560e4ca4094aff86bd2367afb1f1e58cd4a9a92fd1af0ab643dbf30"
+    },
+    {
+      "block": 6,
+      "position": 1,
+      "node": "local",
+      "input": 2048,
+      "output": 16,
+      "seconds": 0.2854573579970747,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2064,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "7efbd89da560e4ca4094aff86bd2367afb1f1e58cd4a9a92fd1af0ab643dbf30"
+    },
+    {
+      "block": 6,
+      "position": 0,
+      "node": "remote",
+      "input": 512,
+      "output": 128,
+      "seconds": 3.015988197992556,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 640,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "f3b31d253bff01809de2f1bbf32c15f39b43b41b68d1cb7c6300629aa290c905"
+    },
+    {
+      "block": 6,
+      "position": 1,
+      "node": "local",
+      "input": 512,
+      "output": 128,
+      "seconds": 2.2580555899767205,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 640,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "f3b31d253bff01809de2f1bbf32c15f39b43b41b68d1cb7c6300629aa290c905"
+    },
+    {
+      "block": 7,
+      "position": 0,
+      "node": "local",
+      "input": 2048,
+      "output": 16,
+      "seconds": 0.2875421069911681,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2064,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "c6ce6f63ed3d5cd2fcb0cbdccadbbd7dff3383031be36ac18bc70ff13964955c"
+    },
+    {
+      "block": 7,
+      "position": 1,
+      "node": "remote",
+      "input": 2048,
+      "output": 16,
+      "seconds": 0.5047989279846661,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2064,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "c6ce6f63ed3d5cd2fcb0cbdccadbbd7dff3383031be36ac18bc70ff13964955c"
+    },
+    {
+      "block": 7,
+      "position": 0,
+      "node": "remote",
+      "input": 512,
+      "output": 16,
+      "seconds": 0.47858897503465414,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 528,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "ca472f1f03a6d3c5b7bc8957b5ea936ffb15613724cd5d6d65d9ac6d2eede27c"
+    },
+    {
+      "block": 7,
+      "position": 1,
+      "node": "local",
+      "input": 512,
+      "output": 16,
+      "seconds": 0.28568479703972116,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 528,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "ca472f1f03a6d3c5b7bc8957b5ea936ffb15613724cd5d6d65d9ac6d2eede27c"
+    },
+    {
+      "block": 7,
+      "position": 0,
+      "node": "remote",
+      "input": 2048,
+      "output": 128,
+      "seconds": 3.059440434037242,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2176,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "44d7b5a886e3147f0c9654490d564986466bebd866726f86b8716dcd3921b0e1"
+    },
+    {
+      "block": 7,
+      "position": 1,
+      "node": "local",
+      "input": 2048,
+      "output": 128,
+      "seconds": 2.2530083879828453,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2176,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "44d7b5a886e3147f0c9654490d564986466bebd866726f86b8716dcd3921b0e1"
+    },
+    {
+      "block": 7,
+      "position": 0,
+      "node": "remote",
+      "input": 128,
+      "output": 128,
+      "seconds": 2.557365461019799,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 256,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "92ac547518ac72dfd71122372fb7df4f97f83979c5db73df3fb5345bb915b372"
+    },
+    {
+      "block": 7,
+      "position": 1,
+      "node": "local",
+      "input": 128,
+      "output": 128,
+      "seconds": 2.260068513045553,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 256,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "92ac547518ac72dfd71122372fb7df4f97f83979c5db73df3fb5345bb915b372"
+    },
+    {
+      "block": 7,
+      "position": 0,
+      "node": "remote",
+      "input": 32,
+      "output": 16,
+      "seconds": 0.39509503002045676,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 48,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "329aab6bcd23e8695e866b258c14b8b5eba63d1ed28ad4b97882385c9b995c8c"
+    },
+    {
+      "block": 7,
+      "position": 1,
+      "node": "local",
+      "input": 32,
+      "output": 16,
+      "seconds": 0.2807010709657334,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 48,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "329aab6bcd23e8695e866b258c14b8b5eba63d1ed28ad4b97882385c9b995c8c"
+    },
+    {
+      "block": 7,
+      "position": 0,
+      "node": "local",
+      "input": 512,
+      "output": 128,
+      "seconds": 2.2637867020093836,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 640,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "713f73ba5bb4a1d4f9b09a8ce14f705aa2f25698e7391953bd18f5a5c29b5198"
+    },
+    {
+      "block": 7,
+      "position": 1,
+      "node": "remote",
+      "input": 512,
+      "output": 128,
+      "seconds": 2.53663102700375,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 640,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "713f73ba5bb4a1d4f9b09a8ce14f705aa2f25698e7391953bd18f5a5c29b5198"
+    },
+    {
+      "block": 7,
+      "position": 0,
+      "node": "local",
+      "input": 32,
+      "output": 128,
+      "seconds": 2.229096606024541,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 160,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "297cd5d5ffbcaaf47f8fa5525f962276c5740272de4ec68d64e6d67e481a035b"
+    },
+    {
+      "block": 7,
+      "position": 1,
+      "node": "remote",
+      "input": 32,
+      "output": 128,
+      "seconds": 2.5247325630043633,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 160,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "297cd5d5ffbcaaf47f8fa5525f962276c5740272de4ec68d64e6d67e481a035b"
+    },
+    {
+      "block": 7,
+      "position": 0,
+      "node": "local",
+      "input": 128,
+      "output": 16,
+      "seconds": 0.28587910102214664,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 144,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "bc6033a558cd8c81b1b7a1ef64ee174552913746a27d397e424ecd9e472c7081"
+    },
+    {
+      "block": 7,
+      "position": 1,
+      "node": "remote",
+      "input": 128,
+      "output": 16,
+      "seconds": 0.40869217505678535,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 144,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "bc6033a558cd8c81b1b7a1ef64ee174552913746a27d397e424ecd9e472c7081"
+    },
+    {
+      "block": 8,
+      "position": 0,
+      "node": "remote",
+      "input": 32,
+      "output": 128,
+      "seconds": 2.5182974970084615,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 160,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "38e5548ac18023b323d1a689e6cafe1ee0f08de338b84fc1f0d5ed436080016f"
+    },
+    {
+      "block": 8,
+      "position": 1,
+      "node": "local",
+      "input": 32,
+      "output": 128,
+      "seconds": 2.2220869609736837,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 160,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "38e5548ac18023b323d1a689e6cafe1ee0f08de338b84fc1f0d5ed436080016f"
+    },
+    {
+      "block": 8,
+      "position": 0,
+      "node": "local",
+      "input": 128,
+      "output": 128,
+      "seconds": 2.2616664899978787,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 256,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "035fff5de6da0821cc165757c4a8dbd58df97bd83226c2905ceaeeb6459d4ef4"
+    },
+    {
+      "block": 8,
+      "position": 1,
+      "node": "remote",
+      "input": 128,
+      "output": 128,
+      "seconds": 2.7502485339646228,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 256,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "035fff5de6da0821cc165757c4a8dbd58df97bd83226c2905ceaeeb6459d4ef4"
+    },
+    {
+      "block": 8,
+      "position": 0,
+      "node": "remote",
+      "input": 2048,
+      "output": 16,
+      "seconds": 0.41850195499137044,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2064,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "820f0b3c5273aa06b130187c39cb86d308fa9fbc83f5f4e5501c6a108d040f6a"
+    },
+    {
+      "block": 8,
+      "position": 1,
+      "node": "local",
+      "input": 2048,
+      "output": 16,
+      "seconds": 0.2892297760117799,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2064,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "820f0b3c5273aa06b130187c39cb86d308fa9fbc83f5f4e5501c6a108d040f6a"
+    },
+    {
+      "block": 8,
+      "position": 0,
+      "node": "local",
+      "input": 32,
+      "output": 16,
+      "seconds": 0.2817933469777927,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 48,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "d9d13775e7f8771c35f6187b9948c964f1449919087f890094294b5c5c7fc869"
+    },
+    {
+      "block": 8,
+      "position": 1,
+      "node": "remote",
+      "input": 32,
+      "output": 16,
+      "seconds": 0.4217094069463201,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 48,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "d9d13775e7f8771c35f6187b9948c964f1449919087f890094294b5c5c7fc869"
+    },
+    {
+      "block": 8,
+      "position": 0,
+      "node": "remote",
+      "input": 512,
+      "output": 128,
+      "seconds": 2.643065891985316,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 640,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "6f6eb507172401d14424789d0f0a7834634d51ebd6d5d8c1aeaeed386f7983db"
+    },
+    {
+      "block": 8,
+      "position": 1,
+      "node": "local",
+      "input": 512,
+      "output": 128,
+      "seconds": 2.2546948089729995,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 640,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "6f6eb507172401d14424789d0f0a7834634d51ebd6d5d8c1aeaeed386f7983db"
+    },
+    {
+      "block": 8,
+      "position": 0,
+      "node": "local",
+      "input": 2048,
+      "output": 128,
+      "seconds": 2.265311255992856,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2176,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "50c3be526d2dfad6c9afb01bcb3618b6461d7396fea0b557fd414464fc4bea9e"
+    },
+    {
+      "block": 8,
+      "position": 1,
+      "node": "remote",
+      "input": 2048,
+      "output": 128,
+      "seconds": 2.6265690130530857,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2176,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "50c3be526d2dfad6c9afb01bcb3618b6461d7396fea0b557fd414464fc4bea9e"
+    },
+    {
+      "block": 8,
+      "position": 0,
+      "node": "remote",
+      "input": 128,
+      "output": 16,
+      "seconds": 0.4084482060279697,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 144,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "d38d319e40e6ded349de8780910e8a945f89e1902372f97ba2717bca8942759d"
+    },
+    {
+      "block": 8,
+      "position": 1,
+      "node": "local",
+      "input": 128,
+      "output": 16,
+      "seconds": 0.2861821540282108,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 144,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "d38d319e40e6ded349de8780910e8a945f89e1902372f97ba2717bca8942759d"
+    },
+    {
+      "block": 8,
+      "position": 0,
+      "node": "local",
+      "input": 512,
+      "output": 16,
+      "seconds": 0.28358289803145453,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 528,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "6c070d740a96b1d2704ce6381c4dec5e5bec2fe69ce03c2481e2cc6f661536a4"
+    },
+    {
+      "block": 8,
+      "position": 1,
+      "node": "remote",
+      "input": 512,
+      "output": 16,
+      "seconds": 0.40219658199930564,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 528,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "6c070d740a96b1d2704ce6381c4dec5e5bec2fe69ce03c2481e2cc6f661536a4"
+    },
+    {
+      "block": 9,
+      "position": 0,
+      "node": "remote",
+      "input": 2048,
+      "output": 128,
+      "seconds": 2.62230454699602,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2176,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "5a94acf9e48f5daf5d718ea15f4515f7ee4d9f2ee27e7c274b85147afc6a803d"
+    },
+    {
+      "block": 9,
+      "position": 1,
+      "node": "local",
+      "input": 2048,
+      "output": 128,
+      "seconds": 2.255916388006881,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2176,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "5a94acf9e48f5daf5d718ea15f4515f7ee4d9f2ee27e7c274b85147afc6a803d"
+    },
+    {
+      "block": 9,
+      "position": 0,
+      "node": "remote",
+      "input": 512,
+      "output": 16,
+      "seconds": 0.4008657679660246,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 528,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "a6d8aa33f4893c8b2195c281b26ab9c946ee24b0c04d5ff224516d932a0a2b35"
+    },
+    {
+      "block": 9,
+      "position": 1,
+      "node": "local",
+      "input": 512,
+      "output": 16,
+      "seconds": 0.2866893909522332,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 528,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "a6d8aa33f4893c8b2195c281b26ab9c946ee24b0c04d5ff224516d932a0a2b35"
+    },
+    {
+      "block": 9,
+      "position": 0,
+      "node": "local",
+      "input": 2048,
+      "output": 16,
+      "seconds": 0.2884149709716439,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2064,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "5edb66fc0837c8800638d72eae1c7187f686dc22a45d94f119d99138c86c115b"
+    },
+    {
+      "block": 9,
+      "position": 1,
+      "node": "remote",
+      "input": 2048,
+      "output": 16,
+      "seconds": 0.4108389229513705,
+      "usage": {
+        "prompt_tokens": 2048,
+        "total_tokens": 2064,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "5edb66fc0837c8800638d72eae1c7187f686dc22a45d94f119d99138c86c115b"
+    },
+    {
+      "block": 9,
+      "position": 0,
+      "node": "local",
+      "input": 128,
+      "output": 16,
+      "seconds": 0.2856391670065932,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 144,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "ded1dcdd43e9d84482dc6a5318036073e0f8e2288a65a390eb8179dcc3a5299b"
+    },
+    {
+      "block": 9,
+      "position": 1,
+      "node": "remote",
+      "input": 128,
+      "output": 16,
+      "seconds": 0.4066294769872911,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 144,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "ded1dcdd43e9d84482dc6a5318036073e0f8e2288a65a390eb8179dcc3a5299b"
+    },
+    {
+      "block": 9,
+      "position": 0,
+      "node": "local",
+      "input": 512,
+      "output": 128,
+      "seconds": 2.2513452830025926,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 640,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "ff49d08c95dd5a0d176cb65127228ddcdbd7c42202d490dce187a67f901bf838"
+    },
+    {
+      "block": 9,
+      "position": 1,
+      "node": "remote",
+      "input": 512,
+      "output": 128,
+      "seconds": 2.555172958993353,
+      "usage": {
+        "prompt_tokens": 512,
+        "total_tokens": 640,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "ff49d08c95dd5a0d176cb65127228ddcdbd7c42202d490dce187a67f901bf838"
+    },
+    {
+      "block": 9,
+      "position": 0,
+      "node": "remote",
+      "input": 128,
+      "output": 128,
+      "seconds": 2.567832951026503,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 256,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "02c918d40b163251a3c569c2a5e48275d24353f8f087111e76302059f2adc68e"
+    },
+    {
+      "block": 9,
+      "position": 1,
+      "node": "local",
+      "input": 128,
+      "output": 128,
+      "seconds": 2.2704959890106693,
+      "usage": {
+        "prompt_tokens": 128,
+        "total_tokens": 256,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "02c918d40b163251a3c569c2a5e48275d24353f8f087111e76302059f2adc68e"
+    },
+    {
+      "block": 9,
+      "position": 0,
+      "node": "local",
+      "input": 32,
+      "output": 128,
+      "seconds": 2.228222142031882,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 160,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "ea128d3126d15cd3cc28b82da978652c6a22deaabf13b1da1fe3574ab8449c28"
+    },
+    {
+      "block": 9,
+      "position": 1,
+      "node": "remote",
+      "input": 32,
+      "output": 128,
+      "seconds": 2.5279423620086163,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 160,
+        "completion_tokens": 128,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "ea128d3126d15cd3cc28b82da978652c6a22deaabf13b1da1fe3574ab8449c28"
+    },
+    {
+      "block": 9,
+      "position": 0,
+      "node": "remote",
+      "input": 32,
+      "output": 16,
+      "seconds": 0.4070309849921614,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 48,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "af95e93af368ce9bc5ef24190d4055f293023d411f1ce940c58d096502e39bef"
+    },
+    {
+      "block": 9,
+      "position": 1,
+      "node": "local",
+      "input": 32,
+      "output": 16,
+      "seconds": 0.27894843398826197,
+      "usage": {
+        "prompt_tokens": 32,
+        "total_tokens": 48,
+        "completion_tokens": 16,
+        "prompt_tokens_details": null
+      },
+      "text_sha256": "af95e93af368ce9bc5ef24190d4055f293023d411f1ce940c58d096502e39bef"
+    }
+  ]
+}

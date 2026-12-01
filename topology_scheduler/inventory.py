@@ -44,7 +44,7 @@ class RayNodeInventory:
         """Convert a homogeneous Ray node into the V1 planner input."""
         if not self.devices:
             raise ValueError(f"No NVIDIA GPUs detected on {self.node_name}")
-        models = {device.accelerator_type for device in self.devices}
+        models = {device.name.removeprefix("NVIDIA ") for device in self.devices}
         if len(models) != 1:
             raise ValueError(
                 f"Mixed GPU models on {self.node_name} are not supported by V1.1: "
@@ -65,6 +65,7 @@ class RayNodeInventory:
             next(iter(models)),
             self.configured_gpus,
             memories[0],
+            accelerator_type=self.devices[0].accelerator_type,
         )
 
 
