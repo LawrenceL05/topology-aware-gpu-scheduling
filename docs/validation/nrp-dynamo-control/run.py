@@ -12,6 +12,7 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 
 import ray
+
 from topology_scheduler import (
     DynamoConfig,
     DynamoService,
@@ -33,7 +34,7 @@ def identify(port):
             re.findall(
                 r'^dynamo_component_uptime_seconds\{[^}]*\bworker_id="([^"]+)"',
                 metrics,
-                re.M,
+                re.MULTILINE,
             )
         )
     )
