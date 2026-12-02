@@ -185,3 +185,5 @@ trees on actor-pipe EOF, driver-lease expiry, and engine exit. Unit tests cover
 configuration, binding, timeouts, rollback, and retained reservations. Ordinary
 CI needs no GPUs, Dynamo, model downloads, or infrastructure services. Missing
 real-GPU validation remains unverified and is not replaced by these simulations.
+
+The [two-replica NRP control](validation/nrp-dynamo-control/README.md) verifies explicit routing and reports repeated-policy timing variation on an A100 and an A40.
