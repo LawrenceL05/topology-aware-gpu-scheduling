@@ -1,0 +1,287 @@
+{
+  "schema_version": 1,
+  "measurements": [
+    {
+      "direction": "head->worker",
+      "source": {
+        "node_name": "head",
+        "node_id": "redacted-head",
+        "address": "192.0.2.1",
+        "interface": "eth0",
+        "advertised_mbps": 10000,
+        "nic": {
+          "name": "eth0",
+          "kind": "virtual",
+          "up": true,
+          "mac": {
+            "value": "02:00:00:00:00:01",
+            "source": "/sys/class/net/eth0/address",
+            "confidence": "reported"
+          },
+          "pci_address": {
+            "value": null,
+            "source": "/sys/class/net/eth0/device/uevent",
+            "confidence": "unavailable"
+          },
+          "numa_node": {
+            "value": null,
+            "source": "/sys/class/net/eth0/device/numa_node",
+            "confidence": "unavailable"
+          },
+          "driver": {
+            "value": null,
+            "source": "/sys/class/net/eth0/device/uevent",
+            "confidence": "unavailable"
+          },
+          "operstate": {
+            "value": "up",
+            "source": "/sys/class/net/eth0/operstate",
+            "confidence": "reported"
+          },
+          "mtu": {
+            "value": 8930,
+            "source": "/sys/class/net/eth0/mtu",
+            "confidence": "reported"
+          },
+          "speed_mbps": {
+            "value": 10000,
+            "source": "/sys/class/net/eth0/speed",
+            "confidence": "reported"
+          },
+          "rdma": [],
+          "problems": []
+        },
+        "nic_collected_at": 1795977294.4275134,
+        "interface_source": "Linux SIOCGIFADDR primary IPv4",
+        "diagnostics": []
+      },
+      "destination": {
+        "node_name": "worker",
+        "node_id": "redacted-worker",
+        "address": "192.0.2.2",
+        "interface": "eth0",
+        "advertised_mbps": 10000,
+        "nic": {
+          "name": "eth0",
+          "kind": "virtual",
+          "up": true,
+          "mac": {
+            "value": "02:00:00:00:00:02",
+            "source": "/sys/class/net/eth0/address",
+            "confidence": "reported"
+          },
+          "pci_address": {
+            "value": null,
+            "source": "/sys/class/net/eth0/device/uevent",
+            "confidence": "unavailable"
+          },
+          "numa_node": {
+            "value": null,
+            "source": "/sys/class/net/eth0/device/numa_node",
+            "confidence": "unavailable"
+          },
+          "driver": {
+            "value": null,
+            "source": "/sys/class/net/eth0/device/uevent",
+            "confidence": "unavailable"
+          },
+          "operstate": {
+            "value": "up",
+            "source": "/sys/class/net/eth0/operstate",
+            "confidence": "reported"
+          },
+          "mtu": {
+            "value": 8930,
+            "source": "/sys/class/net/eth0/mtu",
+            "confidence": "reported"
+          },
+          "speed_mbps": {
+            "value": 10000,
+            "source": "/sys/class/net/eth0/speed",
+            "confidence": "reported"
+          },
+          "rdma": [],
+          "problems": []
+        },
+        "nic_collected_at": 1795977294.4161053,
+        "interface_source": "Linux SIOCGIFADDR primary IPv4",
+        "diagnostics": []
+      },
+      "status": "succeeded",
+      "started_at": 1795977294.4275413,
+      "finished_at": 1795977296.0297916,
+      "started_at_utc": "2026-11-29T18:34:54.427541+00:00",
+      "parameters": {
+        "duration_seconds": 1,
+        "warmup_seconds": 0.25,
+        "chunk_bytes": 1048576,
+        "streams": 1,
+        "latency_samples": 20,
+        "timeout_seconds": 25,
+        "max_concurrent_pairs": 1
+      },
+      "throughput_bytes_per_second": 1101213984.0,
+      "rtt_seconds": 0.004440586002601776,
+      "rtt_min_seconds": 0.004194369001197629,
+      "error": null,
+      "hint": null,
+      "software": {
+        "platform": "Linux-6.8.0-151-generic-x86_64-with-glibc2.35",
+        "python": "3.11.11",
+        "ray": "2.55.0",
+        "topology-aware-gpu-scheduling": "not installed"
+      },
+      "units": {
+        "throughput_bytes_per_second": "bytes/s",
+        "rtt_seconds": "s",
+        "rtt_min_seconds": "s",
+        "started_at": "Unix epoch seconds (UTC)",
+        "finished_at": "Unix epoch seconds (UTC)",
+        "nic_collected_at": "Unix epoch seconds (UTC), on the endpoint node",
+        "advertised_mbps": "Mbit/s",
+        "planner_bandwidth": "GB/s (decimal)"
+      }
+    },
+    {
+      "direction": "worker->head",
+      "source": {
+        "node_name": "worker",
+        "node_id": "redacted-worker",
+        "address": "192.0.2.2",
+        "interface": "eth0",
+        "advertised_mbps": 10000,
+        "nic": {
+          "name": "eth0",
+          "kind": "virtual",
+          "up": true,
+          "mac": {
+            "value": "02:00:00:00:00:02",
+            "source": "/sys/class/net/eth0/address",
+            "confidence": "reported"
+          },
+          "pci_address": {
+            "value": null,
+            "source": "/sys/class/net/eth0/device/uevent",
+            "confidence": "unavailable"
+          },
+          "numa_node": {
+            "value": null,
+            "source": "/sys/class/net/eth0/device/numa_node",
+            "confidence": "unavailable"
+          },
+          "driver": {
+            "value": null,
+            "source": "/sys/class/net/eth0/device/uevent",
+            "confidence": "unavailable"
+          },
+          "operstate": {
+            "value": "up",
+            "source": "/sys/class/net/eth0/operstate",
+            "confidence": "reported"
+          },
+          "mtu": {
+            "value": 8930,
+            "source": "/sys/class/net/eth0/mtu",
+            "confidence": "reported"
+          },
+          "speed_mbps": {
+            "value": 10000,
+            "source": "/sys/class/net/eth0/speed",
+            "confidence": "reported"
+          },
+          "rdma": [],
+          "problems": []
+        },
+        "nic_collected_at": 1795977297.4580865,
+        "interface_source": "Linux SIOCGIFADDR primary IPv4",
+        "diagnostics": []
+      },
+      "destination": {
+        "node_name": "head",
+        "node_id": "redacted-head",
+        "address": "192.0.2.1",
+        "interface": "eth0",
+        "advertised_mbps": 10000,
+        "nic": {
+          "name": "eth0",
+          "kind": "virtual",
+          "up": true,
+          "mac": {
+            "value": "02:00:00:00:00:01",
+            "source": "/sys/class/net/eth0/address",
+            "confidence": "reported"
+          },
+          "pci_address": {
+            "value": null,
+            "source": "/sys/class/net/eth0/device/uevent",
+            "confidence": "unavailable"
+          },
+          "numa_node": {
+            "value": null,
+            "source": "/sys/class/net/eth0/device/numa_node",
+            "confidence": "unavailable"
+          },
+          "driver": {
+            "value": null,
+            "source": "/sys/class/net/eth0/device/uevent",
+            "confidence": "unavailable"
+          },
+          "operstate": {
+            "value": "up",
+            "source": "/sys/class/net/eth0/operstate",
+            "confidence": "reported"
+          },
+          "mtu": {
+            "value": 8930,
+            "source": "/sys/class/net/eth0/mtu",
+            "confidence": "reported"
+          },
+          "speed_mbps": {
+            "value": 10000,
+            "source": "/sys/class/net/eth0/speed",
+            "confidence": "reported"
+          },
+          "rdma": [],
+          "problems": []
+        },
+        "nic_collected_at": 1795977297.4418724,
+        "interface_source": "Linux SIOCGIFADDR primary IPv4",
+        "diagnostics": []
+      },
+      "status": "succeeded",
+      "started_at": 1795977297.4581106,
+      "finished_at": 1795977299.0598915,
+      "started_at_utc": "2026-11-29T18:34:57.458111+00:00",
+      "parameters": {
+        "duration_seconds": 1,
+        "warmup_seconds": 0.25,
+        "chunk_bytes": 1048576,
+        "streams": 1,
+        "latency_samples": 20,
+        "timeout_seconds": 25,
+        "max_concurrent_pairs": 1
+      },
+      "throughput_bytes_per_second": 399891754.0,
+      "rtt_seconds": 0.004363950498373015,
+      "rtt_min_seconds": 0.004213135005556978,
+      "error": null,
+      "hint": null,
+      "software": {
+        "platform": "Linux-6.8.0-151-generic-x86_64-with-glibc2.35",
+        "python": "3.11.11",
+        "ray": "2.55.0",
+        "topology-aware-gpu-scheduling": "not installed"
+      },
+      "units": {
+        "throughput_bytes_per_second": "bytes/s",
+        "rtt_seconds": "s",
+        "rtt_min_seconds": "s",
+        "started_at": "Unix epoch seconds (UTC)",
+        "finished_at": "Unix epoch seconds (UTC)",
+        "nic_collected_at": "Unix epoch seconds (UTC), on the endpoint node",
+        "advertised_mbps": "Mbit/s",
+        "planner_bandwidth": "GB/s (decimal)"
+      }
+    }
+  ]
+}

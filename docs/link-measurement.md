@@ -241,7 +241,7 @@ explicit unsupported-lookup diagnostics.
 
 ## Validate on a real cluster
 
-No physical multi-node measurement has been recorded yet. To produce one:
+The [two-host NRP validation](validation/nrp-2026-11-29/README.md) records a single-stream probe in both directions. Its [loadable report](validation/nrp-2026-11-29/links.json) includes endpoint evidence, probe settings, timestamps, units and software versions. To repeat the measurement:
 
 1. Start Ray on at least two Linux machines with one unique
    `topology_node:<name>` resource each, as in the
@@ -320,4 +320,4 @@ No physical multi-node measurement has been recorded yet. To produce one:
   and the affinity graph from
   [issue #16](https://github.com/LawrenceL05/topology-aware-gpu-scheduling/issues/16)
   are needed to interpret which GPUs a measured path serves.
-- The orchestration has run only against two Ray nodes on one host.
+- The NRP run used one stream and one measurement window per direction. Repeated windows are needed to estimate variability.
