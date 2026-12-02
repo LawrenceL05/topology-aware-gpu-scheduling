@@ -34,3 +34,16 @@ PYTHONPATH=. python docs/validation/nrp-2026-11-29/run.py
 ```
 
 The driver writes the full record to `/tmp/nrp-cross-result.json`. The [published measurement extract](results.json) retains policy decisions, observed node roles, elapsed times and directional link results. The [driver](run.py) contains the workload and assertions.
+
+The [schema-1 TCP report](links.json) preserves the probe parameters, software versions, endpoint interface evidence and directional measurements from the original driver output. Ray node IDs, pod IP addresses and NIC MAC addresses use consistent placeholders in this public copy. Interface names and node roles are the observed values.
+
+To reproduce the historical planner input from the repository root, resolve the report at its recorded finish time. For a scheduling decision today, omit the historical clock override so the resolver checks the actual age.
+
+```python
+from topology_scheduler.links import load_link_report, resolve_link_costs
+
+report = load_link_report("docs/validation/nrp-2026-11-29/links.json")
+end = max(item.finished_at for item in report.measurements)
+costs = resolve_link_costs(report, ["head", "worker"], now=end, max_age_seconds=300)
+assert costs.bandwidth_gbps == {("head", "worker"): 0.399891754}
+```
