@@ -102,6 +102,9 @@ def main():
             else:
                 raise AssertionError("A dead engine was accepted as ready")
             print(json.dumps({"simulated_gpus": True, "dynamo_inference": False,
+                              "plan": plan.as_dict(), "model": config.model, "revision": config.revision,
+                              "replica_cpus": config.replica_cpus,
+                              "intended_dynamo_command": config.worker_command(),
                               "persistent_requests": "passed", "partial_startup_rollback": "passed",
                               "replicas": records}))
     finally:

@@ -21,7 +21,7 @@ explain the evidence needed to close each milestone.
 | Title | GitHub description |
 | --- | --- |
 | Topology Discovery | Primary research milestone. Measure the client-to-replica paths the router can choose and test whether using path cost changes placements, queue delay, and completion time on matched requests. |
-| Dynamo Integration | Next active research milestone. Validate the pinned Ray-managed Dynamo/vLLM lifecycle under #3, including placement, readiness, failure recovery and cleanup. Run two independent warm replicas and verify request routing through Dynamo. |
+| Dynamo Integration | Validate the pinned Ray-managed Dynamo/vLLM lifecycle and verify request routing through two independent replicas. |
 | Evaluation | Establish deterministic baselines and reproducible, matched policy comparisons. Complete when #5 and scoped benchmark issues have reviewed conformance tests, measurement definitions, and reproducible results with failures and uncertainty. |
 | Next Release | Prepare an explicitly selected set of merged changes for release. Complete when selected blockers, CI, documentation, changelog provenance, version review, and validation/limitation evidence pass the release readiness review. |
 
@@ -33,7 +33,7 @@ Revisit GPU/NUMA mapping (#15), GPU-to-NIC affinity (#16) and device identity en
 
 ### Dynamo Integration
 
-This is the next active milestone. Verify which replica handled each request and retain the routing decision alongside the observed worker identity. The [A40 smoke test](validation/nrp-qwen/README.md) demonstrated one live replica. A claim about routing through Dynamo requires a paired run with two Dynamo-managed replicas and verified assignments. Direct vLLM routing experiments can proceed independently.
+The [A40 smoke test](validation/nrp-qwen/README.md) demonstrated one live replica. The [two-host control](validation/nrp-dynamo-control/README.md) verified the target and observed worker identity for all 96 timed requests and recorded a closed adapter. The Linux CPU smoke exercises controlled partial-startup rollback and verifies placement group removal. These results cover independent TP=1 replicas.
 
 The [pinned V1 contract](dynamo-v1-contract.md), established in
 [issue #1](https://github.com/LawrenceL05/topology-aware-gpu-scheduling/issues/1),

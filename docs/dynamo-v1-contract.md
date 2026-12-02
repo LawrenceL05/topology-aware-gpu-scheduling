@@ -5,7 +5,7 @@ for the shared support summary and evidence boundaries.
 
 This document fixes the architecture and runtime for the first Dynamo
 milestone. The [worker lifecycle adapter](dynamo-lifecycle.md) is implemented
-with CPU/fake-engine coverage; real Dynamo/GPU serving remains unverified.
+with CPU lifecycle coverage and [two-host GPU serving evidence](validation/nrp-dynamo-control/README.md).
 V1 uses Ray to reserve GPUs and own long-lived worker processes,
 Dynamo to register and route serving endpoints, and vLLM to execute the model.
 It preserves the existing planner and finite-task adapter.

@@ -102,7 +102,7 @@ source; see the [link measurement guide](docs/link-measurement.md).
 This repository includes an initial Python placement policy, automatic
 intra-node GPU topology discovery, a network interface inventory, opt-in
 inter-node TCP link measurement, a Ray execution adapter, and a KAI Scheduler
-lifecycle adapter. NRP experiments cover distributed CUDA execution, single-worker placement, and live Qwen3-0.6B inference. The [Dynamo smoke test](docs/validation/nrp-qwen/README.md) exercised one A40 replica. The warm routing experiments use two vLLM endpoints and client-side admission queues.
+lifecycle adapter. NRP experiments cover distributed CUDA execution, single-worker placement, and live Qwen3-0.6B inference. The [Dynamo smoke test](docs/validation/nrp-qwen/README.md) exercised one A40 replica. The [two-host Dynamo run](docs/validation/nrp-dynamo-control/README.md) verified 96 targeted completions on an A100 and an A40. The separate path-cost experiments used two direct vLLM endpoints and client-side admission queues.
 
 See the **[changelog](CHANGELOG.md)** for version differences, improvements,
 and known limitations. See **[Contributing](CONTRIBUTING.md)** to report issues,
