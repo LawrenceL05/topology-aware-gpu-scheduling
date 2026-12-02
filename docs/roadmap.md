@@ -21,23 +21,19 @@ explain the evidence needed to close each milestone.
 | Title | GitHub description |
 | --- | --- |
 | Topology Discovery | Primary research milestone. Measure the client-to-replica paths the router can choose and test whether using path cost changes placements, queue delay, and completion time on matched requests. |
-| Dynamo Integration | Secondary integration milestone. Validate the pinned Ray-managed Dynamo/vLLM lifecycle under #3. Use a two-replica Dynamo run for claims about routing through Dynamo. Direct vLLM routing experiments can proceed independently. |
+| Dynamo Integration | Next active research milestone. Validate the pinned Ray-managed Dynamo/vLLM lifecycle under #3, including placement, readiness, failure recovery and cleanup. Run two independent warm replicas and verify request routing through Dynamo. |
 | Evaluation | Establish deterministic baselines and reproducible, matched policy comparisons. Complete when #5 and scoped benchmark issues have reviewed conformance tests, measurement definitions, and reproducible results with failures and uncertainty. |
 | Next Release | Prepare an explicitly selected set of merged changes for release. Complete when selected blockers, CI, documentation, changelog provenance, version review, and validation/limitation evidence pass the release readiness review. |
 
 ### Topology Discovery
 
-The router can choose which warm replica receives each request. For the paper, measure the path from the client to each replica and test whether that information improves routing. The [client-locality experiment](validation/nrp-client-locality/README.md) provides measurements from two client locations.
+Completed December 2, 2026. The [two-host TCP report](validation/nrp-2026-11-29/README.md) documents directional measurements and the planner input for #17. The [live routing experiment](validation/nrp-client-locality/README.md) completed #58. Adding path cost changed four of 128 placements. Timing variation across paired runs leaves the latency benefit uncertain.
 
-- Use [#17](https://github.com/LawrenceL05/topology-aware-gpu-scheduling/issues/17) for directional link measurements. Record endpoints, units, measurement conditions and missing observations.
-- Complete the [paired routing experiment #58](https://github.com/LawrenceL05/topology-aware-gpu-scheduling/issues/58). Toggle the path-cost term while holding hardware, arrivals, service estimates and queue policy fixed. Report changes in placement, queue delay and completion time, with raw traces and variation across repetitions.
-- Evaluate the [163 ms queue-delay rule](validation/nrp-load/README.md) separately. Its live comparison remains pending.
-
-Close the milestone after reviewing the scoped measurements and paired routing results. Revisit GPU/NUMA mapping (#15), GPU-to-NIC affinity (#16) and device identity enforcement (#35) when an experiment can choose a physical device or NIC. These issues remain open as follow-up work.
+Revisit GPU/NUMA mapping (#15), GPU-to-NIC affinity (#16) and device identity enforcement (#35) when an experiment can choose a physical device or NIC. These issues remain open as follow-up work.
 
 ### Dynamo Integration
 
-This secondary milestone supports claims about serving through Dynamo. The [A40 smoke test](validation/nrp-qwen/README.md) demonstrated one live replica. A claim about routing through Dynamo requires a paired run with two Dynamo-managed replicas and verified assignments. Direct vLLM routing experiments can proceed independently.
+This is the next active milestone. Verify which replica handled each request and retain the routing decision alongside the observed worker identity. The [A40 smoke test](validation/nrp-qwen/README.md) demonstrated one live replica. A claim about routing through Dynamo requires a paired run with two Dynamo-managed replicas and verified assignments. Direct vLLM routing experiments can proceed independently.
 
 The [pinned V1 contract](dynamo-v1-contract.md), established in
 [issue #1](https://github.com/LawrenceL05/topology-aware-gpu-scheduling/issues/1),
