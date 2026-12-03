@@ -33,7 +33,7 @@ Revisit GPU/NUMA mapping (#15), GPU-to-NIC affinity (#16) and device identity en
 
 ### Dynamo Integration
 
-The [A40 smoke test](validation/nrp-qwen/README.md) demonstrated one live replica. The [two-host control](validation/nrp-dynamo-control/README.md) verified the target and observed worker identity for all 96 timed requests and recorded a closed adapter. The Linux CPU smoke exercises controlled partial-startup rollback and verifies placement group removal. These results cover independent TP=1 replicas.
+The [A40 smoke test](validation/nrp-qwen/README.md) demonstrated one live replica. The [two-host control](validation/nrp-dynamo-control/README.md) verified the target and observed worker identity for all 96 timed requests and recorded a closed adapter. The [live A40 rollback test](validation/nrp-qwen/rollback-result.json) confirmed worker shutdown, placement group removal and GPU reacquisition after an injected startup failure. These results cover independent TP=1 replicas.
 
 The [pinned V1 contract](dynamo-v1-contract.md), established in
 [issue #1](https://github.com/LawrenceL05/topology-aware-gpu-scheduling/issues/1),
@@ -170,3 +170,4 @@ gh issue list --repo LawrenceL05/topology-aware-gpu-scheduling --state open --li
 
 Review any unassigned issues against their explicit exceptions. These commands
 require GitHub access and are not part of the offline documentation CI check.
+

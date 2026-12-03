@@ -1,0 +1,10 @@
+{
+  "gpu_model": "A40",
+  "failure": "injected after readiness completion",
+  "shutdown": "closed",
+  "guardian_confirmed_stop": true,
+  "placement_group": "REMOVED",
+  "gpu_ids_after_reacquisition": [
+    0
+  ]
+}

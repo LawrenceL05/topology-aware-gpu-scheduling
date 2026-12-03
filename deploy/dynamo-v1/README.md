@@ -2,9 +2,7 @@
 
 This directory records the exact environment selected by the
 [V1 Dynamo contract](../../docs/dynamo-v1-contract.md). It prepares an image for
-the [worker-lifecycle adapter](../../docs/dynamo-lifecycle.md). The adapter has
-CPU/fake-engine coverage; the container build and real-GPU serving run remain
-unverified in issue 3.
+the [worker-lifecycle adapter](../../docs/dynamo-lifecycle.md). The [NRP validation](../../docs/validation/nrp-qwen/README.md) exercised the pinned base image with Ray installed at runtime. A separate build of this Dockerfile remains unverified.
 
 Build from the repository root on a Linux/amd64 Docker host:
 
