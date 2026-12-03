@@ -4,9 +4,7 @@ The [service adapter](../topology_scheduler/dynamo_backend.py) implements the
 [V1 contract](dynamo-v1-contract.md) using one persistent Ray actor and one
 guarded `dynamo.vllm` process per planned GPU. Replicas are independent TP=1,
 PP=1, DP=1 aggregated servers. The finite-task `ray_backend.run()` API is
-unchanged. This implementation has CPU/fake-engine tests; actual CUDA inference
-and the pinned container build remain unverified work in
-[issue #3](https://github.com/LawrenceL05/topology-aware-gpu-scheduling/issues/3).
+unchanged. The [one-host smoke](validation/nrp-qwen/README.md) verified startup and repeated completions. The [two-host control](validation/nrp-dynamo-control/README.md) verified the serving worker for each timed request. Both runs used the digest-pinned base image with Ray installed at runtime. A separate build of the repository Dockerfile remains unverified.
 
 ## Environment and caller-owned services
 
@@ -183,7 +181,6 @@ It consumes all two advertised CPUs for replicas without needing a third CPU
 to schedule an adapter-owned frontend. Guardian tests kill actual Linux child
 trees on actor-pipe EOF, driver-lease expiry, and engine exit. Unit tests cover
 configuration, binding, timeouts, rollback, and retained reservations. Ordinary
-CI needs no GPUs, Dynamo, model downloads, or infrastructure services. Missing
-real-GPU validation remains unverified and is not replaced by these simulations.
+CI needs no GPUs, Dynamo, model downloads, or infrastructure services.
 
 The [two-replica NRP control](validation/nrp-dynamo-control/README.md) verifies explicit routing and reports repeated-policy timing variation on an A100 and an A40.

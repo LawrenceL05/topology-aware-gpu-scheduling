@@ -1,4 +1,5 @@
 """Run from the repository root with a caller-owned local Dynamo frontend."""
+import argparse
 import json
 import time
 import urllib.request
@@ -7,16 +8,27 @@ from pathlib import Path
 
 import ray
 
-from topology_scheduler import DynamoConfig, DynamoService, Node, Workload, choose_placement
+from topology_scheduler import DynamoConfig, DynamoService, Workload, choose_placement, discover_planner_nodes
 
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--compute-seconds", type=float, default=1.0,
+                    help="Supplied single-worker profile estimate in seconds (smoke default: 1)")
+args = parser.parse_args()
 config = DynamoConfig.from_contract(namespace="nrp-qwen", replica_cpus=1)
 ray.init(namespace="topology-scheduler-dynamo", num_cpus=1, num_gpus=1,
          resources={"topology_node:local": 1}, include_dashboard=False)
-plan = choose_placement([Node("local", "A40", 1, 48)], Workload(1, 2, {"A40": 1}), {})
-service = DynamoService(plan, config)
+
 result = {"model": config.model, "revision": config.revision, "requests": [],
           "versions": {p: version(p) for p in ("ray", "ai-dynamo", "vllm")}}
 try:
+    nodes = discover_planner_nodes()
+    if len(nodes) != 1 or nodes[0].available_gpus != 1:
+        raise RuntimeError("Expected a single Ray node with one allocated NVIDIA GPU")
+    profile = {nodes[0].gpu_model: args.compute_seconds}
+    plan = choose_placement(nodes, Workload(1, 2, profile), {})
+    result.update(gpu_model=nodes[0].gpu_model, gpu_memory_gb=nodes[0].memory_gb_per_gpu,
+                  supplied_compute_seconds=profile, plan=plan.as_dict())
+    service = DynamoService(plan, config)
     start = time.monotonic()
     with service:
         result["startup_seconds"] = time.monotonic() - start
