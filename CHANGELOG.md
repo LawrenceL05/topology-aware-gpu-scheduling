@@ -15,7 +15,8 @@ published release. See [current status and validation](docs/current-status.md).
   per-replica admission limits, raw worker metrics, request failures, and
   within-allocation mean/p95 timing differences. Includes an offline manifest
   mode and CPU tests; real concurrent GPU evidence and load/repetition choices
-  remain outstanding for issue #66.
+  remain outstanding for issue #66
+  ([PR #67](https://github.com/LawrenceL05/topology-aware-gpu-scheduling/pull/67)).
 
 - Matched serial job traces across all five reference policies, terminal failure
   records, observed GPU-count JCT normalization, shared execution conformance
