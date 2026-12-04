@@ -11,6 +11,12 @@ published release. See [current status and validation](docs/current-status.md).
 
 ### Added
 
+- An opt-in concurrent Dynamo A/A experiment runner with fixed paired traces,
+  per-replica admission limits, raw worker metrics, request failures, and
+  within-allocation mean/p95 timing differences. Includes an offline manifest
+  mode and CPU tests; real concurrent GPU evidence and load/repetition choices
+  remain outstanding for issue #66.
+
 - Matched serial job traces across all five reference policies, terminal failure
   records, observed GPU-count JCT normalization, shared execution conformance
   tests, and a simulated two-node Ray comparison example
