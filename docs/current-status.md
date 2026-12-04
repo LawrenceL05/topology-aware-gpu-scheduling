@@ -27,6 +27,12 @@ inference benchmark or multi-GPU validation.
 | Inter-node TCP link measurement | Physical hardware validation | A bidirectional TCP probe measured 1.10 and 0.40 GB/s across separate hosts. RDMA, NCCL and application throughput remain unmeasured. [NRP report](validation/nrp-2026-11-29/README.md) |
 | GPU-to-NIC affinity | Planned | [NUMA/NIC mapping #15](https://github.com/LawrenceL05/topology-aware-gpu-scheduling/issues/15), [affinity graph #16](https://github.com/LawrenceL05/topology-aware-gpu-scheduling/issues/16). NIC inventory supplies endpoint evidence for link measurement but does not derive affinity. |
 
+The [concurrent Dynamo A/A runner](validation/nrp-dynamo-control/concurrent.md)
+for #66 has [CPU/HTTP-fixture tests](../tests/test_dynamo_aa_control.py).
+Its paired load sweeps, metrics sampling and failure records are implemented;
+actual concurrent batching, queue growth and the #54 repetition budget remain
+unverified. The earlier two-host light-load evidence does not validate this runner.
+
 ## Versions
 
 These are dependency pins or intended targets, not a claim that every
