@@ -1,5 +1,9 @@
 # Two-replica Dynamo routing and repeated-policy control
 
+For the unvalidated concurrent runner proposed for #66, see
+[concurrent control tooling](concurrent.md). It does not change the historical
+single-slot experiment or results below.
+
 On December 2, 2026, Ray 2.55.0 placed one independent Qwen3-0.6B replica on an A100 PCIe 40 GB at k8s-a100-01.suncorridor.org and one on an A40 at rci-nautilus01.msu.montana.edu. The shared Dynamo 1.4.2 frontend and test client ran on the A100 host. Both pods used the [pinned runtime image and model revision](../../../deploy/dynamo-v1/contract.json), two CPU cores and 12 GiB of host memory. Ray reserved one GPU on each node.
 
 The client read the hexadecimal worker ID from each replica's local system metrics, sent the corresponding numeric ID in the routing header and checked the decode worker in the returned completion metadata. The shared frontend used KV router mode with an explicit worker and data-parallel rank. The preliminary default round-robin frontend returned a different worker during warm-up. We stopped that attempt before timing requests. An earlier setup attempt exposed the hexadecimal metric encoding and a subsequent immediate restart encountered a busy system port.

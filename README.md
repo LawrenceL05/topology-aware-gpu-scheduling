@@ -72,6 +72,11 @@ The [one-worker follow-up](docs/validation/nrp-one-worker/README.md) compares mo
 
 ## Evaluation
 
+The [concurrent same-policy control runner](docs/validation/nrp-dynamo-control/concurrent.md)
+prepares paired load sweeps for #66 with worker verification, raw server metrics
+and failure-aware timing summaries. It has CPU tests only; concurrent GPU
+validation and the repetition budget for #54 remain outstanding.
+
 At 130% of estimated capacity, earliest finish reduced mean completion time from **1.736 s to 1.343 s** over 64 matched requests. The mean of the per-request completion-time ratios rose **9.23%**. Short requests accounted for 8.95 percentage points of that increase. Each ratio gives equal weight to one request, so a delay for a fast request can outweigh a larger time saving on a slow request.
 
 ![Measured high-load completion-time ratios and modeled queue-delay trade-off](docs/validation/nrp-load/high-load.png)
