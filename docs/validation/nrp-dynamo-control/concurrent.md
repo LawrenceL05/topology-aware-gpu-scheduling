@@ -157,3 +157,5 @@ many trace blocks are needed relative to the effect size of interest. Record
 that decision before comparing policies, freeze all serving/load-generation
 settings, and repeat on independent allocations. This PR supplies tooling only;
 it neither selects a statistically justified repetition budget nor closes #66.
+
+See the [three-policy comparison](policies.md) for the #54 replay and scoring rules.

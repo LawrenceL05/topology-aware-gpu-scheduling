@@ -136,7 +136,7 @@ def collect_pairs(args, report, targets, send, sample, checkpoint):
                     raise RuntimeError("request failure; stop rather than contaminate the next pass with undrained work")
 
 
-def live(args, report, checkpoint):
+def live(args, report, checkpoint, *, collector=None):
     # Optional dependencies are deliberately absent from plan-only and summary modes.
     import ray
     from ray.util.scheduling_strategies import NodeAffinitySchedulingStrategy
@@ -197,7 +197,7 @@ def live(args, report, checkpoint):
         report["targets"] = targets
         checkpoint()
         send = lambda row, timeout: completion(config.frontend_url, config.model, row, timeout)
-        collect_pairs(args, report, targets, send, sample, checkpoint)
+        (collector or collect_pairs)(args, report, targets, send, sample, checkpoint)
         report["status"] = "completed"
     finally:
         # Keep the primary experiment error if cleanup fails as well.

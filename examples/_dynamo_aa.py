@@ -90,7 +90,7 @@ def run_pass(trace, send, *, inflight, request_timeout, pass_timeout,
     sample must itself be bounded. Completed HTTP calls do not imply the server
     drained after a client timeout: the live driver stops the experiment then.
     """
-    start = time.monotonic()
+    start = time.perf_counter()
     stop = threading.Event()
     aborted = threading.Event()
     samples = []
@@ -103,12 +103,12 @@ def run_pass(trace, send, *, inflight, request_timeout, pass_timeout,
     lock = threading.Lock()
 
     def take_sample():
-        began = time.monotonic() - start
+        began = time.perf_counter() - start
         try:
             result = dict(status="ok", replicas=sample())
         except Exception as exc:
             result = dict(status="error", error=f"{type(exc).__name__}: {exc}")
-        samples.append(dict(start_s=began, finish_s=time.monotonic() - start, **result))
+        samples.append(dict(start_s=began, finish_s=time.perf_counter() - start, **result))
 
     def monitor():
         while not stop.is_set():
@@ -116,7 +116,7 @@ def run_pass(trace, send, *, inflight, request_timeout, pass_timeout,
             stop.wait(sample_interval)
 
     def execute(row, submitted):
-        dispatch = time.monotonic() - start
+        dispatch = time.perf_counter() - start
         remaining = pass_timeout - dispatch
         if remaining <= 0 or aborted.is_set():
             result = dict(**row, submit_s=submitted, dispatch_s=None,
@@ -137,7 +137,7 @@ def run_pass(trace, send, *, inflight, request_timeout, pass_timeout,
         finally:
             with lock:
                 counters[lane] -= 1
-        finish = time.monotonic() - start
+        finish = time.perf_counter() - start
         result = dict(**row, **response, submit_s=submitted, dispatch_s=dispatch,
                     finish_s=finish, client_queue_s=dispatch - row["offset_s"],
                     jct_s=finish - row["offset_s"])
@@ -154,9 +154,9 @@ def run_pass(trace, send, *, inflight, request_timeout, pass_timeout,
             try:
                 for row in trace:
                     # sleep() can return early; never dispatch ahead of the frozen arrival.
-                    while (remaining := row["offset_s"] - (time.monotonic() - start)) > 0:
+                    while (remaining := row["offset_s"] - (time.perf_counter() - start)) > 0:
                         time.sleep(remaining)
-                    submitted = time.monotonic() - start
+                    submitted = time.perf_counter() - start
                     futures.append(lanes[row["lane"]].submit(execute, row, submitted))
                 for future in futures:
                     future.result()
@@ -166,7 +166,7 @@ def run_pass(trace, send, *, inflight, request_timeout, pass_timeout,
     finally:
         stop.set()
         sampler.join()
-        ended = time.monotonic() - start
+        ended = time.perf_counter() - start
         record["rows"] = [completed.get(row["index"], dict(
             **row, submit_s=None, dispatch_s=None, finish_s=ended, status="not_offered",
             error="pass interrupted", client_queue_s=None, jct_s=None)) for row in trace]
