@@ -1,4 +1,4 @@
-"""Opt-in two-replica concurrent A/A control. --plan-only never imports Ray."""
+"""Concurrent A/A control with optional single-GPU calibration. --plan-only never imports Ray."""
 
 import argparse
 from dataclasses import asdict
@@ -61,6 +61,7 @@ def parser():
     p.add_argument("--request-timeout", type=float, default=120)
     p.add_argument("--pass-timeout", type=float, default=300, help="stop dispatching after this many seconds")
     p.add_argument("--sample-interval", type=float, default=1)
+    p.add_argument("--keepalive", action="store_true", help="reuse direct frontend HTTP sockets")
     p.add_argument("--running-metric", help="exact per-worker running-request gauge name, if exported")
     p.add_argument("--waiting-metric", help="exact per-worker waiting-request gauge name, if exported")
     p.add_argument("--batch-size-metric", help="optional actual per-iteration batch-size gauge; not a running-request gauge")
@@ -69,6 +70,7 @@ def parser():
     p.add_argument("--namespace", default="dyn-aa")
     p.add_argument("--frontend", default="http://127.0.0.1:8001")
     p.add_argument("--system-port-base", type=int, default=18301)
+    p.set_defaults(single_gpu=False)
     return p
 
 
@@ -89,6 +91,8 @@ def validate(args):
         raise ValueError("two distinct output lengths in 1..1024 are required")
     if max((args.requests - 1) / r for r in args.rates) >= args.pass_timeout:
         raise ValueError("pass timeout must extend beyond the last scheduled arrival")
+    if args.single_gpu and args.nodes != ["a", "b"]:
+        raise ValueError("single-GPU calibration uses the default head marker a")
     if len(set(args.nodes)) != 2 or not all(args.nodes) or not args.allocation_id.strip():
         raise ValueError("distinct node markers and a nonempty allocation ID are required")
     if bool(args.batch_size_metric) != bool(args.batch_metric_evidence):
@@ -107,7 +111,8 @@ def collect_pairs(args, report, targets, send, sample, checkpoint):
     """Shared orchestration, including warmup failures and incomplete-pair checkpoints."""
     for rate in args.rates:
         for block in range(args.blocks):
-            trace = make_trace(rate, args.requests, block, args.seed, targets, args.outputs)
+            trace = make_trace(rate, args.requests, block, args.seed, targets, args.outputs,
+                               single_gpu=args.single_gpu)
             # Prime each exact prompt and output on its fixed target before both passes.
             # This is a warm-prefix experiment, not independent cold-cache observations.
             warm = dict(rate=rate, block=block, rows=[])
@@ -136,7 +141,7 @@ def collect_pairs(args, report, targets, send, sample, checkpoint):
                     raise RuntimeError("request failure; stop rather than contaminate the next pass with undrained work")
 
 
-def live(args, report, checkpoint, *, collector=None):
+def live(args, report, checkpoint, *, collector=None, colocated=False):
     # Optional dependencies are deliberately absent from plan-only and summary modes.
     import ray
     from ray.util.scheduling_strategies import NodeAffinitySchedulingStrategy
@@ -155,13 +160,25 @@ def live(args, report, checkpoint, *, collector=None):
     ray.init(address="auto", namespace="topology-scheduler-dynamo")
     service = None
     try:
-        nodes = [Node(n, "allocated", 1, 20) for n in args.nodes]
-        plan = choose_placement(nodes, Workload(2, 2, {"allocated": 1}), {(args.nodes[0], args.nodes[1]): 1})
+        markers = args.nodes[:1] if args.single_gpu else args.nodes
+        nodes = [Node(n, "allocated", 1, 20) for n in markers]
+        links = {} if args.single_gpu else {tuple(markers): 1}
+        plan = choose_placement(nodes, Workload(len(nodes), 2, {"allocated": 1}), links)
+        if colocated:
+            plan = choose_placement([Node("a", "allocated", 2, 20)], Workload(2, 2, {"allocated": 1}), {})
         service = DynamoService(plan, config)
         service.start()
         report["reservation"] = service.status()
         node_ids = [r["node_id"] for r in service.records]
-        if len(set(node_ids)) != 2:
+        if args.single_gpu:
+            if len(node_ids) != 1 or len(service.records[0]["gpu_ids"]) != 1:
+                raise ValueError("expected one GPU on one Ray worker")
+        elif colocated:
+            gpu_ids = [r["gpu_ids"] for r in service.records]
+            if (len(node_ids) != 2 or len(set(node_ids)) != 1 or
+                    any(len(g) != 1 for g in gpu_ids) or gpu_ids[0] == gpu_ids[1]):
+                raise ValueError("expected distinct GPUs on a single Ray node")
+        elif len(set(node_ids)) != 2:
             raise ValueError("two distinct Ray nodes required; physical host separation must also be recorded by the operator")
         probe = ray.remote(num_cpus=0, max_retries=0)(probe_node)
 
@@ -192,12 +209,19 @@ def live(args, report, checkpoint, *, collector=None):
             if len(row["worker_ids_hex"]) != 1:
                 raise ValueError("expected exactly one worker ID in each node's metrics")
             targets.append(int(row["worker_ids_hex"][0], 16))
-        if len(set(targets)) != 2:
+        if len(set(targets)) != len(nodes):
             raise ValueError("replica worker IDs must differ")
         report["targets"] = targets
         checkpoint()
-        send = lambda row, timeout: completion(config.frontend_url, config.model, row, timeout)
-        (collector or collect_pairs)(args, report, targets, send, sample, checkpoint)
+        from examples._transport import Pool
+        pool = Pool(config.frontend_url, args.inflight * len(targets)) if getattr(args, "keepalive", False) else None
+        try:
+            def send(row, timeout):
+                return completion(config.frontend_url, config.model, row, timeout, pool)
+            (collector or collect_pairs)(args, report, targets, send, sample, checkpoint)
+        finally:
+            if pool:
+                pool.close()
         report["status"] = "completed"
     finally:
         # Keep the primary experiment error if cleanup fails as well.
@@ -228,6 +252,8 @@ def main(argv=None):
         print(json.dumps(summarize(json.loads(args.report.read_text(encoding="utf-8"))), indent=2))
         return 0
     p = parser()
+    p.add_argument("--single-gpu", action="store_true",
+                   help="one-worker A/A calibration only; rates are per worker")
     args = p.parse_args(argv)
     try:
         validate(args)
@@ -240,6 +266,10 @@ def main(argv=None):
                   policy="fixed_round_robin", calibration="none; no timing-based adaptation",
                   request_template=dict(temperature=0, dp_rank=0, output_lengths=args.outputs),
                   warmup=[], runs=[])
+    if args.single_gpu:
+        settings["nodes"] = ["a"]
+        report.update(policy="single_worker", calibration="single_gpu_aa",
+                      scope="Per-worker repeatability only. No routing or topology comparison.")
     root = Path(__file__).resolve().parents[1]
     report["source_sha256"] = {name: hashlib.sha256((root / name).read_bytes()).hexdigest()
                                for name in ("examples/dynamo_aa_control.py", "examples/_dynamo_aa.py",
@@ -253,9 +283,10 @@ def main(argv=None):
     checkpoint = lambda: save(args.output, report)
     if args.plan_only:
         report["planned_traces"] = [dict(rate=rate, block=block, rows=make_trace(
-            rate, args.requests, block, args.seed, [0, 1], args.outputs))
+            rate, args.requests, block, args.seed, [0] if args.single_gpu else [0, 1], args.outputs,
+            single_gpu=args.single_gpu))
             for rate in args.rates for block in range(args.blocks)]
-        report["note"] = "Targets 0/1 are symbolic replica slots, not discovered worker IDs. No requests executed."
+        report["note"] = "Targets are symbolic replica slots, not discovered worker IDs. No requests executed."
         checkpoint()
         return 0
     try:
@@ -265,7 +296,10 @@ def main(argv=None):
         return 1
     finally:
         report["summary"] = summarize(report)
-        report["evidence_review"] = "pending: verify batching, sustained queue growth and matched serving configuration before #54"
+        if args.single_gpu:
+            report["evidence_review"] = "Check server metrics separately. Cannot validate two-replica routing."
+        else:
+            report["evidence_review"] = "pending: verify batching, sustained queue growth and matched serving configuration before #54"
         checkpoint()
     return 0
 

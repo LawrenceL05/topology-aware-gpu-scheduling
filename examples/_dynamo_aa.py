@@ -22,19 +22,22 @@ def fingerprint(value):
     return hashlib.sha256(json.dumps(value, sort_keys=True, allow_nan=False).encode()).hexdigest()
 
 
-def make_trace(rate, count, block, seed, targets, outputs):
+def make_trace(rate, count, block, seed, targets, outputs, *, single_gpu=False):
     positive(rate, "rate")
-    if len(targets) != 2 or len(set(targets)) != 2:
+    if single_gpu:
+        if len(targets) != 1:
+            raise ValueError("single-GPU calibration requires one worker")
+    elif len(targets) != 2 or len(set(targets)) != 2:
         raise ValueError("two distinct worker IDs are required")
     lengths = [outputs[i % len(outputs)] for i in range(count)]
     random.Random(seed + block).shuffle(lengths)
     return [dict(index=i, offset_s=i / rate, output=length,
-                 target=targets[i % 2], lane=i % 2,
+                 target=targets[i % len(targets)], lane=i % len(targets),
                  prompt=f"List successive positive integers. Trial {seed}-{block}-{i}.")
             for i, length in enumerate(lengths)]
 
 
-def completion(frontend, model, row, timeout):
+def completion(frontend, model, row, timeout, pool=None):
     """Return identity/usage evidence even when the server substitutes a worker."""
     body = dict(model=model, messages=[dict(role="user", content=row["prompt"])],
                 temperature=0, max_tokens=row["output"],
@@ -44,8 +47,11 @@ def completion(frontend, model, row, timeout):
                       "Content-Type": "application/json", "x-dynamo-dp-rank": "0",
                       "x-dynamo-worker-instance-id": str(row["target"]),
                   })
-    with urlopen(req, timeout=timeout) as response:
-        reply = json.load(response)
+    if pool is None:
+        with urlopen(req, timeout=timeout) as response:
+            reply = json.load(response)
+    else:
+        reply = pool.post(req, timeout)
     observed = reply.get("nvext", {}).get("worker_id", {}).get("decode_worker_id")
     usage = reply.get("usage", {})
     try:
@@ -83,23 +89,25 @@ def metric_values(text, name):
 
 
 def run_pass(trace, send, *, inflight, request_timeout, pass_timeout,
-             sample, sample_interval, record=None):
+             sample, sample_interval, record=None, router=None):
     """Offer arrivals on a fixed clock; only dispatch is admission-limited.
 
     send(row, timeout) and sample() are injected to allow CPU-only tests.
     sample must itself be bounded. Completed HTTP calls do not imply the server
     drained after a client timeout: the live driver stops the experiment then.
     """
+    digest = fingerprint(trace)
     start = time.perf_counter()
     stop = threading.Event()
     aborted = threading.Event()
     samples = []
     record = {} if record is None else record
-    record.update(trace_sha256=fingerprint(trace), rows=[], metrics=samples,
-                  peak_client_inflight=[0, 0], duration_s=0)
+    lane_count = 2 if router is not None else 1 + max(row["lane"] for row in trace)
+    record.update(trace_sha256=digest, rows=[], metrics=samples,
+                  peak_client_inflight=[0] * lane_count, duration_s=0)
     completed = {}
-    counters = [0, 0]
-    peaks = [0, 0]
+    counters = [0] * lane_count
+    peaks = [0] * lane_count
     lock = threading.Lock()
 
     def take_sample():
@@ -129,15 +137,18 @@ def run_pass(trace, send, *, inflight, request_timeout, pass_timeout,
         lane = row["lane"]
         with lock:
             counters[lane] += 1
+            if router is not None:
+                router.dispatch(row, dispatch)
             peaks[lane] = max(peaks[lane], counters[lane])
         try:
             response = send(row, min(request_timeout, remaining))
         except Exception as exc:
             response = dict(status="request_error", error=f"{type(exc).__name__}: {exc}")
-        finally:
-            with lock:
-                counters[lane] -= 1
         finish = time.perf_counter() - start
+        with lock:
+            counters[lane] -= 1
+            if router is not None:
+                router.complete(row, response)
         result = dict(**row, **response, submit_s=submitted, dispatch_s=dispatch,
                     finish_s=finish, client_queue_s=dispatch - row["offset_s"],
                     jct_s=finish - row["offset_s"])
@@ -149,13 +160,16 @@ def run_pass(trace, send, *, inflight, request_timeout, pass_timeout,
     sampler.start()
     try:
         with ExitStack() as stack:
-            lanes = [stack.enter_context(ThreadPoolExecutor(max_workers=inflight)) for _ in range(2)]
+            lanes = [stack.enter_context(ThreadPoolExecutor(max_workers=inflight)) for _ in range(lane_count)]
             futures = []
             try:
                 for row in trace:
                     # sleep() can return early; never dispatch ahead of the frozen arrival.
                     while (remaining := row["offset_s"] - (time.perf_counter() - start)) > 0:
                         time.sleep(remaining)
+                    if router is not None:
+                        with lock:
+                            router.assign(row, time.perf_counter() - start)
                     submitted = time.perf_counter() - start
                     futures.append(lanes[row["lane"]].submit(execute, row, submitted))
                 for future in futures:
@@ -167,6 +181,8 @@ def run_pass(trace, send, *, inflight, request_timeout, pass_timeout,
         stop.set()
         sampler.join()
         ended = time.perf_counter() - start
+        if router is not None:
+            record.update(trace_sha256=fingerprint(trace), outstanding=router.counts())
         record["rows"] = [completed.get(row["index"], dict(
             **row, submit_s=None, dispatch_s=None, finish_s=ended, status="not_offered",
             error="pass interrupted", client_queue_s=None, jct_s=None)) for row in trace]

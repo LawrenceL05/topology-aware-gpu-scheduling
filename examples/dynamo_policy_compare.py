@@ -7,14 +7,32 @@ from pathlib import Path
 from statistics import mean
 
 from examples import dynamo_aa_control as control
+from examples._concurrent_service import LEVELS, estimate
 from examples._dynamo_aa import fingerprint, make_trace, pass_summary, percentile, run_pass
 
 POLICIES = ("round_robin", "compute", "endpoint")
 
 
 def validate_calibration(cal, outputs):
-    if not isinstance(cal, dict) or set(cal) != {"compute_ms", "endpoint_ms", "near_ms"}:
-        raise ValueError("expected compute_ms, endpoint_ms and near_ms")
+    required = {"compute_ms", "endpoint_ms", "near_ms"}
+    if not isinstance(cal, dict) or set(cal) not in (required, required | {"service_slots", "curves"}):
+        raise ValueError("expected isolated estimates or a complete concurrency profile")
+    if "curves" in cal:
+        curves, widths = cal["curves"], cal["service_slots"]
+        if (not isinstance(curves, list) or len(curves) != 2 or not isinstance(widths, list)
+                or len(widths) != 2 or any(type(w) is not int or w not in LEVELS for w in widths)):
+            raise ValueError("invalid service profile dimensions")
+        for curve in curves:
+            if not isinstance(curve, list) or len(curve) != len(LEVELS):
+                raise ValueError("missing calibration points")
+            for point, level in zip(curve, LEVELS):
+                if not isinstance(point, dict) or point.get("level") != level:
+                    raise ValueError("incorrect calibration order")
+                times = point.get("service_ms")
+                if (not isinstance(times, dict) or set(times) != set(map(str, outputs))
+                        or any(type(v) not in (int, float) or not math.isfinite(v)
+                               or v <= 0 for v in times.values())):
+                    raise ValueError("invalid service times")
     if not isinstance(cal["compute_ms"], dict) or set(cal["compute_ms"]) != set(map(str, outputs)):
         raise ValueError("provide compute_ms for each output length")
     for key, pair in [("endpoint", cal["endpoint_ms"]), *cal["compute_ms"].items()]:
@@ -31,12 +49,19 @@ def route(trace, policy, targets, cal, slots):
     """Replay a virtual queue per replica. Endpoint cost only affects ranking."""
     if policy not in POLICIES or slots < 1 or len(set(targets)) != 2:
         raise ValueError("invalid routing configuration")
-    free = [[0.0] * slots for _ in range(2)]
+    widths = cal.get("service_slots", [slots, slots])
+    if len(widths) != 2 or any(type(w) is not int or w < 1 for w in widths):
+        raise ValueError("invalid virtual service widths")
+    free = [[0.0] * width for width in widths]
     routed = []
     for row in trace:
         at = row["offset_s"] * 1000
         wait = [max(0, min(times) - at) for times in free]
-        compute = cal["compute_ms"][str(row["output"])]
+        # Include the newly arriving job. If all slots are busy, start at
+        # the first release and count only jobs still active at that time.
+        active = [1 + sum(t > max(at, min(times)) for t in times) for times in free]
+        compute = ([estimate(curve, row["output"], n) for curve, n in zip(cal["curves"], active)]
+                   if "curves" in cal else cal["compute_ms"][str(row["output"])])
         base = [q + c for q, c in zip(wait, compute)]
         total = [b + p for b, p in zip(base, cal["endpoint_ms"])]
         rr = row["index"] % 2
@@ -46,7 +71,7 @@ def route(trace, policy, targets, cal, slots):
         lane = dict(zip(POLICIES, (rr, basic, path)))[policy]
         times = free[lane]
         times[times.index(min(times))] = at + base[lane]
-        routed.append(dict(row, lane=lane, target=targets[lane], queue_est_ms=wait,
+        routed.append(dict(row, lane=lane, target=targets[lane], queue_est_ms=wait, active_est=active,
                            compute_ms=compute, endpoint_ms=cal["endpoint_ms"],
                            compute_finish_ms=base, endpoint_finish_ms=total,
                            compute_choice=basic, endpoint_choice=path,
@@ -62,7 +87,7 @@ def plans(args, targets, cal):
             order = POLICIES[rotation:] + POLICIES[:rotation]
             if block % 2:
                 order = order[::-1]
-            yield rate, block, [(p, route(trace, p, targets, cal, args.inflight)) for p in order]
+            yield rate, block, [(p, route(trace, p, targets, cal, getattr(args, "service_slots", 1))) for p in order]
 
 
 def inputs(rows):
@@ -144,10 +169,13 @@ def collect(args, report, targets, send, sample, checkpoint):
 def main(argv=None):
     parser = control.parser()
     parser.description = __doc__
+    parser.add_argument("--service-slots", type=int, default=1, help="virtual width per GPU, independent of HTTP slots")
     parser.add_argument("--calibration", required=True, type=Path)
     args = parser.parse_args(argv)
     try:
         control.validate(args)
+        if not 1 <= args.service_slots <= 64:
+            raise ValueError("service slots must be in 1..64")
         cal = json.loads(args.calibration.read_text(encoding="utf-8"))
         validate_calibration(cal, args.outputs)
     except (OSError, ValueError, TypeError) as exc:

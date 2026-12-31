@@ -249,6 +249,46 @@ class DriverTests(unittest.TestCase):
         self.assertTrue(all(p["comparable"] for p in summary["pairs"]))
         self.assertEqual([p["comparable_blocks"] for p in summary["within_allocation_variation"]], [2, 2])
 
+    def test_single_gpu_reserves_one_worker(self):
+        import topology_scheduler
+        rows = [dict(worker_ids_hex=[hex(i)[2:]], metrics="", versions={}) for i in (10,)]
+        probe = Mock()
+        ray = SimpleNamespace(init=Mock(), shutdown=Mock(), __version__="2.55.0",
+                              remote=Mock(return_value=Mock(return_value=probe)),
+                              get=Mock(return_value=rows), cancel=Mock())
+        service = Mock()
+        service.records = [dict(node_id="node-a", gpu_ids=[0])]
+        service.status.return_value = dict(state="closed")
+        report = {}
+        with patch.dict(sys.modules, {"ray": ray, "ray.util.scheduling_strategies": SimpleNamespace(
+                NodeAffinitySchedulingStrategy=Mock())}), patch.object(driver.sys, "platform", "linux"), \
+                patch.dict(driver.os.environ, ETCD_ENDPOINTS="http://localhost:2379", NATS_SERVER="nats://localhost:4222"), \
+                patch.object(topology_scheduler, "DynamoService", return_value=service), \
+                patch.object(driver, "collect_pairs") as collect:
+            args = self.args()
+            args.single_gpu = True
+            driver.live(args, report, lambda: None)
+        self.assertEqual(report["targets"], [10])
+        self.assertEqual(report["status"], "completed")
+        self.assertEqual(collect.call_args.args[2], [10])
+        service.close.assert_called_once()
+        ray.shutdown.assert_called_once()
+
+    def test_single_gpu_pairs(self):
+        args = self.args()
+        args.single_gpu = True
+        args.rates = [1000, 2000]
+        report = dict(warmup=[], runs=[])
+        driver.collect_pairs(args, report, [10], reply, lambda: [], lambda: None)
+        self.assertEqual(len(report["runs"]), 8)
+        for run in report["runs"]:
+            self.assertEqual(len(run["peak_client_inflight"]), 1)
+            self.assertEqual({(r["target"], r["lane"]) for r in run["rows"]}, {(10, 0)})
+        for rate in aa.summarize(report)["within_allocation_variation"]:
+            self.assertEqual(rate["comparable_blocks"], 2)
+        with self.assertRaises(ValueError):
+            aa.make_trace(1, 4, 0, 7, [10, 20], [16, 64], single_gpu=True)
+
     def test_live_success_stops_owned_service_and_keeps_identity(self):
         import topology_scheduler
         rows = [dict(worker_ids_hex=[hex(i)[2:]], metrics="", versions={}) for i in (10, 20)]

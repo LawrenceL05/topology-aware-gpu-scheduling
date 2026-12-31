@@ -159,3 +159,58 @@ settings, and repeat on independent allocations. This PR supplies tooling only;
 it neither selects a statistically justified repetition budget nor closes #66.
 
 See the [three-policy comparison](policies.md) for the #54 replay and scoring rules.
+## Single-GPU calibration for constrained allocations
+
+Run one real TP=1 replica with the same frontend, driver and model contract.
+This is an A/A measurement of one worker. No routing decision is possible.
+It does not complete #66 or establish a topology effect.
+
+    python -m examples.dynamo_aa_control --single-gpu --plan-only --allocation-id offline --rates 1 4 12 24 --requests 48 --blocks 2 --inflight 8 --outputs 16 64 --sample-interval 0.5 --output one-plan.json
+
+For live execution use the head (marker a) only, replace --plan-only with
+--run, and supply a fresh allocation ID and output path. The rates are half
+the original aggregate round-robin rates. This matches mean offered load per
+worker, not the exact subsequence of lengths routed to either worker.
+Each rate has two independently shuffled blocks. Reuse each block across
+rates and run it twice after serial warmup. Exclude the 384 warmup requests
+from the 768 timed requests. Preserve raw errors and missing pairs.
+
+Report paired differences in mean and p95 completion time, throughput and
+client admission delay per block. Check the worker ID and exact token counts.
+Inspect raw server metrics and verify metric semantics before labeling a
+regime as queued or batched. If no server queue is visible, report that
+limitation. One CPU may also limit dispatch. Inspect submission lag and
+client queue time before attributing a plateau to GPU saturation.
+Two blocks are exploratory. Use separate allocations to assess variability.
+Only use the results to nominate loads for a two-replica control. Recheck
+those loads on the actual pair before comparing routing policies.
+
+## Isolating client admission on one two-GPU Ray host
+
+Use the same-host Ray head with two CPUs, two GPUs and two units of
+`topology_node:a`. The following command only creates a schedule.
+
+    python -m examples._admission_sweep --plan-only --allocation-id example --rates 24 48 --requests 96 --blocks 6 --sample-interval 0.2 --output schedule.json
+
+Live mode requires replacing --plan-only with --run and choosing a fresh
+output and allocation ID. The driver must be on the worker host. Two TP=1
+workers each serve half of every trace. Each shuffled block visits both
+rates (alternating which comes first). At each rate, prime the trace once,
+then replay it at caps 8, 16 and 32 per worker. Each order appears once
+per rate. The same 96 arrivals are repeated for every cap within a block.
+Keep raw failures. Do not pair traces with mismatched hashes.
+
+Split latency into arrival-to-submit, submit-to-dispatch and
+dispatch-to-response. The overlap calculation integrates reconstructed
+in-flight intervals on the target lane only. This describes time spent
+waiting while all slots were occupied. It is not an estimate of the
+latency saved by adding slots. Compare end-to-end differences within
+blocks to measure that effect. Compare 16 against 8 first, then 32
+against 16. Check output length strata, p95, throughput and failed calls.
+
+The local metrics probes record running and waiting gauges and cumulative
+vLLM waiting-time sums and counts. Missing series, counter resets or
+unexpected completed counts invalidate the per-pass queue estimate.
+Running counts cannot identify batch size. A reduction in client delay
+paired with a similar increase after dispatch indicates displaced backlog.
+These finite bursts on one allocation cannot establish steady-state capacity.
