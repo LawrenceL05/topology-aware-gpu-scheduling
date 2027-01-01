@@ -188,6 +188,7 @@ def replay(args, report, targets, send, checkpoint, cal):
 def main():
     p = control.parser()
     p.add_argument("--sustained-ab", action="store_true")
+    p.add_argument("--feedback-alpha", type=float, default=.1)
     p.add_argument("--paced-check", action="store_true")
     p.add_argument("--phase3c", action="store_true")
     p.add_argument("--phase3-screen", action="store_true")
@@ -202,6 +203,8 @@ def main():
     if not .1 <= args.gpu_interval <= 60:
         p.error("GPU interval must be in 0.1..60 seconds")
     control.validate(args)
+    if not 0 <= args.feedback_alpha <= 1 or (args.feedback_alpha != .1 and not args.phase3c):
+        p.error("custom feedback alpha requires phase3c and a value in [0,1]")
     if args.paced_check and not args.phase3c:
         p.error("--paced-check requires --phase3c")
     if args.phase3c and not (args.phase3_screen and args.delay_ms == 0):

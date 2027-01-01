@@ -16,13 +16,13 @@ from examples._transport import Pool
 from examples.phase3c_results import contrasts
 
 
-def rehearse(root, targets):
+def rehearse(root, targets, alpha=.1):
     root.mkdir()
     args = SimpleNamespace(output=root/"report.json", outputs=[16,64], request_timeout=15,
                            pass_timeout=65, delay_ms=0, slow_lane=0, concurrent_calibration=True,
-                           phase3c=True, paced_check=True, phase3_screen=True, feedback_trial=True, inflight=32,
+                           feedback_alpha=alpha, phase3c=True, paced_check=True, phase3_screen=True, feedback_trial=True, inflight=32,
                            system_port_base=18301, sample_interval=2, seed=54)
-    report = dict(simulated=True, runs=[], settings=dict(phase3c=True, paced_check=True, seed=args.seed))
+    report = dict(simulated=True, runs=[], settings=dict(phase3c=True, paced_check=True, seed=args.seed, feedback_alpha=alpha))
     origin = "http://127.0.0.1:8081"
     pool = Pool(origin, 64, log=root/"connections.csv", max_idle=4)
     lock = Lock()
@@ -84,4 +84,4 @@ def rehearse(root, targets):
 
 
 if __name__ == "__main__":
-    rehearse(Path(sys.argv[1]), list(map(int,sys.argv[2:4])))
+    rehearse(Path(sys.argv[1]), list(map(int,sys.argv[2:4])), float(sys.argv[4]) if len(sys.argv)>4 else .1)

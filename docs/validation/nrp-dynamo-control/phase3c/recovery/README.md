@@ -134,3 +134,5 @@ python -m unittest discover -s tests
 
 The published CSVs also include the initial failed archive under trial.
 Raw requests, worker identifiers and infrastructure logs remain local.
+
+[Phase 3D fixed replays, output-length controls and feedback sensitivity](../../phase3d/README.md)

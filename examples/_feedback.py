@@ -20,7 +20,10 @@ CELLS = [(25, 12), (50, 12), (75, 12), (90, 12), (105, 12), (75, 0)]
 
 class Router:
     """Methods called under the pass lock. No future trace or realized token counts."""
-    def __init__(self, targets, cal, endpoint, cap=32):
+    def __init__(self, targets, cal, endpoint, cap=32, alpha=.1):
+        if not 0 <= alpha <= 1:
+            raise ValueError("invalid smoothing weight")
+        self.alpha = alpha
         self.targets = targets
         self.cal = cal
         self.endpoint = endpoint
@@ -74,7 +77,7 @@ class Router:
         if result["status"] == "ok":
             expected = self.service(lane,length,row["dispatch_occupancy"])
             ratio = min(2.,max(.5,result["http_ms"]/expected))
-            self.ratio[lane][length] = .9*self.ratio[lane][length]+.1*ratio
+            self.ratio[lane][length] = (1-self.alpha)*self.ratio[lane][length]+self.alpha*ratio
 
 
 def schedule(seed):
@@ -260,7 +263,8 @@ def experiment(args, report, targets, send, checkpoint, cal, timed_send):
         for name in order:
             router = None
             if name.startswith("feedback"):
-                router = Router(targets,profile,name=="feedback_endpoint",args.inflight)
+                router = Router(targets,profile,name=="feedback_endpoint",args.inflight,
+                                getattr(args,"feedback_alpha",.1))
                 trace = [r.copy() for r in base]
             else:
                 trace = plans[name]
