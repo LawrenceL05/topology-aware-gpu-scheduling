@@ -11,7 +11,7 @@ import time
 from examples import dynamo_policy_compare as policy
 from examples._admission import diagnose
 from examples._admission_sweep import snapshot
-from examples._dynamo_aa import fingerprint, make_trace, run_pass, pass_summary
+from examples._dynamo_aa import fingerprint, make_trace, run_pass, pass_summary, percentile
 
 WARM, WINDOW = 15, 30
 CELLS = [(75, a, b) for a, b in [(0, 0), (12, 0), (0, 12), (24, 0), (0, 24)]]
@@ -21,6 +21,7 @@ CELLS += [(pct, 12, 0) for pct in (25, 50, 90, 105)]
 def pilot(args, targets, send, out, *, repetitions=3):
     """Concurrent closed-loop workers. Count completions inside the window only."""
     for rep in range(repetitions):
+        times = [[], []]
         start = time.perf_counter()
         def stream(i):
             lane = i % 2
@@ -28,15 +29,24 @@ def pilot(args, targets, send, out, *, repetitions=3):
             while time.perf_counter() - start < WARM + WINDOW:
                 row = dict(target=targets[lane], lane=lane, output=args.outputs[(i//2+k) % 2],
                            prompt=f"List successive positive integers. Pilot {rep}-{i}-{k}.")
+                began = time.perf_counter()
                 result = send(row, args.request_timeout)
+                finished = time.perf_counter()
+                if getattr(args, "phase3c", False) and WARM <= finished-start < WARM+WINDOW:
+                    times[lane].append(1000*(finished-began))
                 if result["status"] != "ok":
                     raise RuntimeError(f"pilot failure: {result}")
-                count += WARM <= time.perf_counter() - start < WARM + WINDOW
+                count += WARM <= finished - start < WARM + WINDOW
                 k += 1
             return count
         with ThreadPoolExecutor(max_workers=2*args.inflight) as pool:
             counts = list(pool.map(stream, range(2*args.inflight)))
         rates = [sum(counts[i::2])/WINDOW for i in (0, 1)]
+        if getattr(args, "phase3c", False):
+            latency = [percentile(v) for v in times]
+            print("Capacity p95 ms", latency, flush=True)
+            if any(v is None or v > 1200 for v in latency):
+                raise RuntimeError("pilot exceeds 1.2s p95 budget")
         out.append(rates)
         print("Pilot", rep, rates, flush=True)
     # Balanced RR can send half the total rate to the slower replica.

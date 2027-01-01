@@ -191,3 +191,5 @@ python -m unittest discover -s tests
 The raw directory includes report.json, exit-code, pass-*.json.gz, gpu.csv
 and aa54-batches.csv. The published CSVs omit infrastructure identifiers.
 They support aggregate analysis without access to the raw allocation logs.
+
+[Phase 3C instrumentation and pre-pass stops](../phase3c/README.md)

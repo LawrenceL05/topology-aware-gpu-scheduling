@@ -1,6 +1,7 @@
 """Reuse idle sockets to a fixed origin. The pass executor bounds concurrency."""
 from http.client import HTTPConnection, HTTPSConnection
 import json
+import select
 from queue import LifoQueue, Empty, Full
 from urllib.parse import urlsplit
 
@@ -16,11 +17,22 @@ class Pool:
         url = urlsplit(req.full_url)
         if (url.scheme, url.netloc) != (self.origin.scheme, self.origin.netloc):
             raise ValueError("different origin")
-        try:
-            conn = self.idle.get_nowait()
-        except Empty:
-            cls = HTTPSConnection if url.scheme == "https" else HTTPConnection
-            conn = cls(url.hostname, url.port, timeout=timeout)
+        while True:
+            try:
+                conn = self.idle.get_nowait()
+            except Empty:
+                cls = HTTPSConnection if url.scheme == "https" else HTTPConnection
+                conn = cls(url.hostname, url.port, timeout=timeout)
+                break
+            # Every response was fully consumed. Readability before a new POST
+            # signals EOF or unexpected data. Never replay an attempted POST.
+            sock = conn.sock
+            try:
+                if sock is not None and not select.select([sock], [], [], 0)[0]:
+                    break
+            except (OSError, ValueError):
+                pass
+            conn.close()
         try:
             conn.timeout = timeout
             if conn.sock:

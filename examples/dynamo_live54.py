@@ -188,6 +188,7 @@ def replay(args, report, targets, send, checkpoint, cal):
 def main():
     p = control.parser()
     p.add_argument("--sustained-ab", action="store_true")
+    p.add_argument("--phase3c", action="store_true")
     p.add_argument("--phase3-screen", action="store_true")
     p.add_argument("--feedback-trial", action="store_true")
     p.add_argument("--concurrent-calibration", action="store_true")
@@ -200,10 +201,12 @@ def main():
     if not .1 <= args.gpu_interval <= 60:
         p.error("GPU interval must be in 0.1..60 seconds")
     control.validate(args)
+    if args.phase3c and not (args.phase3_screen and args.delay_ms == 0):
+        p.error("phase3c requires --phase3-screen and --delay-ms 0")
     if args.phase3_screen and not (args.feedback_trial and args.keepalive and args.sample_interval == 2):
         p.error("phase 3 requires feedback trial, keepalive and two-second probes")
     if args.feedback_trial and (args.sustained_ab or not args.concurrent_calibration
-                                or args.blocks != 6 or args.single_gpu or args.delay_ms != 12
+                                or args.blocks != 6 or args.single_gpu or args.delay_ms != (0 if args.phase3c else 12)
                                 or args.slow_lane or list(args.outputs) != [16, 64]):
         p.error("feedback trial requires calibrated 16/64 outputs, six blocks and 12 ms on lane 0")
     if args.sustained_ab and (not args.concurrent_calibration or args.blocks != 6

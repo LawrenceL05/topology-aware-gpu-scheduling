@@ -34,6 +34,49 @@ class PhaseOneTests(unittest.TestCase):
                 thread.join()
             self.assertTrue(pool.idle.empty())
 
+    def test_idle_http_expiry(self):
+        import select
+
+        class Expiring(local_phase1.Mock):
+            timeout = .2
+
+        with local_phase1.Server(("127.0.0.1", 0), Expiring) as server:
+            thread = threading.Thread(target=server.serve_forever, daemon=True)
+            thread.start()
+            url = f"http://127.0.0.1:{server.server_port}"
+            pool = Pool(url, 1)
+            try:
+                for row in make_trace(10, 4, 0, 54, [1, 2], [16, 64]):
+                    self.assertEqual(completion(url, "mock", row, 3, pool)["status"], "ok")
+                    conn = pool.idle.get_nowait()
+                    pool.idle.put_nowait(conn)
+                    self.assertTrue(select.select([conn.sock], [], [], 3)[0])
+                self.assertEqual(server.connections, 4)
+            finally:
+                pool.close()
+                server.shutdown()
+                thread.join()
+
+    def test_closed_idle_socket_and_no_post_replay(self):
+        import socket
+        pool = Pool("http://localhost", 1)
+        sock, peer = socket.socketpair()
+        with sock, peer, patch("examples._transport.HTTPConnection") as factory:
+            stale = Mock(sock=sock)
+            pool.idle.put_nowait(stale)
+            peer.close()
+            import select
+            self.assertTrue(select.select([sock], [], [], 1)[0])
+            fresh = factory.return_value
+            fresh.request.side_effect = BrokenPipeError()
+            with self.assertRaises(BrokenPipeError):
+                pool.post(Request("http://localhost/"), 1)
+            stale.close.assert_called_once()
+            stale.request.assert_not_called()
+            fresh.request.assert_called_once()
+            fresh.close.assert_called_once()
+            self.assertTrue(pool.idle.empty())
+
     def test_bad_response_discards_connection(self):
         pool = Pool("http://localhost", 1)
         with patch("examples._transport.HTTPConnection") as factory:

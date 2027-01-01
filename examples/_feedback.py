@@ -160,6 +160,11 @@ def process_cores(before, after):
     return dict(result)
 
 
+def zero_schedule():
+    names = {"A": "feedback_compute", "B": "feedback_endpoint"}
+    yield 0, (95, 0), [names[k] for k in "ABBABAAB"]
+
+
 def paired_schedule():
     # Signed delay denotes the slow lane. Alternate policy and condition order.
     for block in range(2):
@@ -186,9 +191,10 @@ def gpu_window(path, start):
 
 def experiment(args, report, targets, send, checkpoint, cal, timed_send):
     screen = getattr(args, "phase3_screen", False)
+    diagnostic = getattr(args, "phase3c", False)
     if screen:
         report.update(scope="Two-worker matched feedback pilot with signed synthetic delays",
-                      schedule=list(paired_schedule()), block_rates=[], warm_seconds=15, window_seconds=30)
+                      schedule=list(zero_schedule() if diagnostic else paired_schedule()), block_rates=[], warm_seconds=15, window_seconds=30)
     else:
         report["scope"] = "Five policies, static compute repeat, client-side delay and live feedback"
         capacity = pilot(args, targets, send, report.setdefault("pilot_rps", []))
@@ -205,6 +211,11 @@ def experiment(args, report, targets, send, checkpoint, cal, timed_send):
             capacity = pilot(args, targets, send, report.setdefault("pilot_rps", []), repetitions=1)
             report["block_rates"].append(capacity)
             checkpoint()
+        if diagnostic:
+            report["scope"] = "Zero-delay feedback repeatability ABBA BAAB"
+            for port in (args.system_port_base, args.system_port_base+1):
+                if not any(p.stat().st_size for p in Path("/tmp").glob(f"aa54-sched-{port}-*.csv")):
+                    raise RuntimeError(f"missing scheduler instrumentation on {port}")
         profile = dict(cal,endpoint_ms=[max(delay,0),max(-delay,0)],near_ms=abs(delay))
         base = workload(args,targets,block,capacity*pct/100)
         digest = fingerprint(policy.inputs(base))
@@ -223,6 +234,10 @@ def experiment(args, report, targets, send, checkpoint, cal, timed_send):
                          drain=drain(probe),cpu_before=cpu(),start_ns=time.time_ns())
 
             def measured(row, timeout):
+                if diagnostic:
+                    start = time.time_ns()
+                    result = timed_send(send,row,timeout,0)
+                    return dict(result, http_start_ns=start, http_return_ns=time.time_ns())
                 return timed_send(send,row,timeout,profile["endpoint_ms"][row["lane"]])
 
             run_pass(trace, measured, inflight=args.inflight,request_timeout=args.request_timeout,
@@ -254,3 +269,7 @@ def experiment(args, report, targets, send, checkpoint, cal, timed_send):
             print("FB",number,block,pct,delay,name,len(scored),round(ms,2),flush=True)
             checkpoint()
     report["final_drain"] = drain(probe)
+    if diagnostic:
+        report["post_capacity"] = pilot(args, targets, send, report.setdefault("post_rates", []), repetitions=1)
+        report["post_drain"] = drain(probe)
+        checkpoint()

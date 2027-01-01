@@ -1,0 +1,5 @@
+attempt,lane,adds,first,first_p95_ms,scheduled_steps,peak_waiting,worker_steps,long_intervals,with_admission,first_add_after_100,preceding_call_over_150
+1,0,4748,4748,9.66714,36300,0,34927,67,65,65,1
+1,1,4522,4522,6.45236,36239,0,34974,48,48,48,0
+2,0,643,643,2.80066,12839,0,12313,45,38,37,5
+2,1,644,644,4.36881,12869,0,12341,44,41,40,3
