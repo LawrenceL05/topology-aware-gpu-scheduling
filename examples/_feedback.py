@@ -163,9 +163,11 @@ def process_cores(before, after):
     return dict(result)
 
 
-def zero_schedule():
+def zero_schedule(load=95):
+    if load not in (70,80,90,95):
+        raise ValueError('unsupported diagnostic load')
     names = {"A": "feedback_compute", "B": "feedback_endpoint"}
-    yield 0, (95, 0), [names[k] for k in "ABBABAAB"]
+    yield 0, (load, 0), [names[k] for k in "ABBABAAB"]
 
 
 def paired_schedule():
@@ -229,7 +231,7 @@ def experiment(args, report, targets, send, checkpoint, cal, timed_send):
     diagnostic = getattr(args, "phase3c", False)
     if screen:
         report.update(scope="Two-worker matched feedback pilot with signed synthetic delays",
-                      schedule=list(zero_schedule() if diagnostic else paired_schedule()), block_rates=[], warm_seconds=15, window_seconds=30)
+                      schedule=list(zero_schedule(getattr(args, 'diagnostic_load', 95)) if diagnostic else paired_schedule()), block_rates=[], warm_seconds=15, window_seconds=30)
     else:
         report["scope"] = "Five policies, static compute repeat, client-side delay and live feedback"
         capacity = pilot(args, targets, send, report.setdefault("pilot_rps", []))

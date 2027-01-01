@@ -126,3 +126,5 @@ For the next control, repeat α = 0 with fresh worker pairs and
 counterbalance initial policy label. Compare lower and current loads
 with fixed arrivals inside each pair. Retain the original 6 ms limits.
 No policy advantage can be attributed to endpoint awareness here.
+
+[Phase 3F load screening and independent confirmation](../phase3f/README.md)

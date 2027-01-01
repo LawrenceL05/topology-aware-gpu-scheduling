@@ -1,0 +1,3 @@
+seed,load,first_ms,second_ms,first_repeat_ms,second_repeat_ms,contrast_ms,repeat_ms,passed,closed_drift_pct,paced_drift_pct,capacity_ok,jct_ms,p95_ms,queue_ms,http_ms,jct16_ms,jct64_ms,token_skew_pp,specialization_pp
+754,70,-2.18285,-0.30649,0.46863,1.42698,-1.24467,0.9478,True,6.875,-1.83727,True,523.00793,915.44742,0.3601,522.6309,233.47114,812.54471,8.55789,45.19723
+854,70,0.51998,-5.92878,1.68681,0.37648,-2.7044,1.03164,True,13.32781,-1.30548,False,518.96925,923.16213,0.3654,518.58671,233.19585,804.74265,8.47848,45.33811

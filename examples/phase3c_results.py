@@ -63,7 +63,8 @@ def audit(root, out):
         raise ValueError("capacity latency evidence missing or invalid")
     for drain in (report["final_drain"], report["post_drain"]):
         check_drain(drain)
-    expected = next(zero_schedule())[2]
+    load = report["settings"].get("diagnostic_load",95)
+    expected = next(zero_schedule(load))[2]
     if [m["policy"] for m in report["runs"]] != expected:
         raise ValueError("wrong order")
     devices = {r["rank"]: int(r["gpu_ids"][0]) for r in report["reservation"]["replicas"]}
@@ -92,7 +93,7 @@ def audit(root, out):
         with gzip.open(root/meta["file"]) as f:
             e = json.load(f)
         check_drain(e["drain"])
-        if not e["metrics"] or e["pct"] != 95 or e["block"] != 0:
+        if not e["metrics"] or e["pct"] != load or e["block"] != 0:
             raise ValueError("missing probes or unexpected condition")
         rows = e["rows"]
         digest = fingerprint(inputs(rows))
@@ -164,7 +165,7 @@ def audit(root, out):
     else:
         (out/"gaps.csv").unlink(missing_ok=True)
     result = contrasts([x["mean_ms"] for x in stats])
-    result.update(pre_p95_max_ms=max(probes[0]), post_p95_max_ms=max(probes[1]), trace=trace, pre=report["block_rates"][0],post=report["post_capacity"],
+    result.update(diagnostic_load=load, pre_p95_max_ms=max(probes[0]), post_p95_max_ms=max(probes[1]), trace=trace, pre=report["block_rates"][0],post=report["post_capacity"],
                   container_busy=mean(x[1] for series in clocks for x in series))
     result["drift_pct"] = 100*(result["post"]/result["pre"]-1)
     if report["settings"].get("paced_check"):
