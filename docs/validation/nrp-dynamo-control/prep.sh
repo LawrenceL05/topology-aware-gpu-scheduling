@@ -6,7 +6,14 @@ export PYTHONPATH=/tmp/dyn-extra:/tmp
 export ETCD_ENDPOINTS=http://$head_ip:2379 NATS_SERVER=nats://$head_ip:4222 DYN_NAMESPACE=dyn-aa
 mkdir -p "$HOME"
 cd /tmp
-python -c 'import ray; assert ray.__version__=="2.55.0"' || python -m pip install --target=/tmp/dyn-extra --no-deps ray==2.55.0
+if ! python -c 'import ray; assert ray.__version__=="2.55.0"'; then
+  if [ -n "${AA54_WHEELS:-}" ]; then
+    python -m pip install --no-index --find-links="$AA54_WHEELS" --require-hashes \
+      --target=/tmp/dyn-extra --no-deps -r deploy/measurement/phase3c-ray.txt
+  else
+    python -m pip install --target=/tmp/dyn-extra --no-deps ray==2.55.0
+  fi
+fi
 python -c 'from huggingface_hub import snapshot_download; snapshot_download("Qwen/Qwen3-0.6B",revision="c1899de289a04d12100db370d81485cdf75e47ca",allow_patterns=["*.json","*.safetensors","*.txt","*.jinja"])'
 if [ "$role" = a ]; then
   tar -xzf etcd.tgz

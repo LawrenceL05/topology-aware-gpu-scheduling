@@ -1,0 +1,2 @@
+trial,pre,post,drift_pct,closed_drift_pct,repeatability_ok,abba_ms,baab_ms,endpoint_minus_compute_ms,adjacent_b_ms,adjacent_a_ms,mean_repeat_ms
+paired,96.0,100.25,4.42708,7.7044,False,32.71524,38.20247,35.45886,15.29896,14.14798,14.72347

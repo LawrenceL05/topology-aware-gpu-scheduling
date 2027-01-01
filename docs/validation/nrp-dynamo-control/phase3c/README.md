@@ -1,5 +1,7 @@
 # Phase 3C · RQ1 zero-delay diagnostic
 
+[Local recovery and completed CPU rehearsal](recovery/README.md) · GPU retry on hold after both repeatability checks failed.
+
 **Stopped before pass 1 of 8.** Both allocations ended with errors. No
 policy contrast, repeatability estimate, scored GPU measurement or capacity
 drift estimate exists. The [Phase 3B gates](../phase3b/README.md) remain open.

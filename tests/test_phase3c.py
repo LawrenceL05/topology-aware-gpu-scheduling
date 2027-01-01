@@ -132,6 +132,73 @@ class DiagnosticTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "order"):
                 audit(root, root)
 
+    def test_priming_covers_both_targets_and_preserves_trace(self):
+        from examples._concurrent_service import measure
+        args = NS(phase3c=True, outputs=[16,64], seed=54, request_timeout=15)
+        report = {}
+        measure(args, [41,42], lambda *_: dict(status="ok"), report, lambda: None)
+        primed = report["calibration_priming"]
+        self.assertEqual(len(primed), 576)
+        self.assertEqual(len(report["prime_seconds"]), 3)
+        self.assertEqual(len(report["concurrent_calibration"]), 15)
+        for group in report["concurrent_calibration"]:
+            first = 192 * group["repeat"]
+            keys = ("index","target","prompt","output")
+            def trace(rows):
+                return sorted(tuple(r[k] for k in keys) for r in rows)
+            self.assertEqual(trace(group["rows"]), trace(primed[first:first+192]))
+
+    def test_connection_lifecycle(self):
+        import csv
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from urllib.request import Request
+        from examples._transport import Pool
+        with TemporaryDirectory() as tmp, patch("examples._transport.HTTPConnection") as factory:
+            path = Path(tmp)/"connections.csv"
+            pool = Pool("http://localhost", 1, log=path, max_idle=4)
+            conn = factory.return_value
+            response = conn.getresponse.return_value.__enter__.return_value
+            response.status = 200
+            response.read.return_value = b"{}"
+            req = Request("http://localhost/", b"do not record")
+            with patch("examples._transport.select.select", return_value=([],[],[])):
+                pool.post(req, 1)
+                pool.post(req, 1)
+                conn.returned -= 5
+                pool.post(req, 1)
+                conn.request.side_effect = BrokenPipeError()
+                with self.assertRaises(BrokenPipeError):
+                    pool.post(req, 1)
+            pool.close()
+            with path.open() as f:
+                rows = list(csv.DictReader(f))
+            self.assertEqual([r["event"] for r in rows],
+                             ["new","reuse","expired","new","reuse","failure"])
+            self.assertGreaterEqual(float(rows[2]["idle_ms"]), 5000)
+            self.assertEqual(rows[-1]["error"], "BrokenPipeError")
+            self.assertNotIn("do not record", path.read_text())
+
+    def test_replay_limit(self):
+        from tempfile import TemporaryDirectory
+        from pathlib import Path
+        from examples import _feedback as fb
+        with TemporaryDirectory() as root:
+            args = NS(seed=54, outputs=[16,64], output=Path(root)/"report.json",
+                      inflight=32, sample_interval=2, request_timeout=15, pass_timeout=65)
+            def fake(trace, send, **kw):
+                for lane in (0,1):
+                    self.assertEqual(sum(r["output"]==64 for r in trace[lane::2]),30)
+                rows = [dict(r, status="ok", dispatch_s=r["offset_s"]*2,
+                             finish_s=r["offset_s"]*2+send) for r in trace]
+                kw["record"].update(metrics=[dict(status="ok")], rows=rows)
+            with patch.object(fb, "run_pass", fake), patch.object(fb, "drain", return_value=[]):
+                report = {}
+                self.assertEqual(fb.replay_limit(args,[2,3],.1,None,10,report,"pre"), 5)
+                self.assertEqual(report["paced"]["pre"]["closed"], 10)
+                with self.assertRaisesRegex(RuntimeError,"1.2s"):
+                    fb.replay_limit(args,[2,3],2,None,10,report,"post")
+
     def test_fixed_controls(self):
         (block, cell, policies), = zero_schedule()
         self.assertEqual((block,cell), (0,(95,0)))

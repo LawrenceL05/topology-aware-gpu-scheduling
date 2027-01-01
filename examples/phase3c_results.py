@@ -167,7 +167,18 @@ def audit(root, out):
     result.update(pre_p95_max_ms=max(probes[0]), post_p95_max_ms=max(probes[1]), trace=trace, pre=report["block_rates"][0],post=report["post_capacity"],
                   container_busy=mean(x[1] for series in clocks for x in series))
     result["drift_pct"] = 100*(result["post"]/result["pre"]-1)
-    result["pass"] = (abs(result["drift_pct"])<=10 and abs(result["endpoint_minus_compute_ms"])<=6
+    if report["settings"].get("paced_check"):
+        for phase in ("pre","post"):
+            probe = report["paced"][phase]
+            if len(probe["rates"]) != 2 or len(probe["p95_ms"]) != 2 or not all(
+                    0 < v <= 1200 for v in probe["p95_ms"]):
+                raise ValueError("invalid paced capacity evidence")
+            if result[phase] != min(probe["closed"],2*min(probe["rates"])):
+                raise ValueError("paced rate mismatch")
+            result[phase+"_closed"] = probe["closed"]
+        result["closed_drift_pct"] = 100*(result["post_closed"]/result["pre_closed"]-1)
+    result["pass"] = (abs(result["drift_pct"])<=10 and abs(result.get("closed_drift_pct",0))<=10
+                      and abs(result["endpoint_minus_compute_ms"])<=6
                       and max(r["admission_ms"] for r in stats)<=2000
                       and result["mean_repeat_ms"]<=6 and min(min(r["gpu0"],r["gpu1"]) for r in stats)>=60)
     export(out/"decision.csv",[result])

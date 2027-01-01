@@ -11,7 +11,7 @@ import time
 from examples import dynamo_policy_compare as policy
 from examples._admission_sweep import snapshot
 from examples._concurrent_service import estimate
-from examples._dynamo_aa import fingerprint, pass_summary, run_pass
+from examples._dynamo_aa import fingerprint, make_trace, pass_summary, percentile, run_pass
 from examples._sustained_ab import pilot, workload
 
 POLICIES = (*policy.POLICIES, "feedback_compute", "feedback_endpoint", "compute_repeat")
@@ -189,6 +189,38 @@ def gpu_window(path, start):
     return [mean(values) for values in samples]
 
 
+def replay_limit(args, targets, send, probe, closed_rate, report, phase):
+    """Independent paced RR check. Keep both original and capped rates."""
+    count = 4 * round(12*closed_rate/4)
+    if not 2 <= count <= 10000:
+        raise ValueError("unsupported check rate")
+    trace = make_trace(count/12, count, 19, args.seed, targets, args.outputs)
+    # Match the token mix exactly within each lane.
+    for lane in (0, 1):
+        lengths = [args.outputs[i%2] for i in range(count//2)]
+        random.Random(args.seed+lane+19).shuffle(lengths)
+        for r, length in zip(trace[lane::2], lengths):
+            r["output"] = length
+    record = {"drain": drain(probe)}
+    run_pass(trace, send, inflight=args.inflight, request_timeout=args.request_timeout,
+             pass_timeout=args.pass_timeout, sample=probe, sample_interval=args.sample_interval,
+             record=record)
+    with gzip.open(args.output.parent/f"paced-{phase}.json.gz","wt") as f:
+        json.dump(record, f, allow_nan=False)
+    rows = record["rows"]
+    if not record["metrics"] or any(r["status"] != "ok" for r in rows+record["metrics"]):
+        raise RuntimeError("invalid paced probe")
+    rates = [sum(r["lane"]==lane and 4 <= r["finish_s"] < 12 for r in rows)/8
+             for lane in (0,1)]
+    latency = [percentile([1000*(r["finish_s"]-r["dispatch_s"]) for r in rows
+                           if r["lane"]==lane and 4 <= r["finish_s"] < 12]) for lane in (0,1)]
+    report.setdefault("paced", {})[phase] = dict(closed=closed_rate, rates=rates, p95_ms=latency)
+    print("Paced probe", phase, closed_rate, rates, latency, flush=True)
+    if any(v is None or v > 1200 for v in latency):
+        raise RuntimeError("paced service exceeds 1.2s p95 budget")
+    return min(closed_rate, 2*min(rates))
+
+
 def experiment(args, report, targets, send, checkpoint, cal, timed_send):
     screen = getattr(args, "phase3_screen", False)
     diagnostic = getattr(args, "phase3c", False)
@@ -209,6 +241,8 @@ def experiment(args, report, targets, send, checkpoint, cal, timed_send):
     for block,(pct,delay),order in report["schedule"]:
         if screen and block == len(report["block_rates"]):
             capacity = pilot(args, targets, send, report.setdefault("pilot_rps", []), repetitions=1)
+            if getattr(args, "paced_check", False):
+                capacity = replay_limit(args, targets, send, probe, capacity, report, "pre")
             report["block_rates"].append(capacity)
             checkpoint()
         if diagnostic:
@@ -271,5 +305,7 @@ def experiment(args, report, targets, send, checkpoint, cal, timed_send):
     report["final_drain"] = drain(probe)
     if diagnostic:
         report["post_capacity"] = pilot(args, targets, send, report.setdefault("post_rates", []), repetitions=1)
+        if getattr(args, "paced_check", False):
+            report["post_capacity"] = replay_limit(args, targets, send, probe, report["post_capacity"], report, "post")
         report["post_drain"] = drain(probe)
         checkpoint()

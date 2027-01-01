@@ -214,7 +214,9 @@ def live(args, report, checkpoint, *, collector=None, colocated=False):
         report["targets"] = targets
         checkpoint()
         from examples._transport import Pool
-        pool = Pool(config.frontend_url, args.inflight * len(targets)) if getattr(args, "keepalive", False) else None
+        options = (dict(log=args.output.parent/"connections.csv", max_idle=4)
+                   if getattr(args, "phase3c", False) else {})
+        pool = Pool(config.frontend_url, args.inflight * len(targets), **options) if getattr(args, "keepalive", False) else None
         try:
             def send(row, timeout):
                 return completion(config.frontend_url, config.model, row, timeout, pool)

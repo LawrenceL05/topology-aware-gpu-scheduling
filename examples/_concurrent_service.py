@@ -52,18 +52,24 @@ def measure(args, targets, send, report, checkpoint):
         lengths = list(args.outputs) * 48
         random.Random(args.seed + 10000 + rep).shuffle(lengths)
         # Prime the exact same prompts on each worker before sweeping limits.
-        with ThreadPoolExecutor(max_workers=2) as primer:
+        width = 8 if getattr(args, "phase3c", False) else 1
+        prime_start = time.perf_counter()
+        with ThreadPoolExecutor(max_workers=2*width) as primer:
+            tasks = []
             for i, length in enumerate(lengths):
-                tasks = []
                 for lane in (0, 1):
                     row = dict(index=i, target=targets[lane], lane=lane, output=length,
                                prompt=f"List successive positive integers. Concurrency {rep}-{i}.")
                     tasks.append((row, primer.submit(send, row, args.request_timeout)))
+                if (i+1) % width and i+1 < len(lengths):
+                    continue
                 for row, task in tasks:
                     result = task.result()
                     report.setdefault("calibration_priming", []).append(dict(row, **result))
                     if result["status"] != "ok":
                         raise RuntimeError("invalid calibration priming")
+                tasks.clear()
+        report.setdefault("prime_seconds", []).append(time.perf_counter()-prime_start)
         for level in levels:
             barrier = threading.Barrier(2, timeout=30)
             start = time.perf_counter()
