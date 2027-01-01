@@ -160,19 +160,52 @@ def process_cores(before, after):
     return dict(result)
 
 
+def paired_schedule():
+    # Signed delay denotes the slow lane. Alternate policy and condition order.
+    for block in range(2):
+        for index, delay in enumerate(([12, 0, -12] if not block else [-12, 0, 12])):
+            order = ["feedback_compute", "feedback_endpoint"]
+            if (index + block) % 2:
+                order.reverse()
+            if block == 0 and delay == 0:
+                order = ["compute", *order, "compute_repeat"]
+            yield block, (95, delay), order
+
+
+def gpu_window(path, start):
+    import csv
+    samples = [[], []]
+    with path.open() as f:
+        for row in csv.DictReader(f):
+            if 15 <= (int(row["ns"])-start)/1e9 < 45:
+                samples[int(row["index"])].append(int(row["gpu_pct"]))
+    if min(map(len, samples)) < 120:
+        raise RuntimeError("incomplete GPU samples")
+    return [mean(values) for values in samples]
+
+
 def experiment(args, report, targets, send, checkpoint, cal, timed_send):
-    report["scope"] = "Five policies, static compute repeat, client-side delay and live feedback"
-    capacity = pilot(args, targets, send, report.setdefault("pilot_rps", []))
-    report.update(capacity=capacity, warm_seconds=15, window_seconds=30,
-                  schedule=list(schedule(args.seed)))
-    print("Frozen capacity", capacity, flush=True)
+    screen = getattr(args, "phase3_screen", False)
+    if screen:
+        report.update(scope="Two-worker matched feedback pilot with signed synthetic delays",
+                      schedule=list(paired_schedule()), block_rates=[], warm_seconds=15, window_seconds=30)
+    else:
+        report["scope"] = "Five policies, static compute repeat, client-side delay and live feedback"
+        capacity = pilot(args, targets, send, report.setdefault("pilot_rps", []))
+        report.update(capacity=capacity, warm_seconds=15, window_seconds=30,
+                      schedule=list(schedule(args.seed)))
+        print("Frozen capacity", capacity, flush=True)
     checkpoint()
 
     def probe():
         return snapshot(args.system_port_base,targets)
 
     for block,(pct,delay),order in report["schedule"]:
-        profile = dict(cal,endpoint_ms=[delay,0],near_ms=delay)
+        if screen and block == len(report["block_rates"]):
+            capacity = pilot(args, targets, send, report.setdefault("pilot_rps", []), repetitions=1)
+            report["block_rates"].append(capacity)
+            checkpoint()
+        profile = dict(cal,endpoint_ms=[max(delay,0),max(-delay,0)],near_ms=abs(delay))
         base = workload(args,targets,block,capacity*pct/100)
         digest = fingerprint(policy.inputs(base))
         plans = {k:policy.route(base,k,targets,profile,args.inflight) for k in policy.POLICIES}
@@ -209,6 +242,15 @@ def experiment(args, report, targets, send, checkpoint, cal, timed_send):
             ms = 1000*mean(r["jct_s"] for r in scored)
             report["runs"].append(dict(file=path.name,block=block,pct=pct,delay=delay,
                 policy=name,n=len(scored),mean_ms=ms,full_pass=stats))
+            if screen:
+                busy = gpu_window(args.output.parent/"gpu.csv", entry["start_ns"])
+                report["runs"][-1].update(busy=busy)
+                print("GPU", busy, flush=True)
+                if (min(busy) < 60 or mean(r["client_queue_s"] for r in scored) > 2
+                        or any(m["status"] != "ok" for m in entry["metrics"])):
+                    report["stop_reason"] = "low activity, high backlog or invalid probe"
+                    checkpoint()
+                    return
             print("FB",number,block,pct,delay,name,len(scored),round(ms,2),flush=True)
             checkpoint()
     report["final_drain"] = drain(probe)

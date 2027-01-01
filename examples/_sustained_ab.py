@@ -18,9 +18,9 @@ CELLS = [(75, a, b) for a, b in [(0, 0), (12, 0), (0, 12), (24, 0), (0, 24)]]
 CELLS += [(pct, 12, 0) for pct in (25, 50, 90, 105)]
 
 
-def pilot(args, targets, send, out):
+def pilot(args, targets, send, out, *, repetitions=3):
     """Concurrent closed-loop workers. Count completions inside the window only."""
-    for rep in range(3):
+    for rep in range(repetitions):
         start = time.perf_counter()
         def stream(i):
             lane = i % 2
