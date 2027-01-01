@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" role="img">
+<title>Mean latency and longest worker step interval for six matched pairs</title>
+<desc>In each pair the slower pass had a worker interval of at least 818 milliseconds.</desc>
+<rect width="1000" height="640" fill="#fafafa"/>
+<g font-family="Arial, sans-serif" fill="#16314b">
+<text x="32" y="40" font-size="24" font-weight="700">The slower pass in each pair had a long gap between batch starts</text>
+<text x="32" y="71" font-size="16" font-weight="400">Qwen3-1.7B    /    2 × RTX 3090    /    12 feedback passes in execution order</text>
+<text x="32" y="115" font-size="15" font-weight="700">Block / delay</text>
+<text x="195" y="115" font-size="15" font-weight="700">Policy</text>
+<text x="330" y="115" font-size="15" font-weight="700">Mean latency (ms)</text>
+<path d="M330.0,148 v414" stroke="#dce3e8"/>
+<text x="326.0" y="141" font-size="12" font-weight="400">0</text>
+<path d="M450.0,148 v414" stroke="#dce3e8"/>
+<text x="446.0" y="141" font-size="12" font-weight="400">300</text>
+<path d="M570.0,148 v414" stroke="#dce3e8"/>
+<text x="566.0" y="141" font-size="12" font-weight="400">600</text>
+<text x="660" y="115" font-size="15" font-weight="700">Longest step interval (ms)</text>
+<path d="M660.0,148 v414" stroke="#dce3e8"/>
+<text x="656.0" y="141" font-size="12" font-weight="400">0</text>
+<path d="M780.0,148 v414" stroke="#dce3e8"/>
+<text x="776.0" y="141" font-size="12" font-weight="400">700</text>
+<path d="M900.0,148 v414" stroke="#dce3e8"/>
+<text x="896.0" y="141" font-size="12" font-weight="400">1400</text>
+<text x="32" y="185" font-size="15" font-weight="700">0   /   GPU 0 +12</text>
+<text x="195" y="171" font-size="15" font-weight="400">Compute</text>
+<rect x="330" y="158" width="153.77" height="14" fill="#146b89"/>
+<text x="490" y="171" font-size="14" font-weight="400">384.4</text>
+<rect x="660" y="158" width="16.52" height="14" fill="#146b89"/>
+<text x="683" y="171" font-size="14" font-weight="400">96.4</text>
+<text x="195" y="197" font-size="15" font-weight="400">Endpoint</text>
+<rect x="330" y="184" width="179.89" height="14" fill="#b45218"/>
+<text x="516" y="197" font-size="14" font-weight="400">449.7</text>
+<rect x="660" y="184" width="149.74" height="14" fill="#b45218"/>
+<text x="816" y="197" font-size="14" font-weight="400">873.5</text>
+<text x="32" y="255" font-size="15" font-weight="700">0   /   No delay</text>
+<text x="195" y="241" font-size="15" font-weight="400">Endpoint</text>
+<rect x="330" y="228" width="151.18" height="14" fill="#b45218"/>
+<text x="488" y="241" font-size="14" font-weight="400">378.0</text>
+<rect x="660" y="228" width="16.58" height="14" fill="#b45218"/>
+<text x="683" y="241" font-size="14" font-weight="400">96.7</text>
+<text x="195" y="267" font-size="15" font-weight="400">Compute</text>
+<rect x="330" y="254" width="224.79" height="14" fill="#146b89"/>
+<text x="561" y="267" font-size="14" font-weight="400">562.0</text>
+<rect x="660" y="254" width="143.69" height="14" fill="#146b89"/>
+<text x="810" y="267" font-size="14" font-weight="400">838.2</text>
+<text x="32" y="325" font-size="15" font-weight="700">0   /   GPU 1 +12</text>
+<text x="195" y="311" font-size="15" font-weight="400">Compute</text>
+<rect x="330" y="298" width="154.06" height="14" fill="#146b89"/>
+<text x="491" y="311" font-size="14" font-weight="400">385.2</text>
+<rect x="660" y="298" width="14.97" height="14" fill="#146b89"/>
+<text x="681" y="311" font-size="14" font-weight="400">87.3</text>
+<text x="195" y="337" font-size="15" font-weight="400">Endpoint</text>
+<rect x="330" y="324" width="206.90" height="14" fill="#b45218"/>
+<text x="543" y="337" font-size="14" font-weight="400">517.3</text>
+<rect x="660" y="324" width="140.23" height="14" fill="#b45218"/>
+<text x="807" y="337" font-size="14" font-weight="400">818.0</text>
+<text x="32" y="395" font-size="15" font-weight="700">1   /   GPU 1 +12</text>
+<text x="195" y="381" font-size="15" font-weight="400">Endpoint</text>
+<rect x="330" y="368" width="157.24" height="14" fill="#b45218"/>
+<text x="494" y="381" font-size="14" font-weight="400">393.1</text>
+<rect x="660" y="368" width="16.66" height="14" fill="#b45218"/>
+<text x="683" y="381" font-size="14" font-weight="400">97.2</text>
+<text x="195" y="407" font-size="15" font-weight="400">Compute</text>
+<rect x="330" y="394" width="199.51" height="14" fill="#146b89"/>
+<text x="536" y="407" font-size="14" font-weight="400">498.8</text>
+<rect x="660" y="394" width="189.06" height="14" fill="#146b89"/>
+<text x="856" y="407" font-size="14" font-weight="400">1102.9</text>
+<text x="32" y="465" font-size="15" font-weight="700">1   /   No delay</text>
+<text x="195" y="451" font-size="15" font-weight="400">Compute</text>
+<rect x="330" y="438" width="195.65" height="14" fill="#146b89"/>
+<text x="532" y="451" font-size="14" font-weight="400">489.1</text>
+<rect x="660" y="438" width="216.30" height="14" fill="#146b89"/>
+<text x="883" y="451" font-size="14" font-weight="400">1261.7</text>
+<text x="195" y="477" font-size="15" font-weight="400">Endpoint</text>
+<rect x="330" y="464" width="152.47" height="14" fill="#b45218"/>
+<text x="489" y="477" font-size="14" font-weight="400">381.2</text>
+<rect x="660" y="464" width="13.41" height="14" fill="#b45218"/>
+<text x="680" y="477" font-size="14" font-weight="400">78.2</text>
+<text x="32" y="535" font-size="15" font-weight="700">1   /   GPU 0 +12</text>
+<text x="195" y="521" font-size="15" font-weight="400">Endpoint</text>
+<rect x="330" y="508" width="159.03" height="14" fill="#b45218"/>
+<text x="496" y="521" font-size="14" font-weight="400">397.6</text>
+<rect x="660" y="508" width="14.60" height="14" fill="#b45218"/>
+<text x="681" y="521" font-size="14" font-weight="400">85.1</text>
+<text x="195" y="547" font-size="15" font-weight="400">Compute</text>
+<rect x="330" y="534" width="237.13" height="14" fill="#146b89"/>
+<text x="574" y="547" font-size="14" font-weight="400">592.8</text>
+<rect x="660" y="534" width="222.39" height="14" fill="#146b89"/>
+<text x="889" y="547" font-size="14" font-weight="400">1297.3</text>
+<text x="32" y="598" font-size="15" font-weight="400">Latency covers scored arrivals. Step intervals include warm-up and take the maximum across both workers.</text>
+<text x="32" y="621" font-size="15" font-weight="400">Each pair shares one input trace. Worker timestamps measure host activity, not GPU kernel execution.</text>
+</g></svg>

@@ -4,7 +4,7 @@
 changed decisions, but the lower-latency policy switched with execution order.
 Do not expand to five policies until repeat variability is addressed.
 
-[Pass data](phase3.csv) · [Phase 2C qualification](phase2c.md)
+[Phase 3B offline diagnosis and next design](phase3b/README.md) · [Pass data](phase3.csv) · [Phase 2C qualification](phase2c.md)
 
 ## Measurements
 
