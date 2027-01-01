@@ -1,0 +1,7 @@
+trial,policy,tokens,n,mean_ms,queue_ms,http_ms
+primary,feedback_compute,all,10600,635.03922,8.08585,626.93724
+primary,feedback_compute,16,5300,277.21835,6.53998,270.6623
+primary,feedback_compute,64,5300,992.86009,9.63172,983.21218
+primary,feedback_endpoint,all,10600,645.48449,9.10315,636.36583
+primary,feedback_endpoint,16,5300,281.55831,8.03261,273.50999
+primary,feedback_endpoint,64,5300,1009.41067,10.17369,999.22167

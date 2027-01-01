@@ -124,3 +124,5 @@ The audit checks all 42,864 control requests, including the supplemental
 runs, for expected routing, order, inputs and successful worker matches.
 The diagnostic separately checks the 32,320 replay requests. Counts exclude
 calibration and capacity probes. Raw logs remain local.
+
+[Phase 3E matched service correction and repeatability results](../phase3e/README.md)
