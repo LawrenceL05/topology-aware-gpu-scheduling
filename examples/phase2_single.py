@@ -24,6 +24,7 @@ def qualifies(pair):
 
 
 def collect(args, report, targets, pooled, sample, checkpoint):
+    from examples._phase2c import capacity_probe, confirm, sustained
     import pynvml as nv
     nv.nvmlInit()
     if len(targets) != 1 or nv.nvmlDeviceGetCount() != 1:
@@ -74,8 +75,22 @@ def collect(args, report, targets, pooled, sample, checkpoint):
                 n += 1
             return count
 
-        with ThreadPoolExecutor(32) as executor:
-            capacity = sum(executor.map(stream, range(32)))/30
+        if args.confirm:
+            probes = report["capacity_probes"] = {}
+            for name, sender in (("baseline", fresh), ("optimized", pooled)):
+                check_idle()
+                probes[name] = capacity_probe(sender, targets[0])
+                print("PROBE", name, probes[name], flush=True)
+                checkpoint()
+                if not thread.is_alive() or len(observations) < 250:
+                    raise RuntimeError("missing GPU telemetry")
+                if mean(x[1] for x in observations[-250:]) < 50:
+                    report["stop_reason"] = "low GPU activity under sustained demand"
+                    return
+            capacity = min(mean(x["rps"] for x in w) for w in probes.values())
+        else:
+            with ThreadPoolExecutor(32) as executor:
+                capacity = sum(executor.map(stream, range(32)))/30
         if capacity < 1 or not thread.is_alive() or not Path("/tmp/aa54-batches.csv").is_file():
             raise RuntimeError("insufficient capacity or missing telemetry")
         rate = capacity * .95
@@ -105,6 +120,7 @@ def collect(args, report, targets, pooled, sample, checkpoint):
                     raise RuntimeError("incomplete window")
                 stats = dict(block=block, name=name, trace=run["trace_sha256"], n=len(rows), gpu=mean(gpu),
                              tokens_s=sum(r["usage"]["completion_tokens"] for r in rows)/30,
+                             full_tokens_s=sum(r["output"] for r in run["rows"])/run["duration_s"],
                              mean_ms=1000*mean(r["jct_s"] for r in rows),
                              p95_ms=1000*percentile([r["jct_s"] for r in rows]),
                              queue_ms=1000*mean(r["client_queue_s"] for r in rows),
@@ -115,12 +131,17 @@ def collect(args, report, targets, pooled, sample, checkpoint):
                 if stats["queue_ms"] > 2000 or len(rows) < rate*15:
                     report["stop_reason"] = "backlog or low throughput"
                     return
-                if len(report["runs"]) % 2 == 0 and not qualifies(report["runs"][-2:]):
+                if not args.confirm and len(report["runs"]) % 2 == 0 and not qualifies(report["runs"][-2:]):
                     report["stop_reason"] = "matched pair failed efficiency screen"
                     return
                 if len(report["runs"]) < 4:
                     time.sleep(6)
-        report["qualified"] = True
+        if args.confirm:
+            passed = all(sustained(w) for w in probes.values())
+            passed &= all(confirm(report["runs"][i:i+2]) for i in (0, 2))
+            report["qualified"] = passed
+        else:
+            report["qualified"] = True
     finally:
         stop.set()
         thread.join()
@@ -130,11 +151,14 @@ def collect(args, report, targets, pooled, sample, checkpoint):
 if __name__ == "__main__":
     p = control.parser()
     p.set_defaults(single_gpu=True, keepalive=True, inflight=32, rates=[8, 24])
+    p.add_argument("--confirm", action="store_true")
     args = p.parse_args()
+    if args.confirm and args.outputs != [16, 64]:
+        p.error("confirmation requires 16/64 outputs")
     if not args.run or args.inflight != 32 or args.outputs not in ([16, 64], [64, 256]):
         p.error("requires --run and fixed 32 slots with 16/64 or 64/256 outputs")
     control.validate(args)
-    report = dict(status="starting", qualified=False, outputs=args.outputs, runs=[], allocation_id=args.allocation_id)
+    report = dict(status="starting", qualified=False, confirm=args.confirm, outputs=args.outputs, runs=[], allocation_id=args.allocation_id)
     def save():
         control.save(args.output, report)
     try:

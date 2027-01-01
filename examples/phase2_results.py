@@ -7,6 +7,7 @@ import sys
 
 from examples._dynamo_aa import percentile
 from examples.phase2_single import qualifies
+from examples._phase2c import confirm, sustained
 
 
 def summarize(root):
@@ -61,8 +62,11 @@ def summarize(root):
         if any(abs(result[k]-summary[k]) > .0001 for k in ("gpu", "tokens_s", "mean_ms", "p95_ms")):
             raise ValueError("summary mismatch")
         results.append(result)
+    rule = confirm if report.get("confirm") else qualifies
     passed = (len(results) == 4 and {r["block"] for r in results} == {0,1}
-              and all(qualifies(results[i:i+2]) for i in (0,2)))
+              and all(rule(results[i:i+2]) for i in (0,2)))
+    if report.get("confirm"):
+        passed &= all(sustained(report["capacity_probes"][k]) for k in ("baseline", "optimized"))
     if passed != report.get("qualified", False):
         raise ValueError("screen mismatch")
     return results
