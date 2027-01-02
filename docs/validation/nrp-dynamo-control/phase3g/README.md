@@ -117,3 +117,45 @@ python -m examples.phase3g_timing "$RAW" "$OUT"
 The live driver adds `--capacity-warmup 30` alongside `--diagnostic-load 70`,
 `--phase3c --paced-check --feedback-alpha 0 --delay-ms 0`. It calibrates
 on its own hardware. Other runs retain the prior 15 s default.
+
+## NRP follow-up · 2 January 2027
+
+**Hold RQ1 treatment comparisons.** The two-L40S single-node diagnostic
+completed with exit code 0. The [decision](live/decision.csv) failed
+repeatability. Qwen3-1.7B ran on two Dynamo replicas with no injected delay,
+feedback weight zero and a common 70% trace (86.45 requests/s).
+The audit verified all 31,120 requests including 20,752 scored.
+Reproduce with `python -m examples.phase3c_results "$RAW" "$OUT"`
+using the private live directory.
+
+Both capacity measures use twice the slower lane. Closed-loop rose from
+132.8 to 136.8 requests/s (+3.01%), paced from 123.5 to 129 (+4.45%).
+Both met 10%. The scored GPU means ranged from 63.15% to 88.84% across
+lanes and passes, above 60%. Whole-run samples averaged 37.15% including
+startup and calibration. Two GPUs over 1,353 container seconds used
+0.752 GPU-hours, excluding provisioning and queue time.
+
+[Pass means](live/passes.csv) gave endpoint minus compute +16.65 ms
+in ABBA and −67.17 ms in BAAB. The pooled −25.26 ms is a spurious
+apparent advantage under the null. Even identical adjacent labels moved
+36.10 and 66.85 ms, averaging 51.48 ms against 6 ms. One allocation
+and one replay trace cannot establish an independent policy effect.
+The steady completed rate (85.30–86.87/s) masks large latency variation.
+
+* Between compute passes 6 and 7, admission dropped 6.70 ms and HTTP
+  duration dropped 60.15 ms. The HTTP interval includes frontend, transport
+  and inference. CPU use reached 5.62 of six cores. The fastest pass
+  used 5.29 cores and had the highest GPU activity. These observations
+  warrant testing CPU contention and batching together.
+* [Worker traces](live/workers.csv) show zero peak waiting and mean
+  time to first scheduling of 0.82–1.54 ms. The only [worker intervals
+  above 150 ms](live/gaps.csv) occurred in pass 3, leaving the larger
+  compute repeat gap unexplained. Across scored rows, lane 0 received
+  43.60–54.36% of requests but 63.53–67.63% of requested output tokens
+  (sum output by lane divided by total output per pass). It consistently
+  had larger batches. Token count is a workload proxy, not GPU time.
+* Next, replay fixed per-request lane assignments locally, compare against
+  dynamic routing with the same token mix, and separate frontend wait,
+  first token and decode intervals. Retain the existing thresholds and
+  require independent hardware confirmation before interpreting any
+  endpoint treatment. No further allocation was launched.

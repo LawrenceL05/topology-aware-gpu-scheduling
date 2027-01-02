@@ -1,0 +1,2 @@
+abba_ms,baab_ms,endpoint_minus_compute_ms,adjacent_b_ms,adjacent_a_ms,mean_repeat_ms,diagnostic_load,pre_p95_max_ms,post_p95_max_ms,trace,pre,post,container_busy,drift_pct,pre_closed,post_closed,closed_drift_pct,pass
+16.64773,-67.16952,-25.26089,36.09975,66.85389,51.47682,70,867.45747,814.84786,1b08b649efb9b6201a510a606b826a36e0bd9e722dfd60cbd3e1fede5bf7ccc8,123.5,129.0,37.15442,4.45344,132.8,136.8,3.01205,False
