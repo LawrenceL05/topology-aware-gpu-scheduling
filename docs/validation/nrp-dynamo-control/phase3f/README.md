@@ -102,3 +102,5 @@ python -m examples.phase3f_results "$RAW" "$OUT"
 The optional live diagnostic load flag now supports the four tested levels
 and retains 95% as its default. The local raw archive contains worker IDs
 and is excluded from version control.
+
+[Phase 3G warm-up screening and held-out controls](../phase3g/README.md)

@@ -20,23 +20,24 @@ CELLS += [(pct, 12, 0) for pct in (25, 50, 90, 105)]
 
 def pilot(args, targets, send, out, *, repetitions=3):
     """Concurrent closed-loop workers. Count completions inside the window only."""
+    warm = getattr(args, "capacity_warmup", WARM)
     for rep in range(repetitions):
         times = [[], []]
         start = time.perf_counter()
         def stream(i):
             lane = i % 2
             k = count = 0
-            while time.perf_counter() - start < WARM + WINDOW:
+            while time.perf_counter() - start < warm + WINDOW:
                 row = dict(target=targets[lane], lane=lane, output=args.outputs[(i//2+k) % 2],
                            prompt=f"List successive positive integers. Pilot {rep}-{i}-{k}.")
                 began = time.perf_counter()
                 result = send(row, args.request_timeout)
                 finished = time.perf_counter()
-                if getattr(args, "phase3c", False) and WARM <= finished-start < WARM+WINDOW:
+                if getattr(args, "phase3c", False) and warm <= finished-start < warm+WINDOW:
                     times[lane].append(1000*(finished-began))
                 if result["status"] != "ok":
                     raise RuntimeError(f"pilot failure: {result}")
-                count += WARM <= finished - start < WARM + WINDOW
+                count += warm <= finished - start < warm + WINDOW
                 k += 1
             return count
         with ThreadPoolExecutor(max_workers=2*args.inflight) as pool:
@@ -45,6 +46,8 @@ def pilot(args, targets, send, out, *, repetitions=3):
         if getattr(args, "phase3c", False):
             latency = [percentile(v) for v in times]
             print("Capacity p95 ms", latency, flush=True)
+            if hasattr(args, "probe_log"):
+                args.probe_log.update(closed_p95=latency, closed_rates=rates)
             if any(v is None or v > 1200 for v in latency):
                 raise RuntimeError("pilot exceeds 1.2s p95 budget")
         out.append(rates)

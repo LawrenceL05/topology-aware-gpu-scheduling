@@ -190,6 +190,7 @@ def main():
     p.add_argument("--sustained-ab", action="store_true")
     p.add_argument("--feedback-alpha", type=float, default=.1)
     p.add_argument("--paced-check", action="store_true")
+    p.add_argument("--capacity-warmup", type=int, choices=(15,30,60), default=15)
     p.add_argument("--diagnostic-load", type=int, choices=(70,80,90,95), default=95)
     p.add_argument("--phase3c", action="store_true")
     p.add_argument("--phase3-screen", action="store_true")
@@ -206,6 +207,8 @@ def main():
     control.validate(args)
     if not 0 <= args.feedback_alpha <= 1 or (args.feedback_alpha != .1 and not args.phase3c):
         p.error("custom feedback alpha requires phase3c and a value in [0,1]")
+    if args.capacity_warmup != 15 and not (args.phase3c and args.paced_check):
+        p.error("custom capacity warmup requires a paced diagnostic")
     if args.diagnostic_load != 95 and not (args.phase3c and args.paced_check):
         p.error("custom diagnostic load requires --phase3c and --paced-check")
     if args.paced_check and not args.phase3c:
